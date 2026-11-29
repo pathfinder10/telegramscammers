@@ -2927,6 +2927,17 @@
    "listing_id": "TS-266"
   },
   {
+   "id": "ah:DanSPY",
+   "label": "DanSPY",
+   "type": "account",
+   "tier": "corroborated",
+   "cluster": "t.me/+MhIhc7-a_35jYWE0",
+   "followers": 0,
+   "created": "2026-11-28",
+   "size": 1,
+   "listing_id": "TS-267"
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -3217,12 +3228,13 @@
    "type": "channel",
    "orig": "https://t.me/+MhIhc7-a_35jYWE0",
    "accounts": [
+    "DanSPY",
     "mr_danstock",
     "stockdesk",
     "Stockdrive72"
    ],
    "cluster": "t.me/+MhIhc7-a_35jYWE0",
-   "size": 3
+   "size": 4
   },
   {
    "id": "ch:t.me/+NLjTftkqjXljODI0",
@@ -6017,6 +6029,10 @@
   {
    "source": "ah:Tradefalcon",
    "target": "ch:t.me/tradefalcon1"
+  },
+  {
+   "source": "ah:DanSPY",
+   "target": "ch:t.me/+MhIhc7-a_35jYWE0"
   }
  ]
 }

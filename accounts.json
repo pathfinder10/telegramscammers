@@ -11676,5 +11676,48 @@
   "deleted_telegram": false,
   "deleted_afterhour": false,
   "deleted_checked_at": null
+ },
+ {
+  "username": "DanSPY",
+  "profile_id": "prf_b969cb8469e14302926dcd32c88cee30",
+  "telegram_handles": [
+   "+MhIhc7-a_35jYWE0"
+  ],
+  "telegram_links": [
+   "https://t.me/+MhIhc7-a_35jYWE0"
+  ],
+  "bio": "Options trader . Psychology master",
+  "link_in_bio": "https://t.me/+MhIhc7-a_35jYWE0",
+  "created_at": "2026-11-28",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-11-28 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-267",
+  "tier": "corroborated",
+  "cluster_key": "t.me/+MhIhc7-a_35jYWE0",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "burner pattern: new + zero followers",
+   "account created same day as first post"
+  ],
+  "first_seen": "2026-11-28",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+MhIhc7-a_35jYWE0"
+  ],
+  "telegram_display_name": "STOCKCSDESK",
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-11-28",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null
  }
 ]
