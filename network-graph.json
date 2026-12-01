@@ -2960,6 +2960,17 @@
    "listing_id": "TS-269"
   },
   {
+   "id": "ah:besttrade",
+   "label": "besttrade",
+   "type": "account",
+   "tier": "reported",
+   "cluster": null,
+   "followers": 0,
+   "created": "2026-11-30",
+   "size": 1,
+   "listing_id": "TS-270"
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -3003,6 +3014,17 @@
    ],
    "cluster": "t.me/+3fVjl5p1hGs5MzFk",
    "size": 2
+  },
+  {
+   "id": "ch:t.me/+479aHeBL445kNWJk",
+   "label": "t.me/+479aHeBL445kNWJk",
+   "type": "channel",
+   "orig": "https://t.me/+479aHeBL445kNWJk",
+   "accounts": [
+    "besttrade"
+   ],
+   "cluster": "t.me/+479aHeBL445kNWJk",
+   "size": 1
   },
   {
    "id": "ch:t.me/+52VaL7ay38k1N2U0",
@@ -6085,6 +6107,10 @@
   {
    "source": "ah:spysignals",
    "target": "ch:t.me/+h8C_6EpCs2M1MmZk"
+  },
+  {
+   "source": "ah:besttrade",
+   "target": "ch:t.me/+479aHeBL445kNWJk"
   }
  ]
 }
