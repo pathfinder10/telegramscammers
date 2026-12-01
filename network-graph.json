@@ -3004,6 +3004,28 @@
    "listing_id": "TS-273"
   },
   {
+   "id": "ah:MomentumRanger519",
+   "label": "MomentumRanger519",
+   "type": "account",
+   "tier": "corroborated",
+   "cluster": "t.me/novatrade02",
+   "followers": 0,
+   "created": "2026-12-01",
+   "size": 1,
+   "listing_id": "TS-274"
+  },
+  {
+   "id": "ah:stocklvr",
+   "label": "stocklvr",
+   "type": "account",
+   "tier": "reported",
+   "cluster": null,
+   "followers": 0,
+   "created": "2026-12-01",
+   "size": 1,
+   "listing_id": "TS-275"
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -3152,6 +3174,17 @@
     "CCBAnalysis"
    ],
    "cluster": "t.me/+AG3XlFMhCbo1MmQ0",
+   "size": 1
+  },
+  {
+   "id": "ch:t.me/+BBZC6PUaIY9iYTU0",
+   "label": "t.me/+BBZC6PUaIY9iYTU0",
+   "type": "channel",
+   "orig": "https://t.me/+BBZC6PUaIY9iYTU0",
+   "accounts": [
+    "stocklvr"
+   ],
+   "cluster": "t.me/+BBZC6PUaIY9iYTU0",
    "size": 1
   },
   {
@@ -4631,12 +4664,13 @@
    "accounts": [
     "AlphaExpert866",
     "CapitalNavigator415",
+    "MomentumRanger519",
     "ResistanceSplicer912",
     "RiskGuru204",
     "WallstreetChaser305"
    ],
    "cluster": "t.me/novatrade02",
-   "size": 5
+   "size": 6
   },
   {
    "id": "ch:t.me/optfreealerts",
@@ -6179,6 +6213,14 @@
   {
    "source": "ah:Squeezet",
    "target": "ch:t.me/+844HH2q2Ffs4Y2Nk"
+  },
+  {
+   "source": "ah:MomentumRanger519",
+   "target": "ch:t.me/novatrade02"
+  },
+  {
+   "source": "ah:stocklvr",
+   "target": "ch:t.me/+BBZC6PUaIY9iYTU0"
   }
  ]
 }
