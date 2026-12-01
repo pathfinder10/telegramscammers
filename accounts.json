@@ -11847,5 +11847,132 @@
   "deleted_telegram": false,
   "deleted_afterhour": false,
   "deleted_checked_at": null
+ },
+ {
+  "username": "greatmega01",
+  "profile_id": "prf_36bb4cff366b471b9bcff00fa9769ddd",
+  "telegram_handles": [
+   "back_up_greatmega"
+  ],
+  "telegram_links": [
+   "https://t.me/back_up_greatmega"
+  ],
+  "bio": null,
+  "link_in_bio": "https://t.me/back_up_greatmega",
+  "created_at": "2026-11-30",
+  "post_count": null,
+  "num_followers": 3,
+  "source": "evening scan 2026-11-30 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-271",
+  "tier": "reported",
+  "cluster_key": null,
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "low followers",
+   "account created same day as first post"
+  ],
+  "first_seen": "2026-11-30",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/back_up_greatmega"
+  ],
+  "telegram_display_name": "GREAT MEGA 👑 FREE ⭐️",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-11-30",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null
+ },
+ {
+  "username": "PrimePips",
+  "profile_id": "prf_e081a6e204324b7696d6b02cb5b2905d",
+  "telegram_handles": [
+   "primepips7"
+  ],
+  "telegram_links": [
+   "https://t.me/primepips7"
+  ],
+  "bio": "⚡️ Options & Stock Market Analyst\n📉📈 Setups | Entries | Updates | Exits\n🎯 Charts. Strategy. Discipline.\n📩 Join the PrimePips Community 👇",
+  "link_in_bio": "https://t.me/primepips7",
+  "created_at": "2026-11-25",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-11-30 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-272",
+  "tier": "reported",
+  "cluster_key": null,
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "low followers"
+  ],
+  "first_seen": "2026-11-30",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/primepips7"
+  ],
+  "telegram_display_name": "PrimePips | Free Trading group",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-11-30",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null
+ },
+ {
+  "username": "Squeezet",
+  "profile_id": "prf_8b17536eb94043638da89caafd94e06e",
+  "telegram_handles": [
+   "+844HH2q2Ffs4Y2Nk"
+  ],
+  "telegram_links": [
+   "https://t.me/+844HH2q2Ffs4Y2Nk"
+  ],
+  "bio": "Stock related only ",
+  "link_in_bio": "https://t.me/+844HH2q2Ffs4Y2Nk",
+  "created_at": "2026-11-29",
+  "post_count": null,
+  "num_followers": 1,
+  "source": "evening scan 2026-11-30 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-273",
+  "tier": "corroborated",
+  "cluster_key": "t.me/+844HH2q2Ffs4Y2Nk",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "low followers"
+  ],
+  "first_seen": "2026-11-30",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+844HH2q2Ffs4Y2Nk"
+  ],
+  "telegram_display_name": "MARKET FOCUS",
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-11-30",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null
  }
 ]

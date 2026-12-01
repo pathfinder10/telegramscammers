@@ -2971,6 +2971,39 @@
    "listing_id": "TS-270"
   },
   {
+   "id": "ah:greatmega01",
+   "label": "greatmega01",
+   "type": "account",
+   "tier": "reported",
+   "cluster": null,
+   "followers": 3,
+   "created": "2026-11-30",
+   "size": 1,
+   "listing_id": "TS-271"
+  },
+  {
+   "id": "ah:PrimePips",
+   "label": "PrimePips",
+   "type": "account",
+   "tier": "reported",
+   "cluster": null,
+   "followers": 0,
+   "created": "2026-11-25",
+   "size": 1,
+   "listing_id": "TS-272"
+  },
+  {
+   "id": "ah:Squeezet",
+   "label": "Squeezet",
+   "type": "account",
+   "tier": "corroborated",
+   "cluster": "t.me/+844HH2q2Ffs4Y2Nk",
+   "followers": 1,
+   "created": "2026-11-29",
+   "size": 1,
+   "listing_id": "TS-273"
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -3069,11 +3102,12 @@
     "AlphaMaster274",
     "Bluepeak10",
     "BondMaster355",
+    "Squeezet",
     "StrategyWhisperer205",
     "trum"
    ],
    "cluster": "t.me/+844HH2q2Ffs4Y2Nk",
-   "size": 5
+   "size": 6
   },
   {
    "id": "ch:t.me/+8faURvbmxJUyZGU0",
@@ -3993,6 +4027,17 @@
    "size": 1
   },
   {
+   "id": "ch:t.me/back_up_greatmega",
+   "label": "t.me/back_up_greatmega",
+   "type": "channel",
+   "orig": "https://t.me/back_up_greatmega",
+   "accounts": [
+    "greatmega01"
+   ],
+   "cluster": "t.me/back_up_greatmega",
+   "size": 1
+  },
+  {
    "id": "ch:t.me/benzinga_pro_free",
    "label": "t.me/benzinga_pro_free",
    "type": "channel",
@@ -4679,6 +4724,17 @@
     "primecapital"
    ],
    "cluster": "t.me/primeblockcapital",
+   "size": 1
+  },
+  {
+   "id": "ch:t.me/primepips7",
+   "label": "t.me/primepips7",
+   "type": "channel",
+   "orig": "https://t.me/primepips7",
+   "accounts": [
+    "PrimePips"
+   ],
+   "cluster": "t.me/primepips7",
    "size": 1
   },
   {
@@ -6111,6 +6167,18 @@
   {
    "source": "ah:besttrade",
    "target": "ch:t.me/+479aHeBL445kNWJk"
+  },
+  {
+   "source": "ah:greatmega01",
+   "target": "ch:t.me/back_up_greatmega"
+  },
+  {
+   "source": "ah:PrimePips",
+   "target": "ch:t.me/primepips7"
+  },
+  {
+   "source": "ah:Squeezet",
+   "target": "ch:t.me/+844HH2q2Ffs4Y2Nk"
   }
  ]
 }
