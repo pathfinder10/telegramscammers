@@ -3562,8 +3562,8 @@
    "ok"
   ],
   "link_status": "ok",
-  "tier": "reported",
-  "cluster_key": null,
+  "tier": "corroborated",
+  "cluster_key": "t.me/kcfreealerts",
   "deleted_telegram": false,
   "deleted_afterhour": false,
   "deleted_checked_at": "2026-11-11",
@@ -12056,6 +12056,91 @@
   ],
   "telegram_display_name": "Primestocks",
   "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-01",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null
+ },
+ {
+  "username": "kelvin1",
+  "profile_id": "prf_d4c8b6171465440dba98464687ecc9ed",
+  "telegram_handles": [
+   "kcfreealerts"
+  ],
+  "telegram_links": [
+   "https://t.me/kcfreealerts"
+  ],
+  "bio": "No hype 😎 Just Smart moves \nStock Trader with years of experience ",
+  "link_in_bio": "https://t.me/kcfreealerts",
+  "created_at": "2026-11-27",
+  "post_count": null,
+  "num_followers": 1,
+  "source": "evening scan 2026-12-01 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-276",
+  "tier": "corroborated",
+  "cluster_key": "t.me/kcfreealerts",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "low followers"
+  ],
+  "first_seen": "2026-12-01",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/kcfreealerts"
+  ],
+  "telegram_display_name": "KC TRADES FREE CIRCLE",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-01",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null
+ },
+ {
+  "username": "MA_STER",
+  "profile_id": "prf_890e85a135ff4215836a5267663db042",
+  "telegram_handles": [
+   "TRADELENGENDFREECIRCLE"
+  ],
+  "telegram_links": [
+   "https://t.me/TRADELENGENDFREECIRCLE"
+  ],
+  "bio": "Trading community/ not financial advisors / 81% Win Rate 🎯 📈 ￼",
+  "link_in_bio": "https://t.me/TRADELENGENDFREECIRCLE",
+  "created_at": "2026-12-01",
+  "post_count": null,
+  "num_followers": 1,
+  "source": "evening scan 2026-12-01 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-277",
+  "tier": "reported",
+  "cluster_key": null,
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "low followers",
+   "account created same day as first post"
+  ],
+  "first_seen": "2026-12-01",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/tradelengendfreecircle"
+  ],
+  "telegram_display_name": "TRADE LEGEND FREE CIRCLE ⭕️",
+  "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-12-01",
   "deleted_telegram": false,
   "deleted_afterhour": false,

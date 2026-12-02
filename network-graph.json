@@ -884,8 +884,8 @@
    "id": "ah:KC_trade",
    "label": "KC_trade",
    "type": "account",
-   "tier": "reported",
-   "cluster": null,
+   "tier": "corroborated",
+   "cluster": "t.me/kcfreealerts",
    "followers": 0,
    "created": "2026-08-10",
    "size": 1,
@@ -3026,6 +3026,28 @@
    "listing_id": "TS-275"
   },
   {
+   "id": "ah:kelvin1",
+   "label": "kelvin1",
+   "type": "account",
+   "tier": "corroborated",
+   "cluster": "t.me/kcfreealerts",
+   "followers": 1,
+   "created": "2026-11-27",
+   "size": 1,
+   "listing_id": "TS-276"
+  },
+  {
+   "id": "ah:MA_STER",
+   "label": "MA_STER",
+   "type": "account",
+   "tier": "reported",
+   "cluster": null,
+   "followers": 1,
+   "created": "2026-12-01",
+   "size": 1,
+   "listing_id": "TS-277"
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -4484,10 +4506,11 @@
    "type": "channel",
    "orig": "https://t.me/kcfreealerts",
    "accounts": [
-    "KC_trade"
+    "KC_trade",
+    "kelvin1"
    ],
    "cluster": "t.me/kcfreealerts",
-   "size": 1
+   "size": 2
   },
   {
    "id": "ch:t.me/legacypublicroom",
@@ -4972,6 +4995,17 @@
     "Tradefalcon"
    ],
    "cluster": "t.me/tradefalcon1",
+   "size": 1
+  },
+  {
+   "id": "ch:t.me/tradelengendfreecircle",
+   "label": "t.me/tradelengendfreecircle",
+   "type": "channel",
+   "orig": "https://t.me/TRADELENGENDFREECIRCLE",
+   "accounts": [
+    "MA_STER"
+   ],
+   "cluster": "t.me/tradelengendfreecircle",
    "size": 1
   },
   {
@@ -6221,6 +6255,14 @@
   {
    "source": "ah:stocklvr",
    "target": "ch:t.me/+BBZC6PUaIY9iYTU0"
+  },
+  {
+   "source": "ah:kelvin1",
+   "target": "ch:t.me/kcfreealerts"
+  },
+  {
+   "source": "ah:MA_STER",
+   "target": "ch:t.me/tradelengendfreecircle"
   }
  ]
 }
