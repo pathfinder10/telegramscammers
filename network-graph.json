@@ -3048,6 +3048,28 @@
    "listing_id": "TS-277"
   },
   {
+   "id": "ah:ontop",
+   "label": "ontop",
+   "type": "account",
+   "tier": "reported",
+   "cluster": null,
+   "followers": 0,
+   "created": "2026-12-02",
+   "size": 1,
+   "listing_id": "TS-278"
+  },
+  {
+   "id": "ah:ggindicator_signals",
+   "label": "ggindicator_signals",
+   "type": "account",
+   "tier": "reported",
+   "cluster": null,
+   "followers": 1,
+   "created": "2026-12-02",
+   "size": 1,
+   "listing_id": "TS-279"
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -3500,6 +3522,17 @@
     "NexD"
    ],
    "cluster": "t.me/+XWz3LiFOJKc1NjY0",
+   "size": 1
+  },
+  {
+   "id": "ch:t.me/+Xk1z8OzdCGxmZDA0",
+   "label": "t.me/+Xk1z8OzdCGxmZDA0",
+   "type": "channel",
+   "orig": "https://t.me/+Xk1z8OzdCGxmZDA0",
+   "accounts": [
+    "ontop"
+   ],
+   "cluster": "t.me/+Xk1z8OzdCGxmZDA0",
    "size": 1
   },
   {
@@ -4694,6 +4727,17 @@
    ],
    "cluster": "t.me/novatrade02",
    "size": 6
+  },
+  {
+   "id": "ch:t.me/official_ggshot",
+   "label": "t.me/official_ggshot",
+   "type": "channel",
+   "orig": "https://t.me/official_ggshot",
+   "accounts": [
+    "ggindicator_signals"
+   ],
+   "cluster": "t.me/official_ggshot",
+   "size": 1
   },
   {
    "id": "ch:t.me/optfreealerts",
@@ -6263,6 +6307,14 @@
   {
    "source": "ah:MA_STER",
    "target": "ch:t.me/tradelengendfreecircle"
+  },
+  {
+   "source": "ah:ontop",
+   "target": "ch:t.me/+Xk1z8OzdCGxmZDA0"
+  },
+  {
+   "source": "ah:ggindicator_signals",
+   "target": "ch:t.me/official_ggshot"
   }
  ]
 }

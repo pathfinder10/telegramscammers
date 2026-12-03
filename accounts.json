@@ -12145,5 +12145,92 @@
   "deleted_telegram": false,
   "deleted_afterhour": false,
   "deleted_checked_at": null
+ },
+ {
+  "username": "ontop",
+  "profile_id": "prf_8473db9753134239b893b141dc857bff",
+  "telegram_handles": [
+   "+Xk1z8OzdCGxmZDA0"
+  ],
+  "telegram_links": [
+   "https://t.me/+Xk1z8OzdCGxmZDA0"
+  ],
+  "bio": "The link takes you there",
+  "link_in_bio": "https://t.me/+Xk1z8OzdCGxmZDA0",
+  "created_at": "2026-12-02",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-02 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-278",
+  "tier": "reported",
+  "cluster_key": null,
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "low followers",
+   "account created same day as first post",
+   "private invite link"
+  ],
+  "first_seen": "2026-12-02",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+Xk1z8OzdCGxmZDA0"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-02",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null
+ },
+ {
+  "username": "ggindicator_signals",
+  "profile_id": "prf_0f4e36ec421c4e2f80675786eccd1cda",
+  "telegram_handles": [
+   "official_ggshot"
+  ],
+  "telegram_links": [
+   "https://t.me/official_ggshot"
+  ],
+  "bio": "GG-Shot Provides the best Crypto signals\n\n",
+  "link_in_bio": "https://t.imem.me/official_GGshot",
+  "created_at": "2026-12-02",
+  "post_count": null,
+  "num_followers": 1,
+  "source": "morning scan 2026-12-03 (afterhour public feed) — Telegram via t.imem.me link-in-bio",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-279",
+  "tier": "reported",
+  "cluster_key": null,
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram hidden behind link-in-bio (t.imem.me)",
+   "low followers"
+  ],
+  "first_seen": "2026-12-03",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/official_ggshot"
+  ],
+  "telegram_display_name": "GG-Shøt. Indicator & Signals",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-03",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null
  }
 ]
