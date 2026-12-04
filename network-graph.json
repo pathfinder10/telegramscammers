@@ -3070,6 +3070,17 @@
    "listing_id": "TS-279"
   },
   {
+   "id": "ah:yoloSTOCK",
+   "label": "yoloSTOCK",
+   "type": "account",
+   "tier": "reported",
+   "cluster": null,
+   "followers": 0,
+   "created": "2026-12-02",
+   "size": 1,
+   "listing_id": "TS-280"
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -3253,6 +3264,17 @@
    ],
    "cluster": "t.me/+DUfKjdeI7v1kZGQ0",
    "size": 2
+  },
+  {
+   "id": "ch:t.me/+DxsgTi739Sw0ODQ0",
+   "label": "t.me/+DxsgTi739Sw0ODQ0",
+   "type": "channel",
+   "orig": "https://t.me/+DxsgTi739Sw0ODQ0",
+   "accounts": [
+    "yoloSTOCK"
+   ],
+   "cluster": "t.me/+DxsgTi739Sw0ODQ0",
+   "size": 1
   },
   {
    "id": "ch:t.me/+EhgBCiBnaeo0MjY0",
@@ -6315,6 +6337,10 @@
   {
    "source": "ah:ggindicator_signals",
    "target": "ch:t.me/official_ggshot"
+  },
+  {
+   "source": "ah:yoloSTOCK",
+   "target": "ch:t.me/+DxsgTi739Sw0ODQ0"
   }
  ]
 }
