@@ -11780,8 +11780,8 @@
   "platform": "afterhour",
   "destination_platform": "telegram",
   "listing_id": "TS-269",
-  "tier": "reported",
-  "cluster_key": null,
+  "tier": "corroborated",
+  "cluster_key": "t.me/+h8C_6EpCs2M1MmZk",
   "link_status": "ok",
   "link_statuses": [
    "ok"
@@ -12272,6 +12272,50 @@
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-12-03",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null
+ },
+ {
+  "username": "SPYmaster",
+  "profile_id": "prf_e4fb438f5d354df6b9ecd8da28647d3a",
+  "telegram_handles": [
+   "+h8C_6EpCs2M1MmZk"
+  ],
+  "telegram_links": [
+   "https://t.me/+h8C_6EpCs2M1MmZk"
+  ],
+  "bio": "The greatest to ever do it \n\n(NFA)",
+  "link_in_bio": "https://t.me/+h8C_6EpCs2M1MmZk",
+  "created_at": "2026-12-04",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "morning scan 2026-12-04 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-281",
+  "tier": "corroborated",
+  "cluster_key": "t.me/+h8C_6EpCs2M1MmZk",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "low followers",
+   "account created same day as first post",
+   "private invite link"
+  ],
+  "first_seen": "2026-12-04",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+h8C_6EpCs2M1MmZk"
+  ],
+  "telegram_display_name": "SPYTRADEs",
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-04",
   "deleted_telegram": false,
   "deleted_afterhour": false,
   "deleted_checked_at": null
