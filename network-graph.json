@@ -1621,8 +1621,8 @@
    "id": "ah:Quantaris",
    "label": "Quantaris",
    "type": "account",
-   "tier": "reported",
-   "cluster": null,
+   "tier": "corroborated",
+   "cluster": "t.me/+WZRwVNZqee1jYjA0",
    "followers": 0,
    "created": "2026-03-08",
    "size": 1,
@@ -2864,8 +2864,8 @@
    "id": "ah:Riskyjack",
    "label": "Riskyjack",
    "type": "account",
-   "tier": "reported",
-   "cluster": null,
+   "tier": "corroborated",
+   "cluster": "t.me/+xu_8FmelFRY4MjU8",
    "followers": 4,
    "created": "2026-11-25",
    "size": 1,
@@ -3090,6 +3090,61 @@
    "created": "2026-12-04",
    "size": 1,
    "listing_id": "TS-281"
+  },
+  {
+   "id": "ah:BrokerageVirtue156",
+   "label": "BrokerageVirtue156",
+   "type": "account",
+   "tier": "reported",
+   "cluster": null,
+   "followers": 0,
+   "created": "2026-12-04",
+   "size": 1,
+   "listing_id": "TS-282"
+  },
+  {
+   "id": "ah:ValueThrasher297",
+   "label": "ValueThrasher297",
+   "type": "account",
+   "tier": "reported",
+   "cluster": null,
+   "followers": 1,
+   "created": "2026-12-03",
+   "size": 1,
+   "listing_id": "TS-283"
+  },
+  {
+   "id": "ah:blueprint_",
+   "label": "blueprint_",
+   "type": "account",
+   "tier": "reported",
+   "cluster": null,
+   "followers": 4,
+   "created": "2026-12-01",
+   "size": 1,
+   "listing_id": "TS-284"
+  },
+  {
+   "id": "ah:Quanteris",
+   "label": "Quanteris",
+   "type": "account",
+   "tier": "corroborated",
+   "cluster": "t.me/+WZRwVNZqee1jYjA0",
+   "followers": 1,
+   "created": "2026-12-04",
+   "size": 1,
+   "listing_id": "TS-285"
+  },
+  {
+   "id": "ah:jackbrown",
+   "label": "jackbrown",
+   "type": "account",
+   "tier": "corroborated",
+   "cluster": "t.me/+xu_8FmelFRY4MjU8",
+   "followers": 8,
+   "created": "2026-12-01",
+   "size": 1,
+   "listing_id": "TS-286"
   },
   {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
@@ -3530,10 +3585,11 @@
    "type": "channel",
    "orig": "https://t.me/+WZRwVNZqee1jYjA0",
    "accounts": [
-    "Quantaris"
+    "Quantaris",
+    "Quanteris"
    ],
    "cluster": "t.me/+WZRwVNZqee1jYjA0",
-   "size": 1
+   "size": 2
   },
   {
    "id": "ch:t.me/+WzqwGSEydclhNDA0",
@@ -3998,10 +4054,11 @@
    "type": "channel",
    "orig": "https://t.me/+xu_8FmelFRY4MjU8",
    "accounts": [
+    "jackbrown",
     "Riskyjack"
    ],
    "cluster": "t.me/+xu_8FmelFRY4MjU8",
-   "size": 1
+   "size": 2
   },
   {
    "id": "ch:t.me/+y8Ia78rx1WwwYWFk",
@@ -4605,6 +4662,17 @@
    "size": 2
   },
   {
+   "id": "ch:t.me/mavickfreealerts",
+   "label": "t.me/mavickfreealerts",
+   "type": "channel",
+   "orig": "https://t.me/mavickfreealerts",
+   "accounts": [
+    "BrokerageVirtue156"
+   ],
+   "cluster": "t.me/mavickfreealerts",
+   "size": 1
+  },
+  {
    "id": "ch:t.me/mayablakefreealert",
    "label": "t.me/mayablakefreealert",
    "type": "channel",
@@ -4906,6 +4974,17 @@
    "size": 1
   },
   {
+   "id": "ch:t.me/rudy_signals",
+   "label": "t.me/rudy_signals",
+   "type": "channel",
+   "orig": "https://t.me/rudy_signals",
+   "accounts": [
+    "blueprint_"
+   ],
+   "cluster": "t.me/rudy_signals",
+   "size": 1
+  },
+  {
    "id": "ch:t.me/shumdyfreealerts1",
    "label": "t.me/shumdyfreealerts1",
    "type": "channel",
@@ -5198,6 +5277,17 @@
     "Seneri"
    ],
    "cluster": "t.me/xyrofxfreegains508",
+   "size": 1
+  },
+  {
+   "id": "ch:t.me/young_wolf21",
+   "label": "t.me/young_wolf21",
+   "type": "channel",
+   "orig": "https://t.me/young_wolf21",
+   "accounts": [
+    "ValueThrasher297"
+   ],
+   "cluster": "t.me/young_wolf21",
    "size": 1
   }
  ],
@@ -6357,6 +6447,26 @@
   {
    "source": "ah:SPYmaster",
    "target": "ch:t.me/+h8C_6EpCs2M1MmZk"
+  },
+  {
+   "source": "ah:BrokerageVirtue156",
+   "target": "ch:t.me/mavickfreealerts"
+  },
+  {
+   "source": "ah:ValueThrasher297",
+   "target": "ch:t.me/young_wolf21"
+  },
+  {
+   "source": "ah:blueprint_",
+   "target": "ch:t.me/rudy_signals"
+  },
+  {
+   "source": "ah:Quanteris",
+   "target": "ch:t.me/+WZRwVNZqee1jYjA0"
+  },
+  {
+   "source": "ah:jackbrown",
+   "target": "ch:t.me/+xu_8FmelFRY4MjU8"
   }
  ]
 }
