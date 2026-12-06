@@ -157,6 +157,29 @@ a.tglink{color:#ffd60a;text-decoration:underline;font-weight:800}
 .navmenu-list a.petition-cta:hover,.navmenu-list a.petition-cta:focus{background:#fff;color:#111}
 .navmenu-list a.petition-cta.active{background:#fff;color:#111;outline:2px solid #ffea00}
 @media (prefers-reduced-motion:reduce){.navmenu-list,.navmenu-btn .chev{transition:none}}
+</style><style>
+/* 7-wide card grid (Dec 6) */
+.wrap,.nav .wrap{max-width:1540px}
+.banned-grid,.cluster-members,#newest,#list,#cards{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin:14px 0 18px}
+#results .card{margin:12px 0}
+.banned-grid .banned-card,.cluster-members .member,#newest .card,#list .card,#cards .mcard{margin:0;min-width:0}
+.banned-card,.member,#newest .card,#list .card,#cards .mcard{padding:10px}
+.banned-banner{font-size:clamp(17px,1.7vw,25px);padding:6px 4px;border-width:3px;letter-spacing:.12em;margin:0 0 8px}
+.member .banned-banner{font-size:clamp(15px,1.5vw,21px);padding:5px 4px}
+.chan{gap:8px;min-width:0!important;align-items:flex-start}
+.chan>span{min-width:0;overflow-wrap:anywhere}
+.logo,.ph{width:30px;height:30px;flex:0 0 30px;font-size:14px}
+.banned-card .chan b,#newest .card .chan b,#list .card .chan b,#cards .mcard .chan b{font-size:14px!important;overflow-wrap:anywhere}
+.banned-meta{font-size:11.5px;line-height:1.55}
+.pill{font-size:10px;padding:1px 7px}
+.newbadge{font-size:9px;padding:1px 6px}
+.repbtn{font-size:11px;padding:4px 8px;margin-top:4px}
+.delmark{white-space:normal}
+@media (max-width:1350px){.banned-grid,.cluster-members,#newest,#list,#cards{grid-template-columns:repeat(5,1fr)}}
+@media (max-width:1050px){.banned-grid,.cluster-members,#newest,#list,#cards{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:820px){.banned-grid,.cluster-members,#newest,#list,#cards{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:640px){.banned-grid,.cluster-members,#newest,#list,#cards{grid-template-columns:repeat(2,1fr);gap:8px}.chan{flex-wrap:nowrap;gap:6px}.logo,.ph{width:24px;height:24px;flex-basis:24px;font-size:12px}.banned-card,.member,#newest .card,#list .card{padding:8px}.banned-banner{font-size:16px;letter-spacing:.08em}.repbtn{white-space:normal;font-size:10.5px;padding:4px 7px;text-align:left}}
+@media (max-width:360px){.banned-grid,.cluster-members,#newest,#list,#cards{grid-template-columns:1fr}}
 </style></head>
 <body><div class="donate-bar"><div class="donate-title">☕ Support the hunt</div><div class="donate-sub">Every dollar goes toward exposing Telegram scammers and teaching new folks to invest safely. Built by the people, for the people — pick an amount:</div><div class="donate-chips"><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$5</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$10</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$25</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">Custom amount</a></div></div><div class="counter-hero" id="counter-hero" role="button" tabindex="0" aria-expanded="false" aria-controls="counter-details" title="Tap for the breakdown"><div class="counter-num" id="banned-counter">0</div><div class="counter-label">Banned</div><p class="counter-sub">of <b><span id="counter-total">…</span> Telegram scammers tracked</b> · gone from AfterHour or silent 7+ days</p><div class="counter-tap">Tap for breakdown<span class="chev" aria-hidden="true">▾</span></div></div><div class="counter-details" id="counter-details"><div class="cd-grid"><div class="cd"><b id="cd-gone">…</b><span>gone from AfterHour</span></div><div class="cd"><b id="cd-silent">…</b><span>silent 7+ days</span></div><div class="cd"><b id="cd-active">…</b><span>still active</span></div><div class="cd"><b id="cd-undet">…</b><span>undetermined</span></div><div class="cd"><b id="cd-total">…</b><span>total tracked</span></div><div class="cd"><b id="cd-deadtg">…</b><span>dead Telegram channels</span></div><div class="cd"><b id="cd-clusters">…</b><span>linked clusters</span></div><div class="cd"><b id="cd-clusteraccts">…</b><span>accounts in clusters</span></div></div><a class="cd-see" id="cd-see-all" href="index.html#banned">See all banned →</a></div><header class="nav"><div class="wrap"><a class="brand" href="index.html">Telegram<span class="dot">Scammers</span>.com</a><div class="navmenu" id="navmenu"><button class="navmenu-btn" id="navmenu-btn" aria-haspopup="true" aria-expanded="false">Home<span class="chev" aria-hidden="true">▾</span></button><div class="navmenu-list"><a href="index.html" class="active" aria-current="page">Home</a><a href="petition.html" class="petition-cta">✍️ Sign the petition and email Sir Jack</a><a href="database.html">Database</a><a href="network.html">Network</a><a href="evidence.html">Evidence</a><a href="about.html">About</a><a href="report.html">Report</a></div></div></div></header><div class="wrap">
 <input id="q" class="search" type="text" placeholder="Paste a Telegram link or username…" oninput="doSearch()">
@@ -275,7 +298,7 @@ function card(r){
   +'<span class="muted">'+(subLine(r)?subLine(r)+' · ':'')+r.id+'</span><br>'
   +'<button class="repbtn" type="button" onclick="reportToTelegram(\''+r.id+'\')">Report to Telegram</button></span></div></div>';
 }
-document.getElementById('newest').innerHTML=rows.slice(0,10).map(card).join('');
+document.getElementById('newest').innerHTML=rows.slice(0,14).map(card).join('');
 var _t=document.getElementById('total');if(_t)_t.textContent=window.SCAMS_META.total;
 var bannedRows=rows.filter(function(r){ return r.banner; }).slice().sort(function(a,b){ return b.n-a.n; });
 function bannedCard(r,i){
@@ -292,7 +315,7 @@ document.getElementById('banned-list').innerHTML=bannedRows.map(bannedCard).join
 document.getElementById('banned-tab-count').textContent=bannedRows.length;
 var latestBanned=bannedRows.slice().sort(function(a,b){
   var ka=(a.last_posted_at||a.first_seen||''), kb=(b.last_posted_at||b.first_seen||'');
-  return kb<ka?-1:kb>ka?1:b.n-a.n; }).slice(0,6);
+  return kb<ka?-1:kb>ka?1:b.n-a.n; }).slice(0,7);
 document.getElementById('latest-banned-list').innerHTML=latestBanned.map(bannedCard).join('');
 document.getElementById('latest-banned-total').textContent=bannedRows.length;
 document.getElementById('counter-total').textContent=rows.length;
@@ -443,7 +466,7 @@ function copyTgReport(id,btn){
 
 (function(){ var h=location.hash && location.hash.slice(1); if(!h) return; var el=document.getElementById(h); if(el){ el.classList.add('hl'); el.scrollIntoView(); } })();
 </script>
-<p class="muted" style="font-size:12px;margin:28px 0 18px">Last updated Dec 6, 2026, 4:52 PM ET — full re-check of all 290 accounts: 199 banned/silent (73 gone + 126 silent 7+ days), 88 active; 6 dead Telegram channels.</p>
+<p class="muted" style="font-size:12px;margin:28px 0 18px">Last updated Dec 6, 2026, 5:05 PM ET — full re-check of all 290 accounts: 199 banned/silent (73 gone + 126 silent 7+ days), 88 active; 6 dead Telegram channels.</p>
 <script>
 (function(){var m=document.getElementById('navmenu');if(!m)return;var b=document.getElementById('navmenu-btn');
 function close(){m.classList.remove('open');b.setAttribute('aria-expanded','false');}
