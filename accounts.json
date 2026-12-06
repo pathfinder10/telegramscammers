@@ -12533,5 +12533,92 @@
   "deleted_telegram": false,
   "deleted_afterhour": false,
   "deleted_checked_at": null
+ },
+ {
+  "username": "Andrewstock",
+  "profile_id": "prf_91464135260240e9a7bfbde561d35bd1",
+  "telegram_handles": [
+   "+qu85G6BnNuozMzFk"
+  ],
+  "telegram_links": [
+   "https://t.me/+qu85G6BnNuozMzFk"
+  ],
+  "bio": "Professional stock trader\nMarket analysts turning market insight into opportunities disciplined and strategy\njoin up now to get full access 👇👇👇👇",
+  "link_in_bio": "https://t.me/+qu85G6BnNuozMzFk",
+  "created_at": "2026-11-20",
+  "post_count": null,
+  "num_followers": 3,
+  "source": "evening scan 2026-12-05 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-287",
+  "tier": "reported",
+  "cluster_key": null,
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "low followers",
+   "private invite link"
+  ],
+  "first_seen": "2026-12-05",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+qu85G6BnNuozMzFk"
+  ],
+  "telegram_display_name": "Stock Market Partners (SMP)",
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-05",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null
+ },
+ {
+  "username": "DanielSPY",
+  "profile_id": "prf_b089e756c9ab4695ad8bace0cddf20b6",
+  "telegram_handles": [
+   "+MhIhc7-a_35jYWE0"
+  ],
+  "telegram_links": [
+   "https://t.me/+MhIhc7-a_35jYWE0"
+  ],
+  "bio": "SPY TRADER and AfterHour contest winner 🥇 ",
+  "link_in_bio": "https://t.me/+MhIhc7-a_35jYWE0",
+  "created_at": "2026-12-05",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-05 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-288",
+  "tier": "corroborated",
+  "cluster_key": "t.me/+MhIhc7-a_35jYWE0",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "low followers",
+   "account created same day as first post",
+   "private invite link"
+  ],
+  "first_seen": "2026-12-05",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+MhIhc7-a_35jYWE0"
+  ],
+  "telegram_display_name": "STOCKCSDESK",
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-05",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null
  }
 ]

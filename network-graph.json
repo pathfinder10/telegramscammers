@@ -3147,6 +3147,28 @@
    "listing_id": "TS-286"
   },
   {
+   "id": "ah:Andrewstock",
+   "label": "Andrewstock",
+   "type": "account",
+   "tier": "reported",
+   "cluster": null,
+   "followers": 3,
+   "created": "2026-11-20",
+   "size": 1,
+   "listing_id": "TS-287"
+  },
+  {
+   "id": "ah:DanielSPY",
+   "label": "DanielSPY",
+   "type": "account",
+   "tier": "corroborated",
+   "cluster": "t.me/+MhIhc7-a_35jYWE0",
+   "followers": 0,
+   "created": "2026-12-05",
+   "size": 1,
+   "listing_id": "TS-288"
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -3471,13 +3493,14 @@
    "type": "channel",
    "orig": "https://t.me/+MhIhc7-a_35jYWE0",
    "accounts": [
+    "DanielSPY",
     "DanSPY",
     "mr_danstock",
     "stockdesk",
     "Stockdrive72"
    ],
    "cluster": "t.me/+MhIhc7-a_35jYWE0",
-   "size": 4
+   "size": 5
   },
   {
    "id": "ch:t.me/+NLjTftkqjXljODI0",
@@ -4000,6 +4023,17 @@
     "SignalParagon341"
    ],
    "cluster": "t.me/+px_TKyBz3Qs0ZmRk",
+   "size": 1
+  },
+  {
+   "id": "ch:t.me/+qu85G6BnNuozMzFk",
+   "label": "t.me/+qu85G6BnNuozMzFk",
+   "type": "channel",
+   "orig": "https://t.me/+qu85G6BnNuozMzFk",
+   "accounts": [
+    "Andrewstock"
+   ],
+   "cluster": "t.me/+qu85G6BnNuozMzFk",
    "size": 1
   },
   {
@@ -6467,6 +6501,14 @@
   {
    "source": "ah:jackbrown",
    "target": "ch:t.me/+xu_8FmelFRY4MjU8"
+  },
+  {
+   "source": "ah:Andrewstock",
+   "target": "ch:t.me/+qu85G6BnNuozMzFk"
+  },
+  {
+   "source": "ah:DanielSPY",
+   "target": "ch:t.me/+MhIhc7-a_35jYWE0"
   }
  ]
 }
