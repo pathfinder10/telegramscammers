@@ -3169,6 +3169,17 @@
    "listing_id": "TS-288"
   },
   {
+   "id": "ah:11Robert",
+   "label": "11Robert",
+   "type": "account",
+   "tier": "reported",
+   "cluster": null,
+   "followers": 2,
+   "created": "2026-12-01",
+   "size": 1,
+   "listing_id": "TS-289"
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -3222,6 +3233,17 @@
     "besttrade"
    ],
    "cluster": "t.me/+479aHeBL445kNWJk",
+   "size": 1
+  },
+  {
+   "id": "ch:t.me/+4mPr5sj_6DowZTY8",
+   "label": "t.me/+4mPr5sj_6DowZTY8",
+   "type": "channel",
+   "orig": "https://t.me/+4mPr5sj_6DowZTY8",
+   "accounts": [
+    "11Robert"
+   ],
+   "cluster": "t.me/+4mPr5sj_6DowZTY8",
    "size": 1
   },
   {
@@ -6509,6 +6531,10 @@
   {
    "source": "ah:DanielSPY",
    "target": "ch:t.me/+MhIhc7-a_35jYWE0"
+  },
+  {
+   "source": "ah:11Robert",
+   "target": "ch:t.me/+4mPr5sj_6DowZTY8"
   }
  ]
 }

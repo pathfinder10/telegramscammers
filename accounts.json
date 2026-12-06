@@ -12620,5 +12620,49 @@
   "deleted_telegram": false,
   "deleted_afterhour": false,
   "deleted_checked_at": null
+ },
+ {
+  "username": "11Robert",
+  "profile_id": "prf_31210d8aa03544dfa225a66691ec0e65",
+  "telegram_handles": [
+   "+4mPr5sj_6DowZTY8"
+  ],
+  "telegram_links": [
+   "https://t.me/+4mPr5sj_6DowZTY8"
+  ],
+  "bio": null,
+  "link_in_bio": "https://tr.ee/RtjJtiCPA-",
+  "created_at": "2026-12-01",
+  "post_count": null,
+  "num_followers": 2,
+  "source": "bio-link scan 2026-12-06 morning (afterhour public feed) — Telegram via tr.ee link-in-bio",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-289",
+  "tier": "reported",
+  "cluster_key": null,
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "low followers",
+   "private invite link",
+   "Telegram hidden behind link-in-bio (tr.ee)"
+  ],
+  "first_seen": "2026-12-06",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+4mPr5sj_6DowZTY8"
+  ],
+  "telegram_display_name": "THE STOCK ROOM",
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-06",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null
  }
 ]
