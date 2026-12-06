@@ -57,9 +57,16 @@ label{display:block;font-weight:700;margin:16px 0 6px;color:#ffd60a}
 footer{border-top:1px solid #4c2a85;margin-top:36px;padding-top:16px;font-size:13px;color:#b8a8d8}
 pre{background:#251040;border:1px solid #4c2a85;border-radius:8px;padding:12px;white-space:pre-wrap;word-break:break-word;font-size:13px;color:#f8f7ff}
 .banned-banner{display:block;width:100%;box-sizing:border-box;background:#ffea00;color:#000000;opacity:1;font-weight:900;font-size:clamp(30px,7vw,46px);line-height:1.1;text-align:center;padding:14px 8px;border:4px solid #000000;border-radius:6px;margin:0 0 12px;letter-spacing:.18em;text-transform:uppercase}
+.donate-bar{background:linear-gradient(90deg,#ffd60a,#ffea00);color:#1c0b2e;text-align:center;padding:14px 16px 16px;border-bottom:4px solid #000000;margin:0 -16px 0}
+.donate-bar .donate-title{font-size:clamp(19px,4.5vw,26px);font-weight:900;letter-spacing:.01em}
+.donate-bar .donate-sub{font-size:14px;font-weight:600;margin:4px auto 10px;max-width:760px}
+.donate-chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.donate-chips a{display:inline-block;background:#1c0b2e;color:#ffea00;font-weight:900;font-size:16px;padding:10px 22px;border-radius:999px;border:2px solid #000000;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
+.donate-chips a:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.45)}
+@media (prefers-reduced-motion:reduce){.donate-chips a{transition:none}.donate-chips a:hover{transform:none}}
 </style>
 <link rel="stylesheet" href="mobile.css"></head>
-<body>
+<body><div class="donate-bar"><div class="donate-title">☕ Support the hunt</div><div class="donate-sub">Every dollar goes toward exposing Telegram scammers and teaching new folks to invest safely. Built by the people, for the people — pick an amount:</div><div class="donate-chips"><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$5</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$10</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$25</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">Custom amount</a></div></div>
 <div style="max-width:900px;margin:14px auto 0;padding:10px 16px;border:1px solid #ffd60a;border-radius:10px;text-align:center"><a href="petition.html" style="color:#ffd60a;font-weight:700">Sign the petition — email Sir Jack about the 225 flagged accounts →</a></div><div class="wrap">
 <p class="note" style="margin-top:16px"><b style="color:#ffd60a">PREVIEW — simplified one-page version.</b> Not the live site yet. <a href="index.html">Full site</a> &middot; <a href="database.html">Full database</a></p>
 <h1>TelegramScammers.com</h1>
