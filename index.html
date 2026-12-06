@@ -55,19 +55,87 @@ a.tglink{color:#ffd60a;text-decoration:underline;font-weight:800}
 .cta-box:hover{background:#fffbe6}
 .cta-text{display:block;color:#ffd60a;font-weight:900;font-size:52px;line-height:1.15;text-transform:uppercase;letter-spacing:.01em;-webkit-text-stroke:2px #000000;text-shadow:2px 2px 0 #000000}
 @media (max-width:640px){.cta-text{font-size:32px;-webkit-text-stroke:1.5px #000000}}
+.tabs{display:flex;gap:10px;margin:26px 0 0;flex-wrap:wrap}
+.tabbtn{flex:1 1 200px;background:#2a1450;color:#b8a8d8;border:2px solid #4c2a85;border-radius:12px 12px 0 0;padding:14px 16px;font-size:18px;font-weight:800;cursor:pointer;letter-spacing:.02em;transition:all .25s ease}
+.tabbtn:hover{color:#ffffff;border-color:#ffd60a}
+.tabbtn.cur{background:#ffd60a;color:#1c0b2e;border-color:#ffd60a;box-shadow:0 -4px 24px rgba(255,214,10,.35)}
+.tabbtn.banned-tab{background:#000000;color:#ffea00;border-color:#ffea00}
+.tabbtn.banned-tab.cur{background:#ffea00;color:#000000;box-shadow:0 -4px 32px rgba(255,234,0,.55)}
+.tabpanel{border:2px solid #4c2a85;border-radius:0 0 14px 14px;padding:18px 16px 8px;background:rgba(37,16,64,.55)}
+.tabpanel.banned-panel{border-color:#ffea00;background:linear-gradient(180deg,#241a00 0%,#1c0b2e 340px)}
+.banned-hero{text-align:center;padding:14px 8px 4px}
+.banned-count{font-size:clamp(64px,16vw,120px);font-weight:900;line-height:1;color:#ffea00;-webkit-text-stroke:3px #000000;text-shadow:4px 4px 0 #000000,0 0 44px rgba(255,234,0,.45)}
+.banned-hero h2{margin:6px 0 4px;font-size:clamp(22px,5vw,34px);text-transform:uppercase;letter-spacing:.06em;color:#ffffff}
+.banned-hero p{color:#e8dfc0;max-width:640px;margin:8px auto 4px;line-height:1.55}
+.hazard{height:16px;border:3px solid #000000;border-radius:4px;margin:16px 0 6px;background:repeating-linear-gradient(45deg,#ffea00 0 22px,#000000 22px 44px);background-size:200% 100%;animation:hazardSlide 14s linear infinite}
+@keyframes hazardSlide{to{background-position:200% 0}}
+.banned-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin:14px 0 18px}
+.banned-card{background:#2a1450;border:2px solid #ffea00;border-radius:12px;padding:14px;overflow:hidden;animation:cardIn .5s ease both;transition:transform .2s ease,box-shadow .2s ease}
+.banned-card:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(255,234,0,.25)}
+@keyframes cardIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.banned-card .banned-banner{position:relative;overflow:hidden}
+.banned-card .banned-banner::after{content:'';position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-20deg);animation:bannerShine 3.6s ease-in-out infinite}
+@keyframes bannerShine{0%,55%{left:-80%}85%,100%{left:130%}}
+.banned-meta{color:#b8a8d8;font-size:13px;line-height:1.7}
+.banned-meta b{color:#ffffff}
+@media (max-width:640px){.banned-grid{grid-template-columns:1fr}.tabbtn{font-size:16px;padding:12px 10px}}
+@media (prefers-reduced-motion:reduce){.hazard,.banned-card,.banned-card .banned-banner::after{animation:none}.banned-card{transition:none}}
+.tabbtn.cluster-tab{background:#160a2e;color:#c4a8ff;border-color:#7c3aed}
+.tabbtn.cluster-tab.cur{background:#7c3aed;color:#ffffff;box-shadow:0 -4px 32px rgba(124,58,237,.55)}
+.tabpanel.cluster-panel{border-color:#7c3aed;background:linear-gradient(180deg,#1e0f45 0%,#1c0b2e 340px)}
+.cluster-hero{text-align:center;padding:14px 8px 4px}
+.cluster-count{font-size:clamp(56px,14vw,104px);font-weight:900;line-height:1;color:#c4a8ff;-webkit-text-stroke:3px #000000;text-shadow:4px 4px 0 #000000,0 0 44px rgba(124,58,237,.6)}
+.cluster-hero h2{margin:6px 0 4px;font-size:clamp(22px,5vw,34px);text-transform:uppercase;letter-spacing:.06em;color:#ffffff}
+.cluster-hero p{color:#d8ccf5;max-width:660px;margin:8px auto 4px;line-height:1.55}
+.cluster-card{background:#2a1450;border:2px solid #7c3aed;border-radius:12px;padding:16px;margin:16px 0;animation:cardIn .5s ease both;transition:transform .2s ease,box-shadow .2s ease}
+.cluster-card:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(124,58,237,.35)}
+.cluster-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:2px dashed #7c3aed;padding-bottom:12px;margin-bottom:12px}
+.cluster-size{background:#ffd60a;color:#1c0b2e;font-weight:900;font-size:15px;padding:6px 14px;border-radius:999px;white-space:nowrap;box-shadow:0 0 18px rgba(255,214,10,.45)}
+.cluster-tg{font-size:clamp(17px,4.5vw,24px);font-weight:900;word-break:break-all}
+.cluster-members{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.member{background:#251040;border:1px solid #4c2a85;border-radius:10px;padding:10px 12px;position:relative}
+.member::before{content:'⛓';position:absolute;top:-11px;left:12px;background:#2a1450;padding:0 4px;font-size:13px}
+.member .banned-banner{font-size:clamp(20px,5vw,28px);padding:8px 6px;border-width:3px;margin:0 0 8px}
+@media (max-width:640px){.cluster-members{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.cluster-card{animation:none;transition:none}}
 </style>
 <link rel="stylesheet" href="mobile.css"></head>
 <body><header class="nav"><div class="wrap"><a class="brand" href="index.html">Telegram<span class="dot">Scammers</span>.com</a><nav><a href="index.html" class="active">Home</a><a href="petition.html">Petition</a><a href="database.html">Database</a><a href="network.html">Network</a><a href="evidence.html">Evidence</a><a href="about.html">About</a><a href="report.html">Report</a></nav></div></header><div class="wrap">
 <div class="hero"><div class="hero-glass" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="27" cy="27" r="18" fill="rgba(255,255,255,0.08)" stroke="#ffd60a" stroke-width="5"/><line x1="40" y1="40" x2="57" y2="57" stroke="#ffd60a" stroke-width="7" stroke-linecap="round"/></svg></div>
 <h1>www.<wbr>telegramscammers.com</h1>
 <p class="sub">Search before you join. Someone sent you a Telegram link or username? Paste it below — if it is in our file, you will see exactly why it is flagged. <b><span id="total">231</span> accounts in the file.</b></p></div>
-<p class="muted">Last updated Dec 6, 2026, 3:45 PM ET — banned check of all 289 accounts, 73 gone from AfterHour; 1 new (290 total).</p>
+<p class="muted">Last updated Dec 6, 2026, 4:10 PM ET — new BANNED and LINKED CLUSTERS tabs: all 73 accounts gone from AfterHour, and every username cluster sharing a Telegram link; 290 total in the file.</p>
 <input id="q" class="search" type="text" placeholder="Paste a Telegram link or username…" oninput="doSearch()">
 <div id="results"></div>
 <a class="cta-box" href="petition.html"><span class="cta-text">Sign the petition and email Sir Jack</span></a>
-<h2>Newest scammers</h2>
+<div class="tabs" role="tablist">
+<button class="tabbtn cur" id="tab-newest" role="tab" aria-selected="true" onclick="showTab('newest')">🆕 Newest scammers</button>
+<button class="tabbtn banned-tab" id="tab-banned" role="tab" aria-selected="false" onclick="showTab('banned')">🚫 BANNED (<span id="banned-tab-count">…</span>)</button>
+<button class="tabbtn cluster-tab" id="tab-clusters" role="tab" aria-selected="false" onclick="showTab('clusters')">🕸️ LINKED CLUSTERS (<span id="cluster-tab-count">…</span>)</button>
+</div>
+<div class="tabpanel" id="panel-newest" role="tabpanel">
 <div id="newest"></div>
 <p><a class="btn" href="database.html">See the full table — all accounts, newest to oldest →</a></p>
+</div>
+<div class="tabpanel banned-panel" id="panel-banned" role="tabpanel" hidden>
+<div class="banned-hero">
+<div class="banned-count" id="banned-big-count">0</div>
+<h2>banned from AfterHour</h2>
+<p>Every account below is <b>gone from AfterHour</b> as of our Dec 6, 2026 check of all 290 accounts in the file — knocked off the platform. Their Telegram channels may still be live, so keep reporting them. Sorted newest listing first.</p>
+<div class="hazard" aria-hidden="true"></div>
+</div>
+<div class="banned-grid" id="banned-list"></div>
+<p><a class="btn" href="database.html">See the full table — all accounts, newest to oldest →</a></p>
+</div>
+<div class="tabpanel cluster-panel" id="panel-clusters" role="tabpanel" hidden>
+<div class="cluster-hero">
+<div class="cluster-count" id="cluster-big-count">0</div>
+<h2>linked clusters</h2>
+<p id="cluster-summary">Usernames that share the same Telegram link — one operation running many AfterHour accounts. Biggest clusters first.</p>
+</div>
+<div id="cluster-list"></div>
+<p><a class="btn" href="network.html">See the full network map →</a></p>
+</div>
 <h2>How the funnel works</h2>
 <p>1. A fresh-looking AfterHour profile posts winning trades, and its bio or link points to a Telegram channel: "free alerts," "VIP signals."<br>
 2. The free channel warms you up with signals and profit screenshots — then comes the upsell: VIP access, copy trading, or a "challenge."<br>
@@ -127,6 +195,84 @@ function card(r){
 }
 document.getElementById('newest').innerHTML=rows.slice(0,10).map(card).join('');
 document.getElementById('total').textContent=window.SCAMS_META.total;
+var bannedRows=rows.filter(function(r){ return r.deleted_ah; }).slice().sort(function(a,b){ return b.n-a.n; });
+function bannedCard(r,i){
+  var tg = r.private
+    ? 'Telegram: <a class="tglink" href="'+esc(r.link)+'" target="_blank" rel="noopener">private invite &#8599;</a>'
+    : 'Telegram: <a class="tglink" href="'+esc(r.link)+'" target="_blank" rel="noopener">@'+esc(r.handle)+' &#8599;</a>';
+  return '<div class="banned-card" id="banned-'+r.id+'" style="animation-delay:'+Math.min(i*45,900)+'ms">'
+  +'<div class="banned-banner">BANNED</div>'
+  +'<div class="chan">'+logoHtml(r)+'<span><b style="font-size:17px">@'+esc(r.poster||r.handle||r.id)+'</b>'+newBadge(r)+' <span class="pill '+r.status+'">'+r.status+'</span><br>'
+  +'<span class="banned-meta"><b>'+r.id+'</b> · first seen '+fmtAdded(r.first_seen)+'<br>'+tg+(r.tg_name?'<br>Channel: <b>'+esc(r.tg_name)+'</b>':'')+'<br>Gone from AfterHour · verified '+fmtAdded(r.deleted_checked)+'</span><br>'
+  +'<button class="repbtn" type="button" onclick="reportToTelegram(\''+r.id+'\')">Report to Telegram</button></span></div></div>';
+}
+document.getElementById('banned-list').innerHTML=bannedRows.map(bannedCard).join('');
+document.getElementById('banned-tab-count').textContent=bannedRows.length;
+var bannedCounted=false;
+function countUpBanned(){
+  if(bannedCounted) return; bannedCounted=true;
+  var el=document.getElementById('banned-big-count'), target=bannedRows.length;
+  if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches){ el.textContent=target; return; }
+  var start=null;
+  function step(ts){ if(!start) start=ts; var p=Math.min((ts-start)/1100,1); el.textContent=Math.round(target*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(step); }
+  requestAnimationFrame(step);
+}
+var clusterMap={};
+rows.forEach(function(r){
+  if(!r.handle) return;
+  var k=r.handle.charAt(0)==='+' ? r.handle : r.handle.toLowerCase();
+  (clusterMap[k]=clusterMap[k]||[]).push(r);
+});
+var clusters=Object.keys(clusterMap).map(function(k){ return clusterMap[k]; })
+  .filter(function(g){ return g.length>1; })
+  .sort(function(a,b){
+    if(b.length!==a.length) return b.length-a.length;
+    return Math.max.apply(null,b.map(function(r){return r.n;}))-Math.max.apply(null,a.map(function(r){return r.n;}));
+  });
+var clusteredAccounts=clusters.reduce(function(s,g){ return s+g.length; },0);
+function memberHtml(r){
+  return '<div class="member">'+(r.deleted_ah?'<div class="banned-banner">BANNED</div>':'')
+  +'<b>@'+esc(r.poster||r.handle||r.id)+'</b>'+newBadge(r)+' <span class="pill '+r.status+'">'+r.status+'</span><br>'
+  +'<span class="banned-meta"><b>'+r.id+'</b> · first seen '+fmtAdded(r.first_seen)+(r.extra?' · '+esc(r.extra):'')+'</span></div>';
+}
+function clusterCard(g,i){
+  var head=g.slice().sort(function(a,b){ return b.n-a.n; })[0];
+  var tgLabel=head.private ? 't.me/'+esc(head.handle) : '@'+esc(head.handle);
+  var bannedIn=g.filter(function(r){ return r.deleted_ah; }).length;
+  return '<div class="cluster-card" style="animation-delay:'+Math.min(i*60,900)+'ms">'
+  +'<div class="cluster-head"><span class="cluster-size">'+g.length+' ACCOUNTS</span>'
+  +'<a class="tglink cluster-tg" href="'+esc(head.link)+'" target="_blank" rel="noopener">'+tgLabel+' &#8599;</a>'
+  +(head.tg_name?'<span class="muted">“'+esc(head.tg_name)+'”</span>':'')
+  +(head.private?'<span class="muted">private invite</span>':'')
+  +(bannedIn?'<span class="delmark">'+bannedIn+' of '+g.length+' banned</span>':'')
+  +'</div><div class="cluster-members">'
+  +g.slice().sort(function(a,b){ return b.n-a.n; }).map(memberHtml).join('')
+  +'</div></div>';
+}
+document.getElementById('cluster-list').innerHTML=clusters.map(clusterCard).join('');
+document.getElementById('cluster-tab-count').textContent=clusters.length;
+document.getElementById('cluster-summary').innerHTML='<b>'+clusters.length+' clusters · '+clusteredAccounts+' accounts linked.</b> Usernames that share the same Telegram link — one operation running many AfterHour accounts. Biggest clusters first.';
+var clusterCounted=false;
+function countUpClusters(){
+  if(clusterCounted) return; clusterCounted=true;
+  var el=document.getElementById('cluster-big-count'), target=clusters.length;
+  if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches){ el.textContent=target; return; }
+  var start=null;
+  function step(ts){ if(!start) start=ts; var p=Math.min((ts-start)/1100,1); el.textContent=Math.round(target*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(step); }
+  requestAnimationFrame(step);
+}
+function showTab(which){
+  ['newest','banned','clusters'].forEach(function(t){
+    document.getElementById('panel-'+t).hidden = t!==which;
+    document.getElementById('tab-'+t).classList.toggle('cur',t===which);
+    document.getElementById('tab-'+t).setAttribute('aria-selected',String(t===which));
+  });
+  if(which==='banned') countUpBanned();
+  if(which==='clusters') countUpClusters();
+  try{ history.replaceState(null,'',which==='newest'?location.pathname+location.search:'#'+which); }catch(e){}
+}
+if(location.hash==='#banned') showTab('banned');
+if(location.hash==='#clusters') showTab('clusters');
 function doSearch(){
   const q=document.getElementById('q').value.trim().toLowerCase();
   const box=document.getElementById('results');
