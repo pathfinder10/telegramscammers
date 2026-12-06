@@ -28,7 +28,7 @@ a.tglink{color:#ffd60a;text-decoration:underline;font-weight:800}
 .pager button:disabled{opacity:.4;cursor:default}
 .note{color:#b8a8d8;font-size:13px;line-height:1.5}
 .card{background:#2a1450;border:1px solid #4c2a85;border-radius:10px;padding:14px;margin:12px 0}
-.banned-banner{background:#ff3b30;color:#ffffff;font-weight:900;font-size:18px;text-align:center;padding:10px;border-radius:6px;margin-bottom:12px;letter-spacing:.05em;text-transform:uppercase}
+.banned-banner{display:block;width:100%;box-sizing:border-box;background:#ffea00;color:#000000;opacity:1;font-weight:900;font-size:clamp(30px,7vw,46px);line-height:1.1;text-align:center;padding:14px 8px;border:4px solid #000000;border-radius:6px;margin:0 0 12px;letter-spacing:.18em;text-transform:uppercase}
 .search{width:100%;box-sizing:border-box;padding:14px;font-size:17px;border-radius:8px;border:1px solid #4c2a85;background:#251040;color:#f8f7ff;margin:12px 0}
 .btn{display:inline-block;background:#ffd60a;color:#1c0b2e;font-weight:700;padding:12px 20px;border-radius:8px;margin:8px 0}
 .muted{color:#b8a8d8}
@@ -61,7 +61,7 @@ a.tglink{color:#ffd60a;text-decoration:underline;font-weight:800}
 <div class="hero"><div class="hero-glass" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="27" cy="27" r="18" fill="rgba(255,255,255,0.08)" stroke="#ffd60a" stroke-width="5"/><line x1="40" y1="40" x2="57" y2="57" stroke="#ffd60a" stroke-width="7" stroke-linecap="round"/></svg></div>
 <h1>www.<wbr>telegramscammers.com</h1>
 <p class="sub">Search before you join. Someone sent you a Telegram link or username? Paste it below — if it is in our file, you will see exactly why it is flagged. <b><span id="total">231</span> accounts in the file.</b></p></div>
-<p class="muted">Last updated Dec 6, 2026, 8:00 AM ET — 50 posts scanned, 1 new.</p>
+<p class="muted">Last updated Dec 6, 2026, 3:45 PM ET — banned check of all 289 accounts, 73 gone from AfterHour; 1 new (290 total).</p>
 <input id="q" class="search" type="text" placeholder="Paste a Telegram link or username…" oninput="doSearch()">
 <div id="results"></div>
 <a class="cta-box" href="petition.html"><span class="cta-text">Sign the petition and email Sir Jack</span></a>
@@ -119,7 +119,7 @@ function nameLink(r){
   return '<span class="channame">NAME:</span> <b>'+esc(nm)+'</b>'+newBadge(r)+delHtml(r);
 }
 function card(r){
-  var bannedBanner = (r.deleted_ah) ? '<div class="banned-banner">🚫 BANNED FROM AFTERHOUR</div>' : '';
+  var bannedBanner = (r.deleted_ah) ? '<div class="banned-banner">BANNED</div>' : '';
   return '<div class="card" id="'+r.id+'">'+bannedBanner+'<div class="chan">'+logoHtml(r)
   +'<span>'+titleLink(r)+newBadge(r)+delHtml(r)+' <span class="pill '+r.status+'">'+r.status+'</span><br>'
   +'<span class="muted">'+(subLine(r)?subLine(r)+' · ':'')+r.id+'</span><br>'
