@@ -64,20 +64,36 @@ pre{background:#251040;border:1px solid #4c2a85;border-radius:8px;padding:12px;w
 .donate-chips a{display:inline-block;background:#1c0b2e;color:#ffea00;font-weight:900;font-size:16px;padding:10px 22px;border-radius:999px;border:2px solid #000000;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
 .donate-chips a:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.45)}
 @media (prefers-reduced-motion:reduce){.donate-chips a{transition:none}.donate-chips a:hover{transform:none}}
+.counter-hero{background:#000000;margin:0 -16px;padding:30px 16px 26px;text-align:center;border-bottom:6px solid #ffea00}
+.counter-num{font-size:clamp(110px,30vw,200px);font-weight:900;line-height:.95;color:#ffea00;-webkit-text-stroke:4px #000000;text-shadow:5px 5px 0 rgba(255,234,0,.35),0 0 60px rgba(255,234,0,.5);font-variant-numeric:tabular-nums}
+.counter-label{font-size:clamp(36px,10vw,60px);font-weight:900;line-height:1.1;color:#ffffff;letter-spacing:.34em;text-indent:.34em;text-transform:uppercase;margin-top:2px}
+.counter-sub{color:#e8dfc0;font-size:clamp(14px,3.8vw,17px);font-weight:600;margin:10px auto 0;max-width:640px;line-height:1.5}
+.counter-sub b{color:#ffea00}
+.counter-hero{cursor:pointer}
+.counter-tap{color:#ffea00;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-top:12px}
+.counter-tap .chev{display:inline-block;transition:transform .3s ease;margin-left:6px}
+.counter-hero.open .counter-tap .chev{transform:rotate(180deg)}
+.counter-hero:focus-visible{outline:3px solid #ffea00;outline-offset:-3px}
+.counter-details{background:#000000;margin:0 -16px;padding:0 16px;text-align:center;border-bottom:6px solid #ffea00;max-height:0;opacity:0;overflow:hidden;transition:max-height .45s cubic-bezier(.22,1,.36,1),opacity .35s ease,padding .45s ease}
+.counter-details.open{max-height:560px;opacity:1;padding:6px 16px 26px}
+.counter-details .cd-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;max-width:760px;margin:10px auto 0}
+.counter-details .cd{background:#1c0b2e;border:1px solid #4c2a85;border-radius:10px;padding:12px 8px}
+.counter-details .cd b{display:block;font-size:30px;font-weight:900;color:#ffea00;line-height:1.1}
+.counter-details .cd span{color:#e8dfc0;font-size:13px;font-weight:600}
+.counter-details .cd-see{display:inline-block;margin-top:16px;background:#ffea00;color:#000000;font-weight:900;font-size:16px;padding:12px 26px;border-radius:999px;text-decoration:none;border:2px solid #000000}
+@media (prefers-reduced-motion:reduce){.counter-details,.counter-tap .chev{transition:none}}
 </style>
 <link rel="stylesheet" href="mobile.css"></head>
-<body><div class="donate-bar"><div class="donate-title">☕ Support the hunt</div><div class="donate-sub">Every dollar goes toward exposing Telegram scammers and teaching new folks to invest safely. Built by the people, for the people — pick an amount:</div><div class="donate-chips"><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$5</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$10</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$25</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">Custom amount</a></div></div>
+<body><div class="donate-bar"><div class="donate-title">☕ Support the hunt</div><div class="donate-sub">Every dollar goes toward exposing Telegram scammers and teaching new folks to invest safely. Built by the people, for the people — pick an amount:</div><div class="donate-chips"><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$5</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$10</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$25</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">Custom amount</a></div></div><div class="counter-hero" id="counter-hero" role="button" tabindex="0" aria-expanded="false" aria-controls="counter-details" title="Tap for the breakdown"><div class="counter-num" id="banned-counter">0</div><div class="counter-label">Banned</div><p class="counter-sub">of <b><span id="counter-total">…</span> Telegram scammers tracked</b> · gone from AfterHour or silent 7+ days</p><div class="counter-tap">Tap for breakdown<span class="chev" aria-hidden="true">▾</span></div></div><div class="counter-details" id="counter-details"><div class="cd-grid"><div class="cd"><b id="cd-gone">…</b><span>gone from AfterHour</span></div><div class="cd"><b id="cd-silent">…</b><span>silent 7+ days</span></div><div class="cd"><b id="cd-active">…</b><span>still active</span></div><div class="cd"><b id="cd-undet">…</b><span>undetermined</span></div><div class="cd"><b id="cd-total">…</b><span>total tracked</span></div><div class="cd"><b id="cd-deadtg">…</b><span>dead Telegram channels</span></div><div class="cd"><b id="cd-clusters">…</b><span>linked clusters</span></div><div class="cd"><b id="cd-clusteraccts">…</b><span>accounts in clusters</span></div></div><a class="cd-see" id="cd-see-all" href="index.html#banned">See all banned →</a></div>
 <div class="wrap">
 <p class="note" style="margin-top:16px"><b style="color:#ffd60a">PREVIEW — simplified one-page version.</b> Not the live site yet. <a href="index.html">Full site</a> &middot; <a href="database.html">Full database</a></p>
-<h1>TelegramScammers.com</h1>
-<p class="sub">Search before you join. Someone sent you a Telegram link or username? Paste it below — if it's in our file, you'll see exactly why it's flagged.</p>
 
 <div class="stats">
 <div class="stat"><b id="total">—</b><span>accounts in the file</span></div>
 <div class="stat"><b>38</b><span>new since Nov 1</span></div>
 <div class="stat"><b id="deleted">—</b><span>deleted — caught Nov 11</span></div>
 </div>
-<p class="note">Last updated Nov 17, 2026, 2:18 PM ET — 558 posts scanned, 1 new. A listing is a flag for investigation, not a finding of fraud.</p>
+<p class="note">Last updated Dec 6, 2026, 4:47 PM ET — full re-check of all 290 accounts: 199 banned/silent, 88 active. A listing is a flag for investigation, not a finding of fraud.</p>
 
 <div id="hits"></div>
 
@@ -113,6 +129,50 @@ pre{background:#251040;border:1px solid #4c2a85;border-radius:8px;padding:12px;w
 <footer>TelegramScammers.com — an open evidence file. Not affiliated with Telegram or AfterHour.</footer>
 </div>
 <script src="data.js"></script>
+<script>
+(function(){
+  var rows=window.SCAMS||[];
+  function n(f){return rows.filter(f).length;}
+  var m={}; rows.forEach(function(r){ if(!r.handle) return; var k=r.handle.charAt(0)==='+'?r.handle:r.handle.toLowerCase(); (m[k]=m[k]||[]).push(r); });
+  var cl=Object.keys(m).map(function(k){return m[k];}).filter(function(g){return g.length>1;});
+  var vals={
+    'cd-gone':n(function(r){return r.activity_status==='gone';}),
+    'cd-silent':n(function(r){return r.activity_status==='inactive_7d';}),
+    'cd-active':n(function(r){return r.activity_status==='active';}),
+    'cd-undet':n(function(r){return r.activity_status==='undetermined';}),
+    'cd-total':rows.length,
+    'cd-deadtg':n(function(r){return r.deleted_tg;}),
+    'cd-clusters':cl.length,
+    'cd-clusteraccts':cl.reduce(function(a,g){return a+g.length;},0)
+  };
+  Object.keys(vals).forEach(function(id){ var e=document.getElementById(id); if(e) e.textContent=vals[id]; });
+  var hero=document.querySelector('.counter-hero'), panel=document.getElementById('counter-details');
+  if(!hero||!panel) return;
+  function toggle(){
+    var open=panel.classList.toggle('open');
+    hero.classList.toggle('open',open);
+    hero.setAttribute('aria-expanded',open?'true':'false');
+  }
+  hero.addEventListener('click',toggle);
+  hero.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); toggle(); } });
+  var see=document.getElementById('cd-see-all');
+  if(see) see.addEventListener('click',function(e){
+    if(typeof window.showTab==='function'){ e.preventDefault(); window.showTab('banned'); var t=document.getElementById('tab-banned'); if(t) t.scrollIntoView({behavior:'smooth',block:'start'}); }
+  });
+})();
+</script>
+<script>
+(function(){
+  var rows=window.SCAMS||[];
+  var target=rows.filter(function(r){return r.banner;}).length;
+  var tot=document.getElementById('counter-total'); if(tot) tot.textContent=rows.length;
+  var el=document.getElementById('banned-counter'); if(!el) return;
+  if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches){ el.textContent=target; return; }
+  var start=null;
+  function step(ts){ if(!start) start=ts; var p=Math.min((ts-start)/1300,1); el.textContent=Math.round(target*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(step); }
+  requestAnimationFrame(step);
+})();
+</script>
 <script>
 var rows = window.SCAMS;
 function logoHtml(r){
