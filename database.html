@@ -60,21 +60,26 @@ tr.hl td{background:#3a2070}
 .donate-chips a:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.45)}
 @media (prefers-reduced-motion:reduce){.donate-chips a{transition:none}.donate-chips a:hover{transform:none}}
 </style>
-<link rel="stylesheet" href="mobile.css"></head>
-<body><div class="donate-bar"><div class="donate-title">☕ Support the hunt</div><div class="donate-sub">Every dollar goes toward exposing Telegram scammers and teaching new folks to invest safely. Built by the people, for the people — pick an amount:</div><div class="donate-chips"><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$5</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$10</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$25</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">Custom amount</a></div></div><header class="nav"><div class="wrap"><a class="brand" href="index.html">Telegram<span class="dot">Scammers</span>.com</a><nav><a href="index.html">Home</a><a href="petition.html">Petition</a><a href="database.html" class="active">Database</a><a href="network.html">Network</a><a href="evidence.html">Evidence</a><a href="about.html">About</a><a href="report.html">Report</a></nav></div></header>
-<div style="max-width:1100px;margin:14px auto 0;padding:10px 16px;border:1px solid #ffd60a;border-radius:10px;text-align:center"><a href="petition.html" style="color:#ffd60a;font-weight:700">Sign the petition — email Sir Jack about the 225 flagged accounts →</a></div><div class="wrap">
+<link rel="stylesheet" href="mobile.css"><style>
+.navmenu{position:relative;display:inline-block}
+.navmenu-btn{background:#1d1140;color:#fff;border:1px solid #ffd60a;border-radius:10px;padding:8px 14px;font-weight:800;cursor:pointer;font-size:15px}
+.navmenu-btn .chev{display:inline-block;transition:transform .25s;margin-left:6px}
+.navmenu.open .navmenu-btn .chev{transform:rotate(180deg)}
+.navmenu-list{position:absolute;right:0;top:calc(100% + 8px);min-width:210px;background:#170b33;border:1px solid #ffd60a;border-radius:12px;padding:6px;box-shadow:0 14px 34px rgba(0,0,0,.55);opacity:0;transform:translateY(-8px) scale(.98);pointer-events:none;transition:opacity .22s ease,transform .22s ease;z-index:999}
+.navmenu.open .navmenu-list{opacity:1;transform:none;pointer-events:auto}
+.navmenu-list a{display:block;padding:10px 12px;border-radius:8px;color:#e8e2ff;text-decoration:none;font-weight:700}
+.navmenu-list a:hover,.navmenu-list a:focus{background:#2a1760;outline:none}
+.navmenu-list a.active{background:#ffea00;color:#111}
+@media (prefers-reduced-motion:reduce){.navmenu-list,.navmenu-btn .chev{transition:none}}
+</style></head>
+<body><div class="donate-bar"><div class="donate-title">☕ Support the hunt</div><div class="donate-sub">Every dollar goes toward exposing Telegram scammers and teaching new folks to invest safely. Built by the people, for the people — pick an amount:</div><div class="donate-chips"><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$5</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$10</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$25</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">Custom amount</a></div></div><header class="nav"><div class="wrap"><a class="brand" href="index.html">Telegram<span class="dot">Scammers</span>.com</a><div class="navmenu" id="navmenu"><button class="navmenu-btn" id="navmenu-btn" aria-haspopup="true" aria-expanded="false">Database<span class="chev" aria-hidden="true">▾</span></button><div class="navmenu-list"><a href="index.html">Home</a><a href="petition.html">Petition</a><a href="database.html" class="active" aria-current="page">Database</a><a href="network.html">Network</a><a href="evidence.html">Evidence</a><a href="about.html">About</a><a href="report.html">Report</a></div></div></div></header>
+<div class="wrap">
 <h1>Telegram scammers — full table</h1>
 <p class="sub">Newest first. Tap a channel name to open it in Telegram.</p>
 <div class="stats">
 <div class="stat"><b id="total">—</b><span>accounts in the file</span></div>
 <div class="stat"><b id="channels">—</b><span>distinct Telegram channels</span></div>
 <div class="stat"><b id="posters">—</b><span>distinct posters</span></div>
-</div>
-<div class="card" id="reportAllBox">
-<b style="color:#ffd60a">Report all 225 channels to Telegram at once</b>
-<p class="note">One email listing all 225 flagged channels, grouped by shared Telegram link, biggest groups first. If your email app cuts it off, use <b>Copy full report</b> instead. You send it — the site sends nothing.</p>
-<p><button class="repbtn" type="button" onclick="copyAllReport(this)">Copy full report (all 225)</button> <button class="copybtn" type="button" onclick="reportAllToTelegram()">Report all 225 to Telegram</button> <button class="copybtn" type="button" onclick="downloadAllReport()">Download report (.txt)</button></p>
-<p class="note" id="mailtoLen"></p>
 </div>
 <p class="note">Logos come from each channel's public Telegram preview. Private-invite links (t.me/+…) have no public preview, so they show a grey circle with the channel's initial instead. A channel with no public preview also shows the initial circle.</p>
 <div id="filters" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0">
@@ -260,62 +265,13 @@ function groupList(){
   var gs=buildGroups();
   return gs.filter(function(g){ return g.members.length>1; }).concat(gs.filter(function(g){ return g.members.length===1; }));
 }
-function tgReportAllText(){
-  var gs=groupList();
-  var lines = [
-    'Bulk report: Telegram scam-funnel channels (AfterHour-linked)',
-    '',
-    'These ' + rows.length + ' Telegram channels are part of a documented AfterHour-to-Telegram funnel, listed at https://telegramscammers.com/ . AfterHour profiles post winning trades and point followers to these Telegram channels, where VIP access, copy trading, or a deposit-to-start challenge is sold.',
-    'Each listing is flagged for investigation, not a finding of fraud.',
-    'Accounts are numbered 1–' + rows.length + ' and grouped by the Telegram link they share — accounts that point to the same channel sit together in one group, biggest groups first, single accounts last.',
-    '',
-    'Channels (' + rows.length + '), in ' + gs.length + ' groups:'
-  ];
-  var num=0;
-  gs.forEach(function(gr, gi){
-    var label = gr.key==='(no link)' ? '(no Telegram link on file)' : 'https://'+gr.key;
-    lines.push('');
-    lines.push('Group '+(gi+1)+' — '+label+' — '+gr.members.length+' account'+(gr.members.length>1?'s':''));
-    gr.members.forEach(function(r){
-      num++;
-      lines.push(num+'. '+r.id+' \u00b7 '+(r.link||'(no link)')+' \u00b7 '+(r.tg_name||tgText(r))+' \u00b7 AfterHour: '+(r.poster||'(unknown)')+' \u00b7 '+r.status+' \u00b7 Last posted: '+(r.lastPosted||'—'));
-    });
-  });
-  lines.push('');
-  lines.push('We scored 75 of this funnel\'s option calls hold-to-expiry against the entry prices quoted: 55 expired worthless. The channels claimed a 93% win rate.');
-  lines.push('Please review these channels for fraud/scam and remove any that violate Telegram\'s terms.');
-  lines.push('');
-  lines.push('Thank you.');
-  return lines.join('\n');
-}
-function tgReportAllMailto(){
-  var subj = 'Bulk report: ' + rows.length + ' Telegram scam-funnel channels (AfterHour-linked)';
-  return 'mailto:abuse@telegram.org?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(tgReportAllText());
-}
-function reportAllToTelegram(){
-  window.location.href = tgReportAllMailto();
-}
-function downloadAllReport(){
-  var text = tgReportAllText();
-  var blob = new Blob([text], {type:'text/plain'});
-  var a = document.createElement('a');
-  a.href = URL.createObjectURL(blob);
-  a.download = 'telegram-scam-funnel-report-225.txt';
-  document.body.appendChild(a); a.click();
-  setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 500);
-}
-function showMailtoLen(){
-  var el = document.getElementById('mailtoLen'); if(!el) return;
-  var n = tgReportAllMailto().length;
-  el.textContent = 'The email link is ' + n.toLocaleString() + ' characters long — most email apps only handle links up to about 8,000 characters, so Copy full report is the reliable way to send this.';
-}
 
-function copyAllReport(btn){
-  var text = tgReportAllText();
-  var done=function(){ if(btn){ var t=btn.textContent; btn.textContent='Copied \u2713'; setTimeout(function(){ btn.textContent=t; },1500); } };
-  if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(done, function(){ fallbackCopy(text); done(); }); }
-  else { fallbackCopy(text); done(); }
-}
+
+
+
+
+
+
 
 function copyTgReport(id,btn){
   var r = findRow(id); if(!r) return;
@@ -370,6 +326,12 @@ function toggleGroups(btn){
 }
 
 render();
-try{ showMailtoLen(); }catch(e){}
+
 </script>
-</body></html>
+<script>
+(function(){var m=document.getElementById('navmenu');if(!m)return;var b=document.getElementById('navmenu-btn');
+function close(){m.classList.remove('open');b.setAttribute('aria-expanded','false');}
+b.addEventListener('click',function(e){e.stopPropagation();var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});
+document.addEventListener('click',function(e){if(!m.contains(e.target))close();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();
+</script></body></html>

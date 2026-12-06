@@ -139,15 +139,25 @@ a.tglink{color:#ffd60a;text-decoration:underline;font-weight:800}
 .counter-sub b{color:#ffea00}
 @media (prefers-reduced-motion:reduce){.viewmenu-btn,.viewmenu-btn .chev,.viewmenu-list,.viewmenu-item,.viewmenu-item .tick{transition:none}.viewmenu-item{opacity:1;transform:none}.tabpanel.panel-in{animation:none}}
 </style>
-<link rel="stylesheet" href="mobile.css"></head>
-<body><div class="counter-hero"><div class="counter-num" id="banned-counter">0</div><div class="counter-label">Banned</div><p class="counter-sub">of <b><span id="counter-total">…</span> Telegram scammers tracked</b> · gone from AfterHour or silent 7+ days</p></div><div class="donate-bar"><div class="donate-title">☕ Support the hunt</div><div class="donate-sub">Every dollar goes toward exposing Telegram scammers and teaching new folks to invest safely. Built by the people, for the people — pick an amount:</div><div class="donate-chips"><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$5</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$10</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$25</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">Custom amount</a></div></div><header class="nav"><div class="wrap"><a class="brand" href="index.html">Telegram<span class="dot">Scammers</span>.com</a><nav><a href="index.html" class="active">Home</a><a href="petition.html">Petition</a><a href="database.html">Database</a><a href="network.html">Network</a><a href="evidence.html">Evidence</a><a href="about.html">About</a><a href="report.html">Report</a></nav></div></header><div class="wrap">
+<link rel="stylesheet" href="mobile.css"><style>
+.navmenu{position:relative;display:inline-block}
+.navmenu-btn{background:#1d1140;color:#fff;border:1px solid #ffd60a;border-radius:10px;padding:8px 14px;font-weight:800;cursor:pointer;font-size:15px}
+.navmenu-btn .chev{display:inline-block;transition:transform .25s;margin-left:6px}
+.navmenu.open .navmenu-btn .chev{transform:rotate(180deg)}
+.navmenu-list{position:absolute;right:0;top:calc(100% + 8px);min-width:210px;background:#170b33;border:1px solid #ffd60a;border-radius:12px;padding:6px;box-shadow:0 14px 34px rgba(0,0,0,.55);opacity:0;transform:translateY(-8px) scale(.98);pointer-events:none;transition:opacity .22s ease,transform .22s ease;z-index:999}
+.navmenu.open .navmenu-list{opacity:1;transform:none;pointer-events:auto}
+.navmenu-list a{display:block;padding:10px 12px;border-radius:8px;color:#e8e2ff;text-decoration:none;font-weight:700}
+.navmenu-list a:hover,.navmenu-list a:focus{background:#2a1760;outline:none}
+.navmenu-list a.active{background:#ffea00;color:#111}
+@media (prefers-reduced-motion:reduce){.navmenu-list,.navmenu-btn .chev{transition:none}}
+</style></head>
+<body><div class="counter-hero"><div class="counter-num" id="banned-counter">0</div><div class="counter-label">Banned</div><p class="counter-sub">of <b><span id="counter-total">…</span> Telegram scammers tracked</b> · gone from AfterHour or silent 7+ days</p></div><div class="donate-bar"><div class="donate-title">☕ Support the hunt</div><div class="donate-sub">Every dollar goes toward exposing Telegram scammers and teaching new folks to invest safely. Built by the people, for the people — pick an amount:</div><div class="donate-chips"><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$5</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$10</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">$25</a><a href="https://buymeacoffee.com/freeballer" target="_blank" rel="noopener">Custom amount</a></div></div><header class="nav"><div class="wrap"><a class="brand" href="index.html">Telegram<span class="dot">Scammers</span>.com</a><div class="navmenu" id="navmenu"><button class="navmenu-btn" id="navmenu-btn" aria-haspopup="true" aria-expanded="false">Home<span class="chev" aria-hidden="true">▾</span></button><div class="navmenu-list"><a href="index.html" class="active" aria-current="page">Home</a><a href="petition.html">Petition</a><a href="database.html">Database</a><a href="network.html">Network</a><a href="evidence.html">Evidence</a><a href="about.html">About</a><a href="report.html">Report</a></div></div></div></header><div class="wrap">
 <div class="hero"><div class="hero-glass" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="27" cy="27" r="18" fill="rgba(255,255,255,0.08)" stroke="#ffd60a" stroke-width="5"/><line x1="40" y1="40" x2="57" y2="57" stroke="#ffd60a" stroke-width="7" stroke-linecap="round"/></svg></div>
 <h1>www.<wbr>telegramscammers.com</h1>
-<p class="sub">Search before you join. Someone sent you a Telegram link or username? Paste it below — if it is in our file, you will see exactly why it is flagged. <b><span id="total">231</span> accounts in the file.</b></p></div>
-<p class="muted">Last updated Dec 6, 2026, 4:27 PM ET — full re-check of all 290 accounts: 199 banned/silent (73 gone from AfterHour + 126 no post in 7+ days), 88 still active; Telegram checked too (6 public channels dead).</p>
+<p class="sub">Search before you join. Someone sent you a Telegram link or username? Paste it below — if it is in our file, you will see exactly why it is flagged. <b><span id="total">290</span> accounts in the file.</b></p></div>
+<p class="muted">Last updated Dec 6, 2026, 4:36 PM ET — full re-check of all 290 accounts: 199 banned/silent (73 gone from AfterHour + 126 no post in 7+ days), 88 still active; Telegram checked too (6 public channels dead).</p>
 <input id="q" class="search" type="text" placeholder="Paste a Telegram link or username…" oninput="doSearch()">
 <div id="results"></div>
-<a class="cta-box" href="petition.html"><span class="cta-text">Sign the petition and email Sir Jack</span></a>
 <div class="latest-banned"><h2 style="color:#ffea00;text-transform:uppercase;letter-spacing:.06em;margin:18px 0 4px">🚫 Latest banned</h2>
 <p class="muted" style="margin:0 0 10px">Most recently gone or silent on AfterHour — no post in 7+ days, checked Dec 6, 2026. <a href="#banned" onclick="showTab('banned')">See all <span id="latest-banned-total">…</span> banned →</a></p>
 <div class="banned-grid" id="latest-banned-list"></div></div>
@@ -428,4 +438,10 @@ function copyTgReport(id,btn){
 
 (function(){ var h=location.hash && location.hash.slice(1); if(!h) return; var el=document.getElementById(h); if(el){ el.classList.add('hl'); el.scrollIntoView(); } })();
 </script>
-</body></html>
+<script>
+(function(){var m=document.getElementById('navmenu');if(!m)return;var b=document.getElementById('navmenu-btn');
+function close(){m.classList.remove('open');b.setAttribute('aria-expanded','false');}
+b.addEventListener('click',function(e){e.stopPropagation();var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});
+document.addEventListener('click',function(e){if(!m.contains(e.target))close();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();
+</script></body></html>
