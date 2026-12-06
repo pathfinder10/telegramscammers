@@ -104,10 +104,13 @@ a.tglink{color:#ffd60a;text-decoration:underline;font-weight:800}
 <div class="hero"><div class="hero-glass" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="27" cy="27" r="18" fill="rgba(255,255,255,0.08)" stroke="#ffd60a" stroke-width="5"/><line x1="40" y1="40" x2="57" y2="57" stroke="#ffd60a" stroke-width="7" stroke-linecap="round"/></svg></div>
 <h1>www.<wbr>telegramscammers.com</h1>
 <p class="sub">Search before you join. Someone sent you a Telegram link or username? Paste it below — if it is in our file, you will see exactly why it is flagged. <b><span id="total">231</span> accounts in the file.</b></p></div>
-<p class="muted">Last updated Dec 6, 2026, 4:10 PM ET — new BANNED and LINKED CLUSTERS tabs: all 73 accounts gone from AfterHour, and every username cluster sharing a Telegram link; 290 total in the file.</p>
+<p class="muted">Last updated Dec 6, 2026, 4:20 PM ET — full re-check of all 290 accounts: 199 banned/silent (73 gone from AfterHour + 126 no post in 7+ days), 88 still active; Telegram checked too (6 public channels dead).</p>
 <input id="q" class="search" type="text" placeholder="Paste a Telegram link or username…" oninput="doSearch()">
 <div id="results"></div>
 <a class="cta-box" href="petition.html"><span class="cta-text">Sign the petition and email Sir Jack</span></a>
+<div class="latest-banned"><h2 style="color:#ffea00;text-transform:uppercase;letter-spacing:.06em;margin:18px 0 4px">🚫 Latest banned</h2>
+<p class="muted" style="margin:0 0 10px">Most recently gone or silent on AfterHour — no post in 7+ days, checked Dec 6, 2026. <a href="#banned" onclick="showTab('banned')">See all <span id="latest-banned-total">…</span> banned →</a></p>
+<div class="banned-grid" id="latest-banned-list"></div></div>
 <div class="tabs" role="tablist">
 <button class="tabbtn cur" id="tab-newest" role="tab" aria-selected="true" onclick="showTab('newest')">🆕 Newest scammers</button>
 <button class="tabbtn banned-tab" id="tab-banned" role="tab" aria-selected="false" onclick="showTab('banned')">🚫 BANNED (<span id="banned-tab-count">…</span>)</button>
@@ -120,8 +123,8 @@ a.tglink{color:#ffd60a;text-decoration:underline;font-weight:800}
 <div class="tabpanel banned-panel" id="panel-banned" role="tabpanel" hidden>
 <div class="banned-hero">
 <div class="banned-count" id="banned-big-count">0</div>
-<h2>banned from AfterHour</h2>
-<p>Every account below is <b>gone from AfterHour</b> as of our Dec 6, 2026 check of all 290 accounts in the file — knocked off the platform. Their Telegram channels may still be live, so keep reporting them. Sorted newest listing first.</p>
+<h2>banned / silent on AfterHour</h2>
+<p>Every account below is <b>gone from AfterHour or has not posted in 7+ days</b> as of our Dec 6, 2026 check of all 290 accounts in the file. Their Telegram channels may still be live, so keep reporting them. Sorted newest listing first.</p>
 <div class="hazard" aria-hidden="true"></div>
 </div>
 <div class="banned-grid" id="banned-list"></div>
@@ -187,7 +190,7 @@ function nameLink(r){
   return '<span class="channame">NAME:</span> <b>'+esc(nm)+'</b>'+newBadge(r)+delHtml(r);
 }
 function card(r){
-  var bannedBanner = (r.deleted_ah) ? '<div class="banned-banner">BANNED</div>' : '';
+  var bannedBanner = (r.banner) ? '<div class="banned-banner">BANNED</div>' : '';
   return '<div class="card" id="'+r.id+'">'+bannedBanner+'<div class="chan">'+logoHtml(r)
   +'<span>'+titleLink(r)+newBadge(r)+delHtml(r)+' <span class="pill '+r.status+'">'+r.status+'</span><br>'
   +'<span class="muted">'+(subLine(r)?subLine(r)+' · ':'')+r.id+'</span><br>'
@@ -195,7 +198,7 @@ function card(r){
 }
 document.getElementById('newest').innerHTML=rows.slice(0,10).map(card).join('');
 document.getElementById('total').textContent=window.SCAMS_META.total;
-var bannedRows=rows.filter(function(r){ return r.deleted_ah; }).slice().sort(function(a,b){ return b.n-a.n; });
+var bannedRows=rows.filter(function(r){ return r.banner; }).slice().sort(function(a,b){ return b.n-a.n; });
 function bannedCard(r,i){
   var tg = r.private
     ? 'Telegram: <a class="tglink" href="'+esc(r.link)+'" target="_blank" rel="noopener">private invite &#8599;</a>'
@@ -203,11 +206,17 @@ function bannedCard(r,i){
   return '<div class="banned-card" id="banned-'+r.id+'" style="animation-delay:'+Math.min(i*45,900)+'ms">'
   +'<div class="banned-banner">BANNED</div>'
   +'<div class="chan">'+logoHtml(r)+'<span><b style="font-size:17px">@'+esc(r.poster||r.handle||r.id)+'</b>'+newBadge(r)+' <span class="pill '+r.status+'">'+r.status+'</span><br>'
-  +'<span class="banned-meta"><b>'+r.id+'</b> · first seen '+fmtAdded(r.first_seen)+'<br>'+tg+(r.tg_name?'<br>Channel: <b>'+esc(r.tg_name)+'</b>':'')+'<br>Gone from AfterHour · verified '+fmtAdded(r.deleted_checked)+'</span><br>'
+  +'<span class="banned-meta"><b>'+r.id+'</b> · first seen '+fmtAdded(r.first_seen)+'<br>'+tg+(r.tg_name?'<br>Channel: <b>'+esc(r.tg_name)+'</b>':'')+ '<br>'+(r.activity_status==='gone'?'Gone from AfterHour':'No post since '+(r.last_posted_at||'').slice(0,10))+' · checked '+fmtAdded(r.deleted_checked)+'</span><br>'
   +'<button class="repbtn" type="button" onclick="reportToTelegram(\''+r.id+'\')">Report to Telegram</button></span></div></div>';
 }
 document.getElementById('banned-list').innerHTML=bannedRows.map(bannedCard).join('');
 document.getElementById('banned-tab-count').textContent=bannedRows.length;
+var latestBanned=bannedRows.slice().sort(function(a,b){
+  var ka=(a.last_posted_at||a.first_seen||''), kb=(b.last_posted_at||b.first_seen||'');
+  return kb<ka?-1:kb>ka?1:b.n-a.n; }).slice(0,6);
+document.getElementById('latest-banned-list').innerHTML=latestBanned.map(bannedCard).join('');
+document.getElementById('latest-banned-total').textContent=bannedRows.length;
+
 var bannedCounted=false;
 function countUpBanned(){
   if(bannedCounted) return; bannedCounted=true;
@@ -231,14 +240,14 @@ var clusters=Object.keys(clusterMap).map(function(k){ return clusterMap[k]; })
   });
 var clusteredAccounts=clusters.reduce(function(s,g){ return s+g.length; },0);
 function memberHtml(r){
-  return '<div class="member">'+(r.deleted_ah?'<div class="banned-banner">BANNED</div>':'')
+  return '<div class="member">'+(r.banner?'<div class="banned-banner">BANNED</div>':'')
   +'<b>@'+esc(r.poster||r.handle||r.id)+'</b>'+newBadge(r)+' <span class="pill '+r.status+'">'+r.status+'</span><br>'
   +'<span class="banned-meta"><b>'+r.id+'</b> · first seen '+fmtAdded(r.first_seen)+(r.extra?' · '+esc(r.extra):'')+'</span></div>';
 }
 function clusterCard(g,i){
   var head=g.slice().sort(function(a,b){ return b.n-a.n; })[0];
   var tgLabel=head.private ? 't.me/'+esc(head.handle) : '@'+esc(head.handle);
-  var bannedIn=g.filter(function(r){ return r.deleted_ah; }).length;
+  var bannedIn=g.filter(function(r){ return r.banner; }).length;
   return '<div class="cluster-card" style="animation-delay:'+Math.min(i*60,900)+'ms">'
   +'<div class="cluster-head"><span class="cluster-size">'+g.length+' ACCOUNTS</span>'
   +'<a class="tglink cluster-tg" href="'+esc(head.link)+'" target="_blank" rel="noopener">'+tgLabel+' &#8599;</a>'
@@ -295,8 +304,8 @@ function copyLink(id,btn){
 
 function tgReportText(r){
   var tgName = r.tg_name ? r.tg_name : tgText(r);
-  var del = (r.deleted_tg || r.deleted_ah)
-    ? 'Yes — ' + ((r.deleted_tg && r.deleted_ah) ? 'Telegram channel and AfterHour account deleted' : (r.deleted_tg ? 'Telegram channel deleted' : 'AfterHour account deleted')) + ' (verified ' + (r.deleted_checked || '') + ')'
+  var del = (r.deleted_tg || r.banner)
+    ? 'Yes — ' + ((r.deleted_tg && r.deleted_ah) ? 'Telegram channel and AfterHour account deleted' : (r.deleted_tg ? 'Telegram channel deleted' : (r.activity_status==='inactive_7d' ? 'No AfterHour post in 7+ days (last post ' + (r.last_posted_at||'').slice(0,10) + ')' : 'AfterHour account gone'))) + ' (verified ' + (r.deleted_checked || '') + ')'
     : 'No — still listed as of ' + (r.deleted_checked || 'Nov 11, 2026');
   var lines = [
     'Telegram scam channel report',

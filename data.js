@@ -7,9 +7,9 @@ window.SCAMS_META = {
  "builtAt": "Dec 1, 2026 (data as of Dec 1 morning listing; activity from Nov 1-30 scans)",
  "activityNote": "Posts this week / today and Last posted come from the daily public-feed scans, Nov 11-30 (week) and Dec 1 (today). Last posted is the latest AfterHour post seen in the Nov 1-30 scans; \u2014 means no AfterHour post was seen for that author in those scans.",
  "deletedChecked": "2026-12-06",
- "deletedTelegram": 2,
+ "deletedTelegram": 6,
  "deletedAfterHour": 73,
- "deletedBoth": 0,
+ "deletedBoth": 2,
  "distinctTelegrams": 184,
  "reportGroups": 184,
  "largestGroup": 7,
@@ -23,7 +23,14 @@ window.SCAMS_META = {
  "newCutoff": "2026-11-01",
  "newCount": 104,
  "firstSeenMethod": "Earliest dated evidence per account: source-field date, evening/afternoon scan new_hit, or earliest accounts.json backup containing the listing_id. File assembled Oct 13-14; baseline dates are earliest surviving evidence.",
- "firstSeenChecked": "2026-11-11"
+ "firstSeenChecked": "2026-11-11",
+ "inactive7d": 126,
+ "bannerCount": 199,
+ "activeCount": 88,
+ "undeterminedCount": 3,
+ "telegramLive": 152,
+ "telegramDead": 6,
+ "telegramUnobservable": 130
 };
 window.SCAMS = [
  {
@@ -48,7 +55,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-12-05",
   "first_seen": "2026-12-06",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T18:16:57.628Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-289",
@@ -72,7 +83,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-12-06",
   "first_seen": "2026-12-06",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T19:24:30.635Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-288",
@@ -96,7 +111,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-12-05",
   "first_seen": "2026-12-05",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T15:46:39.408Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-287",
@@ -120,7 +139,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-12-05",
   "first_seen": "2026-12-05",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T19:06:20.806Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-286",
@@ -144,7 +167,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-12-04",
   "first_seen": "2026-12-04",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T09:17:14.060Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-285",
@@ -168,7 +195,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-12-04",
   "first_seen": "2026-12-04",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-05T13:40:12.151Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-284",
@@ -192,7 +223,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-12-04",
   "first_seen": "2026-12-04",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T14:47:57.479Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-283",
@@ -216,7 +251,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-12-04",
   "first_seen": "2026-12-04",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T17:43:44.601Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-282",
@@ -240,7 +279,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-12-04",
   "first_seen": "2026-12-04",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T15:23:40.226Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-281",
@@ -264,7 +307,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-12-04",
   "first_seen": "2026-12-04",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-05T07:16:11.815Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-280",
@@ -288,7 +335,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-12-03",
   "first_seen": "2026-12-03",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-279",
@@ -312,7 +363,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-12-03",
   "first_seen": "2026-12-03",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-278",
@@ -336,7 +391,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-12-02",
   "first_seen": "2026-12-02",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-277",
@@ -360,7 +419,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-12-01",
   "first_seen": "2026-12-01",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-05T14:33:25.959Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-276",
@@ -384,7 +447,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-12-01",
   "first_seen": "2026-12-01",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-02T17:52:08.155Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-275",
@@ -408,7 +475,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-12-01",
   "first_seen": "2026-12-01",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-274",
@@ -432,7 +503,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-12-01",
   "first_seen": "2026-12-01",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T19:49:35.171Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-273",
@@ -456,7 +531,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-30",
   "first_seen": "2026-11-30",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T23:15:15.435Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-272",
@@ -480,7 +559,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-30",
   "first_seen": "2026-11-30",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T18:04:28.378Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-271",
@@ -496,7 +579,7 @@ window.SCAMS = [
   "postsWeek": 5,
   "postsToday": 5,
   "lastPosted": "Nov 30, 5:19 PM",
-  "deleted_tg": false,
+  "deleted_tg": true,
   "deleted_ah": false,
   "deleted_checked": "2026-12-06",
   "tg_name": "GREAT MEGA \ud83d\udc51 FREE \u2b50\ufe0f",
@@ -504,7 +587,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-30",
   "first_seen": "2026-11-30",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T15:21:46.968Z",
+  "telegram_status": "dead",
+  "banner": false
  },
  {
   "id": "TS-270",
@@ -528,7 +615,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-30",
   "first_seen": "2026-11-30",
   "first_seen_source": "direct add",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-269",
@@ -552,7 +643,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-30",
   "first_seen": "2026-11-30",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T13:19:33.152Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-268",
@@ -576,7 +671,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-30",
   "first_seen": "2026-11-30",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-05T05:03:22.946Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-267",
@@ -600,7 +699,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-28",
   "first_seen": "2026-11-28",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-03T23:04:59.244Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-266",
@@ -624,7 +727,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-27",
   "first_seen": "2026-11-27",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-27T14:51:33.966Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-265",
@@ -648,7 +755,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-27",
   "first_seen": "2026-11-27",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-27T15:43:57.180Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-264",
@@ -672,7 +783,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-27",
   "first_seen": "2026-11-27",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T18:14:01.984Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-263",
@@ -696,7 +811,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-27",
   "first_seen": "2026-11-27",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-03T17:56:28.369Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-262",
@@ -720,7 +839,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-27",
   "first_seen": "2026-11-27",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-03T16:05:02.604Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-261",
@@ -744,7 +867,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-27",
   "first_seen": "2026-11-27",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-260",
@@ -768,7 +895,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-27",
   "first_seen": "2026-11-27",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-02T14:56:53.333Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-259",
@@ -792,7 +923,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-27",
   "first_seen": "2026-11-27",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T22:49:49.066Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-258",
@@ -816,7 +951,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-26",
   "first_seen": "2026-11-26",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-26T19:43:28.942Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-257",
@@ -840,7 +979,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-26",
   "first_seen": "2026-11-26",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-256",
@@ -864,7 +1007,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-26",
   "first_seen": "2026-11-26",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T11:49:35.970Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-255",
@@ -888,7 +1035,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-26",
   "first_seen": "2026-11-26",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-11-29T23:03:05.718Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-254",
@@ -912,7 +1063,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-26",
   "first_seen": "2026-11-26",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T15:11:45.482Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-253",
@@ -936,7 +1091,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-25",
   "first_seen": "2026-11-25",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-02T15:10:26.158Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-252",
@@ -960,7 +1119,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-25",
   "first_seen": "2026-11-25",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T19:39:35.280Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-251",
@@ -984,7 +1147,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-25",
   "first_seen": "2026-11-25",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-02T15:10:26.158Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-250",
@@ -1008,7 +1175,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-25",
   "first_seen": "2026-11-25",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T16:46:27.398Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-249",
@@ -1032,7 +1203,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-25",
   "first_seen": "2026-11-25",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-25T22:01:08.485Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-248",
@@ -1056,7 +1231,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-24",
   "first_seen": "2026-11-24",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-03T15:30:20.241Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-247",
@@ -1080,7 +1259,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-24",
   "first_seen": "2026-11-24",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T18:33:14.813Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-246",
@@ -1104,7 +1287,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-24",
   "first_seen": "2026-11-24",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-25T16:09:59.807Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-245",
@@ -1128,7 +1315,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-23",
   "first_seen": "2026-11-23",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-244",
@@ -1152,7 +1343,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-23",
   "first_seen": "2026-11-23",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-24T20:25:59.896Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-243",
@@ -1176,7 +1371,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-23",
   "first_seen": "2026-11-23",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T21:30:47.212Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-242",
@@ -1200,7 +1399,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-23",
   "first_seen": "2026-11-23",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T21:19:00.302Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-241",
@@ -1224,7 +1427,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-23",
   "first_seen": "2026-11-23",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-24T16:55:30.072Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-240",
@@ -1248,7 +1455,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-23",
   "first_seen": "2026-11-23",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-24T16:05:00.080Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-239",
@@ -1272,7 +1483,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-23",
   "first_seen": "2026-11-23",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-05T20:34:56.738Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-238",
@@ -1296,7 +1511,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-23",
   "first_seen": "2026-11-23",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T20:26:35.522Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-237",
@@ -1320,7 +1539,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-23",
   "first_seen": "2026-11-23",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-24T14:45:27.505Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-236",
@@ -1344,7 +1567,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-22",
   "first_seen": "2026-11-22",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T16:49:05.686Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-235",
@@ -1368,7 +1595,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-22",
   "first_seen": "2026-11-22",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T20:01:30.556Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-234",
@@ -1392,7 +1623,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-21",
   "first_seen": "2026-11-21",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-233",
@@ -1416,7 +1651,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-21",
   "first_seen": "2026-11-20",
   "first_seen_source": "manual report",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-02T14:08:28.441Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-232",
@@ -1440,7 +1679,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-21",
   "first_seen": "2026-11-20",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-25T11:03:16.488Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-231",
@@ -1464,7 +1707,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-20",
   "first_seen": "2026-11-20",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-10T11:24:56.228Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-230",
@@ -1488,7 +1735,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-19",
   "first_seen": "2026-11-19",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-25T12:17:37.540Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-229",
@@ -1512,7 +1763,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-19",
   "first_seen": "2026-11-19",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-05T07:22:42.328Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-228",
@@ -1536,7 +1791,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-19",
   "first_seen": "2026-11-19",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-227",
@@ -1560,7 +1819,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-18",
   "first_seen": "2026-11-18",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-22T22:21:09.276Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-226",
@@ -1584,7 +1847,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-18",
   "first_seen": "2026-11-18",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-18T17:05:10.593Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-225",
@@ -1608,7 +1875,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-18",
   "first_seen": "2026-11-18",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T16:48:12.247Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-224",
@@ -1632,7 +1903,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-17",
   "first_seen": "2026-11-17",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-17T17:15:02.180Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-223",
@@ -1656,7 +1931,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-16",
   "first_seen": "2026-11-16",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T16:37:39.295Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-222",
@@ -1680,7 +1959,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-16",
   "first_seen": "2026-11-16",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T19:29:40.800Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-221",
@@ -1704,7 +1987,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-16",
   "first_seen": "2026-11-16",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-05T19:26:41.464Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-220",
@@ -1728,7 +2015,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-15",
   "first_seen": "2026-11-15",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T19:13:39.776Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-219",
@@ -1752,7 +2043,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-15",
   "first_seen": "2026-11-15",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-25T14:28:10.202Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-218",
@@ -1776,7 +2071,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-14",
   "first_seen": "2026-11-14",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-20T09:01:48.047Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-217",
@@ -1800,7 +2099,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-14",
   "first_seen": "2026-11-14",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T14:30:57.626Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-216",
@@ -1824,7 +2127,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-13",
   "first_seen": "2026-11-13",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T17:15:27.628Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-215",
@@ -1848,7 +2155,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-12",
   "first_seen": "2026-11-12",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T15:07:45.369Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-214",
@@ -1872,7 +2183,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-12",
   "first_seen": "2026-11-12",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-03T14:48:58.833Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-213",
@@ -1896,7 +2211,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-12",
   "first_seen": "2026-11-12",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-11-30T14:42:10.192Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-212",
@@ -1920,7 +2239,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-11",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-12T02:43:06.060Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-211",
@@ -1944,7 +2267,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-10",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-25T14:51:20.761Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-210",
@@ -1968,7 +2295,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-10",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-16T07:54:25.424Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-209",
@@ -1992,7 +2323,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-10",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T15:02:42.294Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-208",
@@ -2016,7 +2351,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-10",
   "first_seen_source": "accounts backup",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-207",
@@ -2040,7 +2379,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-09",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-03T22:56:15.023Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-206",
@@ -2064,7 +2407,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-09",
   "first_seen_source": "accounts backup",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T23:01:10.435Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-205",
@@ -2088,7 +2435,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-08",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-08T21:54:38.510Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-204",
@@ -2112,7 +2463,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-08",
   "first_seen_source": "accounts backup",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-11T01:36:05.615Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-203",
@@ -2136,7 +2491,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-05",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-23T10:04:16.552Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-202",
@@ -2160,7 +2519,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-05",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-28T13:39:05.558Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-201",
@@ -2184,7 +2547,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-05",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-28T16:37:27.464Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-200",
@@ -2208,7 +2575,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-05",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-05T22:00:13.250Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-199",
@@ -2232,7 +2603,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-04",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-05T17:01:17.162Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-198",
@@ -2256,7 +2631,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-04",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-04T21:08:43.708Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-197",
@@ -2280,7 +2659,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-04",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-02T23:46:00.250Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-196",
@@ -2304,7 +2687,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-04",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-02T16:01:38.029Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-195",
@@ -2328,7 +2715,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-04",
   "first_seen_source": "accounts backup",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-09T15:45:32.288Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-194",
@@ -2352,7 +2743,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-03",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-05T15:21:23.944Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-193",
@@ -2376,7 +2771,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-02",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-21T18:25:07.597Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-192",
@@ -2400,7 +2799,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-02",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-23T15:40:10.775Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-191",
@@ -2416,7 +2819,7 @@ window.SCAMS = [
   "postsWeek": 2,
   "postsToday": 0,
   "lastPosted": "Nov 10, 9:34 AM",
-  "deleted_tg": true,
+  "deleted_tg": false,
   "deleted_ah": false,
   "deleted_checked": "2026-12-06",
   "tg_name": null,
@@ -2424,7 +2827,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-02",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-25T15:04:15.760Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-190",
@@ -2448,7 +2855,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-02",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T16:39:39.629Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-189",
@@ -2472,7 +2883,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-01",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-01T15:02:01.498Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-188",
@@ -2496,7 +2911,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-01",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-09T00:22:12.647Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-187",
@@ -2520,7 +2939,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-11-01",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-24T16:51:06.073Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-186",
@@ -2544,7 +2967,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-31",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-05T15:50:46.307Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-185",
@@ -2568,7 +2995,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-31",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-184",
@@ -2592,7 +3023,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-31",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T18:36:33.288Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-183",
@@ -2616,7 +3051,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-30",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T16:14:48.633Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-182",
@@ -2640,7 +3079,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-30",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-12T14:38:38.345Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-181",
@@ -2664,7 +3107,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-29",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-30T04:24:08.174Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-180",
@@ -2688,7 +3135,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-29",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-02T15:25:21.593Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-179",
@@ -2712,7 +3163,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-28",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-28T15:35:02.224Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-178",
@@ -2736,7 +3191,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-28",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T18:21:31.430Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-177",
@@ -2760,7 +3219,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-28",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-28T14:47:30.361Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-176",
@@ -2784,7 +3247,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-28",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-03T14:49:53.599Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-175",
@@ -2808,7 +3275,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-27",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-28T14:01:35.183Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-174",
@@ -2832,7 +3303,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-27",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T07:48:38.334Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-173",
@@ -2848,7 +3323,7 @@ window.SCAMS = [
   "postsWeek": 48,
   "postsToday": 7,
   "lastPosted": "Nov 11, 12:28 PM",
-  "deleted_tg": true,
+  "deleted_tg": false,
   "deleted_ah": false,
   "deleted_checked": "2026-12-06",
   "tg_name": null,
@@ -2856,7 +3331,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-26",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T17:26:40.558Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-172",
@@ -2880,7 +3359,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-26",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-09T15:02:23.374Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-171",
@@ -2904,7 +3387,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-26",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T07:33:14.774Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-170",
@@ -2928,7 +3415,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-25",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T21:09:07.918Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-169",
@@ -2952,7 +3443,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-21",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T00:10:58.782Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-168",
@@ -2976,7 +3471,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-21",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-18T23:01:36.038Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-167",
@@ -3000,7 +3499,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-20",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-23T13:53:31.606Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-166",
@@ -3024,7 +3527,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-20",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T15:28:56.983Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-165",
@@ -3048,7 +3555,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-19",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-20T22:01:10.842Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-164",
@@ -3064,7 +3575,7 @@ window.SCAMS = [
   "postsWeek": 188,
   "postsToday": 61,
   "lastPosted": "Nov 11, 1:35 PM",
-  "deleted_tg": false,
+  "deleted_tg": true,
   "deleted_ah": false,
   "deleted_checked": "2026-12-06",
   "tg_name": "MR BEN FREE ALERT \ud83d\udcca\ud83d\udcc8",
@@ -3072,7 +3583,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-19",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T19:32:10.230Z",
+  "telegram_status": "dead",
+  "banner": false
  },
  {
   "id": "TS-163",
@@ -3096,7 +3611,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-19",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-23T18:04:11.185Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-162",
@@ -3120,7 +3639,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-18",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T14:57:01.858Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-161",
@@ -3144,7 +3667,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-17",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T16:03:11.934Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-160",
@@ -3168,7 +3695,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-17",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-21T18:03:29.119Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-159",
@@ -3192,7 +3723,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-16",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-17T01:30:33.810Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-158",
@@ -3216,7 +3751,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-16",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-12T15:27:01.716Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-157",
@@ -3240,7 +3779,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-16",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-16T18:18:09.295Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-156",
@@ -3264,7 +3807,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-16",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-05T16:21:12.034Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-155",
@@ -3282,13 +3829,17 @@ window.SCAMS = [
   "lastPosted": null,
   "deleted_tg": false,
   "deleted_ah": false,
-  "deleted_checked": "2026-11-11",
+  "deleted_checked": "2026-12-06",
   "tg_name": "Precision Pips | Free Club",
   "tg_name_status": "found",
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-15",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "undetermined",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-154",
@@ -3312,7 +3863,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-15",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-05T01:52:48.197Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-153",
@@ -3336,7 +3891,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-15",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-02T19:30:14.367Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-152",
@@ -3360,7 +3919,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T15:19:23.907Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-151",
@@ -3384,7 +3947,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-16T19:49:45.097Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-150",
@@ -3402,13 +3969,17 @@ window.SCAMS = [
   "lastPosted": null,
   "deleted_tg": false,
   "deleted_ah": false,
-  "deleted_checked": "2026-11-11",
+  "deleted_checked": "2026-12-06",
   "tg_name": null,
   "tg_name_status": "private",
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-16",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "undetermined",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-149",
@@ -3432,7 +4003,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-148",
@@ -3456,7 +4031,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-14T14:07:51.750Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-147",
@@ -3480,7 +4059,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-146",
@@ -3504,7 +4087,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-14T10:44:17.386Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-145",
@@ -3528,7 +4115,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-144",
@@ -3552,7 +4143,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-143",
@@ -3576,7 +4171,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-142",
@@ -3600,7 +4199,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-141",
@@ -3624,7 +4227,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-140",
@@ -3648,7 +4255,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-139",
@@ -3672,7 +4283,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-138",
@@ -3696,7 +4311,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-22T13:30:23.004Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-137",
@@ -3720,7 +4339,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-136",
@@ -3736,7 +4359,7 @@ window.SCAMS = [
   "postsWeek": 0,
   "postsToday": 0,
   "lastPosted": null,
-  "deleted_tg": false,
+  "deleted_tg": true,
   "deleted_ah": true,
   "deleted_checked": "2026-12-06",
   "tg_name": null,
@@ -3744,7 +4367,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "dead",
+  "banner": true
  },
  {
   "id": "TS-135",
@@ -3768,7 +4395,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-134",
@@ -3792,7 +4423,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-133",
@@ -3816,7 +4451,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-132",
@@ -3840,7 +4479,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-131",
@@ -3864,7 +4507,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-130",
@@ -3888,7 +4535,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-129",
@@ -3912,7 +4563,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-128",
@@ -3936,7 +4591,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-127",
@@ -3960,7 +4619,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-126",
@@ -3984,7 +4647,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-125",
@@ -4008,7 +4675,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-124",
@@ -4032,7 +4703,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-123",
@@ -4048,7 +4723,7 @@ window.SCAMS = [
   "postsWeek": 0,
   "postsToday": 0,
   "lastPosted": null,
-  "deleted_tg": false,
+  "deleted_tg": true,
   "deleted_ah": true,
   "deleted_checked": "2026-12-06",
   "tg_name": null,
@@ -4056,7 +4731,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "dead",
+  "banner": true
  },
  {
   "id": "TS-122",
@@ -4080,7 +4759,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-121",
@@ -4104,7 +4787,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-120",
@@ -4128,7 +4815,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-119",
@@ -4152,7 +4843,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-118",
@@ -4176,7 +4871,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-117",
@@ -4200,7 +4899,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-116",
@@ -4224,7 +4927,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-115",
@@ -4248,7 +4955,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-114",
@@ -4272,7 +4983,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-113",
@@ -4296,7 +5011,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-112",
@@ -4320,7 +5039,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-111",
@@ -4344,7 +5067,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-110",
@@ -4368,7 +5095,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-109",
@@ -4392,7 +5123,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-108",
@@ -4416,7 +5151,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-107",
@@ -4440,7 +5179,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-106",
@@ -4464,7 +5207,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-105",
@@ -4488,7 +5235,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-104",
@@ -4512,7 +5263,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-103",
@@ -4536,7 +5291,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-102",
@@ -4560,7 +5319,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-101",
@@ -4584,7 +5347,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-100",
@@ -4608,7 +5375,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-099",
@@ -4632,7 +5403,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-098",
@@ -4656,7 +5431,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-097",
@@ -4680,7 +5459,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-096",
@@ -4704,7 +5487,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-095",
@@ -4728,7 +5515,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-094",
@@ -4752,7 +5543,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-093",
@@ -4776,7 +5571,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-092",
@@ -4800,7 +5599,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-091",
@@ -4824,7 +5627,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-090",
@@ -4848,7 +5655,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-089",
@@ -4872,7 +5683,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-088",
@@ -4896,7 +5711,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-087",
@@ -4920,7 +5739,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-086",
@@ -4944,7 +5767,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-085",
@@ -4968,7 +5795,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-21T03:04:34.540Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-084",
@@ -4992,7 +5823,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-02T21:39:51.105Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-083",
@@ -5016,7 +5851,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-21T17:13:07.003Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-082",
@@ -5040,7 +5879,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-14T09:32:01.936Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-081",
@@ -5064,7 +5907,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-27T17:55:39.641Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-080",
@@ -5088,7 +5935,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-04T14:52:37.144Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-079",
@@ -5112,7 +5963,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T20:31:30.979Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-078",
@@ -5136,7 +5991,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-02T13:59:26.593Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-077",
@@ -5160,7 +6019,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-02T17:21:08.876Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-076",
@@ -5184,7 +6047,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-02T11:53:56.862Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-075",
@@ -5208,7 +6075,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-08-24T12:37:31.995Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-074",
@@ -5232,7 +6103,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-06-05T08:13:10.076Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-073",
@@ -5256,7 +6131,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-07-30T15:44:08.204Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-072",
@@ -5280,7 +6159,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-07T07:20:08.959Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-071",
@@ -5304,7 +6187,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-10T04:56:11.360Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-070",
@@ -5328,7 +6215,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-08-14T13:54:00.927Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-069",
@@ -5352,7 +6243,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-05T20:43:01.843Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-068",
@@ -5376,7 +6271,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-18T09:55:34.929Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-067",
@@ -5400,7 +6299,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-27T15:11:42.420Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-066",
@@ -5424,7 +6327,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-11-30T19:33:09.699Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-065",
@@ -5448,7 +6355,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-17T18:07:04.518Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-064",
@@ -5472,7 +6383,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T00:40:27.975Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-063",
@@ -5488,7 +6403,7 @@ window.SCAMS = [
   "postsWeek": 0,
   "postsToday": 0,
   "lastPosted": null,
-  "deleted_tg": false,
+  "deleted_tg": true,
   "deleted_ah": false,
   "deleted_checked": "2026-12-06",
   "tg_name": null,
@@ -5496,7 +6411,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T21:03:31.599Z",
+  "telegram_status": "dead",
+  "banner": false
  },
  {
   "id": "TS-062",
@@ -5520,7 +6439,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-18T09:23:48.090Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-061",
@@ -5544,7 +6467,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-14T15:33:16.246Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-060",
@@ -5568,7 +6495,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-02T17:24:11.557Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-059",
@@ -5592,7 +6523,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-06-17T12:54:32.014Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-058",
@@ -5616,7 +6551,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-23T14:16:39.912Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-057",
@@ -5640,7 +6579,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-07-05T16:33:09.226Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-056",
@@ -5664,7 +6607,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-31T07:17:51.939Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-055",
@@ -5688,7 +6635,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-25T09:03:51.390Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-054",
@@ -5712,7 +6663,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-06-02T20:55:45.848Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-053",
@@ -5736,7 +6691,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-06-08T16:18:52.052Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-052",
@@ -5760,7 +6719,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-17T01:30:33.810Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-051",
@@ -5784,7 +6747,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-08-27T12:42:00.999Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-050",
@@ -5808,7 +6775,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-29T04:52:16.611Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-049",
@@ -5832,7 +6803,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-09T20:26:56.101Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-048",
@@ -5856,7 +6831,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T20:07:49.097Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-047",
@@ -5880,7 +6859,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-07-23T14:34:49.516Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-046",
@@ -5898,13 +6881,17 @@ window.SCAMS = [
   "lastPosted": null,
   "deleted_tg": false,
   "deleted_ah": false,
-  "deleted_checked": "2026-11-11",
+  "deleted_checked": "2026-12-06",
   "tg_name": null,
   "tg_name_status": "no_link",
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "undetermined",
+  "last_posted_at": null,
+  "telegram_status": "no_link",
+  "banner": false
  },
  {
   "id": "TS-045",
@@ -5928,7 +6915,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-11-30T21:14:01.514Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-044",
@@ -5952,7 +6943,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-05-29T14:29:48.189Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-043",
@@ -5976,7 +6971,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-05T13:53:54.213Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-042",
@@ -6000,7 +6999,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-23T01:15:54.413Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-041",
@@ -6024,7 +7027,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-12T19:22:05.554Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-040",
@@ -6048,7 +7055,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-30T20:21:44.502Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-039",
@@ -6072,7 +7083,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-03T05:36:43.412Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-038",
@@ -6096,7 +7111,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-08-24T22:03:31.178Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-037",
@@ -6120,7 +7139,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-18T23:44:07.225Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-036",
@@ -6144,7 +7167,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-04T14:41:16.999Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-035",
@@ -6168,7 +7195,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-09T18:44:23.886Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-034",
@@ -6192,7 +7223,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-21T13:21:52.784Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-033",
@@ -6216,7 +7251,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-21T16:29:00.173Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-032",
@@ -6240,7 +7279,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T12:52:23.135Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-031",
@@ -6264,7 +7307,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-07-31T17:43:06.192Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-030",
@@ -6288,7 +7335,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-08-31T14:27:52.183Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-029",
@@ -6312,7 +7363,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-06-05T00:22:04.655Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-028",
@@ -6336,7 +7391,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-08-05T14:08:28.042Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-027",
@@ -6360,7 +7419,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-18T02:40:07.617Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-026",
@@ -6384,7 +7447,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-08T15:10:49.881Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-025",
@@ -6408,7 +7475,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-07-03T15:25:28.491Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-024",
@@ -6432,7 +7503,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T15:41:23.102Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-023",
@@ -6456,7 +7531,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-06-30T09:43:56.587Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-022",
@@ -6480,7 +7559,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-12T23:23:41.642Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-021",
@@ -6504,7 +7587,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-06-12T12:39:38.583Z",
+  "telegram_status": "error",
+  "banner": true
  },
  {
   "id": "TS-020",
@@ -6528,7 +7615,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-01T22:10:41.548Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-019",
@@ -6552,7 +7643,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-07-30T03:12:08.973Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-018",
@@ -6576,7 +7671,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T19:03:53.437Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-017",
@@ -6600,7 +7699,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T02:41:45.259Z",
+  "telegram_status": "live",
+  "banner": false
  },
  {
   "id": "TS-016",
@@ -6624,7 +7727,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-30T13:54:34.570Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-015",
@@ -6648,7 +7755,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-27T16:24:22.921Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-014",
@@ -6672,7 +7783,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-04T15:49:50.904Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-013",
@@ -6696,7 +7811,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-06-04T16:03:30.781Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-012",
@@ -6720,7 +7839,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-11T22:37:42.332Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-011",
@@ -6744,7 +7867,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-15T22:06:53.629Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-010",
@@ -6768,7 +7895,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-06-09T17:04:23.237Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-009",
@@ -6792,7 +7923,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-28T20:28:32.904Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-008",
@@ -6816,7 +7951,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-29T14:18:11.909Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-007",
@@ -6840,7 +7979,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-01T14:27:43.638Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-006",
@@ -6864,7 +8007,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-07-03T23:42:04.021Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-005",
@@ -6888,7 +8035,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-09T15:06:48.417Z",
+  "telegram_status": "live",
+  "banner": true
  },
  {
   "id": "TS-004",
@@ -6912,7 +8063,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T16:15:59.570Z",
+  "telegram_status": "unobservable",
+  "banner": false
  },
  {
   "id": "TS-003",
@@ -6928,7 +8083,7 @@ window.SCAMS = [
   "postsWeek": 0,
   "postsToday": 0,
   "lastPosted": null,
-  "deleted_tg": false,
+  "deleted_tg": true,
   "deleted_ah": false,
   "deleted_checked": "2026-12-06",
   "tg_name": null,
@@ -6936,7 +8091,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-08-19T22:27:19.926Z",
+  "telegram_status": "dead",
+  "banner": true
  },
  {
   "id": "TS-002",
@@ -6960,7 +8119,11 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-06-03T19:27:53.838Z",
+  "telegram_status": "unobservable",
+  "banner": true
  },
  {
   "id": "TS-001",
@@ -6984,6 +8147,10 @@ window.SCAMS = [
   "tg_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-06-09T19:14:58.979Z",
+  "telegram_status": "live",
+  "banner": true
  }
 ];

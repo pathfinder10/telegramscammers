@@ -157,7 +157,7 @@ function nameLink(r){
   return '<span class="channame">NAME:</span> <b>'+esc(nm)+'</b>'+newBadge(r)+delHtml(r);
 }
 function rowHtml(r){
-  var bannedBanner = (r.deleted_ah) ? '<div class="banned-banner">BANNED</div>' : '';
+  var bannedBanner = (r.banner) ? '<div class="banned-banner">BANNED</div>' : '';
   return '<div class="card">'+bannedBanner+'<div class="chan">'+logoHtml(r)
   +'<span>'+titleLink(r)+newBadge(r)+delHtml(r)+' <span class="pill '+r.status+'">'+r.status+'</span><br>'
   +'<span class="muted">'+(subLine(r)?subLine(r)+' · ':'')+r.id+'</span><br>'
@@ -230,8 +230,8 @@ function copyLink(id,btn){ copyText(pageUrlFor(id), btn); }
 
 function tgReportText(r){
   var tgName = r.tg_name ? r.tg_name : tgText(r);
-  var del = (r.deleted_tg || r.deleted_ah)
-    ? 'Yes — ' + ((r.deleted_tg && r.deleted_ah) ? 'Telegram channel and AfterHour account deleted' : (r.deleted_tg ? 'Telegram channel deleted' : 'AfterHour account deleted')) + ' (verified ' + (r.deleted_checked || '') + ')'
+  var del = (r.deleted_tg || r.banner)
+    ? 'Yes — ' + ((r.deleted_tg && r.deleted_ah) ? 'Telegram channel and AfterHour account deleted' : (r.deleted_tg ? 'Telegram channel deleted' : (r.activity_status==='inactive_7d' ? 'No AfterHour post in 7+ days (last post ' + (r.last_posted_at||'').slice(0,10) + ')' : 'AfterHour account gone'))) + ' (verified ' + (r.deleted_checked || '') + ')'
     : 'No — still listed as of ' + (r.deleted_checked || 'Nov 11, 2026');
   var lines = [
     'Telegram scam channel report',

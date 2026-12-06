@@ -9,7 +9,9 @@
    "followers": 0,
    "created": "2026-08-20",
    "size": 1,
-   "listing_id": "TS-086"
+   "listing_id": "TS-086",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:Alexbell",
@@ -20,7 +22,9 @@
    "followers": 0,
    "created": "2026-06-06",
    "size": 1,
-   "listing_id": "TS-087"
+   "listing_id": "TS-087",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:alexright",
@@ -31,7 +35,9 @@
    "followers": 0,
    "created": "2026-06-26",
    "size": 1,
-   "listing_id": "TS-130"
+   "listing_id": "TS-130",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:alldaygains",
@@ -42,7 +48,9 @@
    "followers": 0,
    "created": "2026-10-17",
    "size": 1,
-   "listing_id": "TS-160"
+   "listing_id": "TS-160",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:alpha6",
@@ -53,7 +61,9 @@
    "followers": 4,
    "created": "2026-06-08",
    "size": 1,
-   "listing_id": "TS-001"
+   "listing_id": "TS-001",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Alpha_Queeni",
@@ -64,7 +74,9 @@
    "followers": 0,
    "created": "2026-11-19",
    "size": 1,
-   "listing_id": "TS-229"
+   "listing_id": "TS-229",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:AlphaExpert866",
@@ -75,7 +87,9 @@
    "followers": 0,
    "created": "2026-10-19",
    "size": 1,
-   "listing_id": "TS-190"
+   "listing_id": "TS-190",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:AlphaMaster274",
@@ -86,7 +100,9 @@
    "followers": 0,
    "created": "2026-11-01",
    "size": 1,
-   "listing_id": "TS-187"
+   "listing_id": "TS-187",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:alphasyndicatetrd",
@@ -97,7 +113,9 @@
    "followers": null,
    "created": "2026-06-03",
    "size": 1,
-   "listing_id": "TS-002"
+   "listing_id": "TS-002",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:alphatrades01",
@@ -108,7 +126,9 @@
    "followers": 0,
    "created": "2026-11-08",
    "size": 1,
-   "listing_id": "TS-213"
+   "listing_id": "TS-213",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:apexequity",
@@ -119,7 +139,9 @@
    "followers": 1,
    "created": "2026-10-14",
    "size": 1,
-   "listing_id": "TS-156"
+   "listing_id": "TS-156",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:APEXSTOCKHUB",
@@ -130,7 +152,9 @@
    "followers": 1,
    "created": "2026-08-02",
    "size": 1,
-   "listing_id": "TS-003"
+   "listing_id": "TS-003",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Apextrade3",
@@ -141,7 +165,9 @@
    "followers": null,
    "created": "2026-09-24",
    "size": 1,
-   "listing_id": "TS-004"
+   "listing_id": "TS-004",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Apextrader67",
@@ -152,7 +178,9 @@
    "followers": 1,
    "created": "2026-06-30",
    "size": 1,
-   "listing_id": "TS-088"
+   "listing_id": "TS-088",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:apexvault",
@@ -163,7 +191,9 @@
    "followers": 0,
    "created": "2026-11-14",
    "size": 1,
-   "listing_id": "TS-221"
+   "listing_id": "TS-221",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Arviontradez",
@@ -174,7 +204,9 @@
    "followers": 0,
    "created": "2026-11-10",
    "size": 1,
-   "listing_id": "TS-217"
+   "listing_id": "TS-217",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:atlasedgefx",
@@ -185,7 +217,9 @@
    "followers": 0,
    "created": "2026-10-29",
    "size": 1,
-   "listing_id": "TS-191"
+   "listing_id": "TS-191",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:axisalgorithmictrade",
@@ -196,7 +230,9 @@
    "followers": 5,
    "created": "2026-09-28",
    "size": 1,
-   "listing_id": "TS-005"
+   "listing_id": "TS-005",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:BeartrapThrasher36",
@@ -207,7 +243,9 @@
    "followers": 7,
    "created": "2026-08-19",
    "size": 1,
-   "listing_id": "TS-089"
+   "listing_id": "TS-089",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:beatdaodds",
@@ -218,7 +256,9 @@
    "followers": null,
    "created": "2026-06-30",
    "size": 1,
-   "listing_id": "TS-006"
+   "listing_id": "TS-006",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:BIGKILLS",
@@ -229,7 +269,9 @@
    "followers": 0,
    "created": "2026-11-05",
    "size": 1,
-   "listing_id": "TS-204"
+   "listing_id": "TS-204",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Bigmovefx",
@@ -240,7 +282,9 @@
    "followers": 3,
    "created": "2026-11-01",
    "size": 1,
-   "listing_id": "TS-194"
+   "listing_id": "TS-194",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:bigsimms",
@@ -251,7 +295,9 @@
    "followers": 0,
    "created": "2026-11-04",
    "size": 1,
-   "listing_id": "TS-209"
+   "listing_id": "TS-209",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:black_card07",
@@ -262,7 +308,9 @@
    "followers": 0,
    "created": "2026-09-30",
    "size": 1,
-   "listing_id": "TS-007"
+   "listing_id": "TS-007",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:blockwave01",
@@ -273,7 +321,9 @@
    "followers": 0,
    "created": "2026-09-25",
    "size": 1,
-   "listing_id": "TS-008"
+   "listing_id": "TS-008",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:BNICE02",
@@ -284,7 +334,9 @@
    "followers": 1,
    "created": "2026-11-05",
    "size": 1,
-   "listing_id": "TS-200"
+   "listing_id": "TS-200",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Bnice2",
@@ -295,7 +347,9 @@
    "followers": 0,
    "created": "2026-10-18",
    "size": 1,
-   "listing_id": "TS-171"
+   "listing_id": "TS-171",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:bobsignals21",
@@ -306,7 +360,9 @@
    "followers": 7,
    "created": "2026-08-19",
    "size": 1,
-   "listing_id": "TS-131"
+   "listing_id": "TS-131",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:BondMaster355",
@@ -317,7 +373,9 @@
    "followers": null,
    "created": "2026-09-25",
    "size": 1,
-   "listing_id": "TS-009"
+   "listing_id": "TS-009",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:BrokerageOrator414",
@@ -328,7 +386,9 @@
    "followers": 0,
    "created": "2026-10-26",
    "size": 1,
-   "listing_id": "TS-182"
+   "listing_id": "TS-182",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Capitalguru",
@@ -339,7 +399,9 @@
    "followers": null,
    "created": "2026-06-09",
    "size": 1,
-   "listing_id": "TS-010"
+   "listing_id": "TS-010",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:CapitalNavigator415",
@@ -350,7 +412,9 @@
    "followers": 0,
    "created": "2026-08-20",
    "size": 1,
-   "listing_id": "TS-090"
+   "listing_id": "TS-090",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:ChartX",
@@ -361,7 +425,9 @@
    "followers": null,
    "created": "2026-10-02",
    "size": 1,
-   "listing_id": "TS-011"
+   "listing_id": "TS-011",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:ClintAwana",
@@ -372,7 +438,9 @@
    "followers": null,
    "created": "2026-09-08",
    "size": 1,
-   "listing_id": "TS-012"
+   "listing_id": "TS-012",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:clintonstocks2",
@@ -383,7 +451,9 @@
    "followers": 1,
    "created": "2026-06-04",
    "size": 1,
-   "listing_id": "TS-013"
+   "listing_id": "TS-013",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:clone1",
@@ -394,7 +464,9 @@
    "followers": null,
    "created": "2026-08-10",
    "size": 1,
-   "listing_id": "TS-014"
+   "listing_id": "TS-014",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:cont",
@@ -405,7 +477,9 @@
    "followers": null,
    "created": null,
    "size": 1,
-   "listing_id": "TS-150"
+   "listing_id": "TS-150",
+   "activity_status": "undetermined",
+   "banner": false
   },
   {
    "id": "ah:cooper_",
@@ -416,7 +490,9 @@
    "followers": null,
    "created": "2026-09-07",
    "size": 1,
-   "listing_id": "TS-015"
+   "listing_id": "TS-015",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:CRESTOPTIONS",
@@ -427,7 +503,9 @@
    "followers": 0,
    "created": "2026-09-21",
    "size": 1,
-   "listing_id": "TS-016"
+   "listing_id": "TS-016",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:crestoverload",
@@ -438,7 +516,9 @@
    "followers": 0,
    "created": "2026-09-30",
    "size": 1,
-   "listing_id": "TS-017"
+   "listing_id": "TS-017",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:CrownCapital",
@@ -449,7 +529,9 @@
    "followers": 1,
    "created": "2026-10-19",
    "size": 1,
-   "listing_id": "TS-192"
+   "listing_id": "TS-192",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:CryptoGodjohn",
@@ -460,7 +542,9 @@
    "followers": 0,
    "created": "2026-10-22",
    "size": 1,
-   "listing_id": "TS-226"
+   "listing_id": "TS-226",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:CStrades",
@@ -471,7 +555,9 @@
    "followers": 2,
    "created": "2026-11-02",
    "size": 1,
-   "listing_id": "TS-193"
+   "listing_id": "TS-193",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:DannyCWayne",
@@ -482,7 +568,9 @@
    "followers": 0,
    "created": "2026-10-03",
    "size": 1,
-   "listing_id": "TS-018"
+   "listing_id": "TS-018",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:DE_GAINERS",
@@ -493,7 +581,9 @@
    "followers": 1,
    "created": "2026-07-29",
    "size": 1,
-   "listing_id": "TS-091"
+   "listing_id": "TS-091",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:DE_GAINERS101",
@@ -504,7 +594,9 @@
    "followers": 2,
    "created": "2026-07-29",
    "size": 1,
-   "listing_id": "TS-092"
+   "listing_id": "TS-092",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:dennisbtc",
@@ -515,7 +607,9 @@
    "followers": 1,
    "created": "2026-07-15",
    "size": 1,
-   "listing_id": "TS-019"
+   "listing_id": "TS-019",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:DGainers",
@@ -526,7 +620,9 @@
    "followers": 1,
    "created": "2026-10-01",
    "size": 1,
-   "listing_id": "TS-020"
+   "listing_id": "TS-020",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:DocICU",
@@ -537,7 +633,9 @@
    "followers": 72,
    "created": "2025-01-04",
    "size": 1,
-   "listing_id": "TS-021"
+   "listing_id": "TS-021",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:EARNERS",
@@ -548,7 +646,9 @@
    "followers": 6,
    "created": "2026-08-31",
    "size": 1,
-   "listing_id": "TS-093"
+   "listing_id": "TS-093",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:Einsteinofwallstreet",
@@ -559,7 +659,9 @@
    "followers": 1,
    "created": "2026-10-08",
    "size": 1,
-   "listing_id": "TS-022"
+   "listing_id": "TS-022",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:EntryParagon687",
@@ -570,7 +672,9 @@
    "followers": 0,
    "created": "2026-10-31",
    "size": 1,
-   "listing_id": "TS-184"
+   "listing_id": "TS-184",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:EntryScholar477",
@@ -581,7 +685,9 @@
    "followers": 1,
    "created": "2026-06-27",
    "size": 1,
-   "listing_id": "TS-094"
+   "listing_id": "TS-094",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:EntrySpy862",
@@ -592,7 +698,9 @@
    "followers": 1,
    "created": "2026-09-29",
    "size": 1,
-   "listing_id": "TS-095"
+   "listing_id": "TS-095",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:everyoptuo",
@@ -603,7 +711,9 @@
    "followers": 1,
    "created": "2026-10-16",
    "size": 1,
-   "listing_id": "TS-168"
+   "listing_id": "TS-168",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:ExitSurfer308",
@@ -614,7 +724,9 @@
    "followers": 0,
    "created": "2026-06-26",
    "size": 1,
-   "listing_id": "TS-023"
+   "listing_id": "TS-023",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:ExitTitan000",
@@ -625,7 +737,9 @@
    "followers": 4,
    "created": "2026-09-24",
    "size": 1,
-   "listing_id": "TS-024"
+   "listing_id": "TS-024",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:falcon01",
@@ -636,7 +750,9 @@
    "followers": 0,
    "created": "2026-07-03",
    "size": 1,
-   "listing_id": "TS-025"
+   "listing_id": "TS-025",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:FinanceParagon611",
@@ -647,7 +763,9 @@
    "followers": 8,
    "created": "2026-07-28",
    "size": 1,
-   "listing_id": "TS-096"
+   "listing_id": "TS-096",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:FiscalPlayer50",
@@ -658,7 +776,9 @@
    "followers": 4,
    "created": "2026-06-19",
    "size": 1,
-   "listing_id": "TS-097"
+   "listing_id": "TS-097",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:G_alert",
@@ -669,7 +789,9 @@
    "followers": 4,
    "created": "2026-08-28",
    "size": 1,
-   "listing_id": "TS-099"
+   "listing_id": "TS-099",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:GAINERS1",
@@ -680,7 +802,9 @@
    "followers": 1,
    "created": "2026-08-25",
    "size": 1,
-   "listing_id": "TS-098"
+   "listing_id": "TS-098",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:gamma_sphere0",
@@ -691,7 +815,9 @@
    "followers": 0,
    "created": "2026-10-06",
    "size": 1,
-   "listing_id": "TS-026"
+   "listing_id": "TS-026",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:gammalart",
@@ -702,7 +828,9 @@
    "followers": 0,
    "created": "2026-10-12",
    "size": 1,
-   "listing_id": "TS-027"
+   "listing_id": "TS-027",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:gammalart0",
@@ -713,7 +841,9 @@
    "followers": 0,
    "created": "2026-10-12",
    "size": 1,
-   "listing_id": "TS-153"
+   "listing_id": "TS-153",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:gammash",
@@ -724,7 +854,9 @@
    "followers": 0,
    "created": "2026-07-31",
    "size": 1,
-   "listing_id": "TS-132"
+   "listing_id": "TS-132",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:gammaspere",
@@ -735,7 +867,9 @@
    "followers": 0,
    "created": "2026-07-14",
    "size": 1,
-   "listing_id": "TS-028"
+   "listing_id": "TS-028",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:gammasphere47",
@@ -746,7 +880,9 @@
    "followers": 1,
    "created": "2026-08-13",
    "size": 1,
-   "listing_id": "TS-133"
+   "listing_id": "TS-133",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:goodname",
@@ -757,7 +893,9 @@
    "followers": 2,
    "created": "2026-10-25",
    "size": 1,
-   "listing_id": "TS-196"
+   "listing_id": "TS-196",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:GreenPump",
@@ -768,7 +906,9 @@
    "followers": 7,
    "created": "2026-10-21",
    "size": 1,
-   "listing_id": "TS-170"
+   "listing_id": "TS-170",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:hamiltonstock",
@@ -779,7 +919,9 @@
    "followers": 2,
    "created": "2026-06-04",
    "size": 1,
-   "listing_id": "TS-029"
+   "listing_id": "TS-029",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:helpinghand",
@@ -790,7 +932,9 @@
    "followers": null,
    "created": "2026-08-28",
    "size": 1,
-   "listing_id": "TS-030"
+   "listing_id": "TS-030",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:hiddenzon",
@@ -801,7 +945,9 @@
    "followers": 1,
    "created": "2026-07-28",
    "size": 1,
-   "listing_id": "TS-031"
+   "listing_id": "TS-031",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:InvestorChampion242",
@@ -812,7 +958,9 @@
    "followers": 0,
    "created": "2026-11-10",
    "size": 1,
-   "listing_id": "TS-231"
+   "listing_id": "TS-231",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:jackieshaw",
@@ -823,7 +971,9 @@
    "followers": null,
    "created": "2026-10-02",
    "size": 1,
-   "listing_id": "TS-032"
+   "listing_id": "TS-032",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Jackson87",
@@ -834,7 +984,9 @@
    "followers": 0,
    "created": "2026-04-22",
    "size": 1,
-   "listing_id": "TS-033"
+   "listing_id": "TS-033",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Jax4",
@@ -845,7 +997,9 @@
    "followers": 0,
    "created": "2026-10-27",
    "size": 1,
-   "listing_id": "TS-176"
+   "listing_id": "TS-176",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:jerryright",
@@ -856,7 +1010,9 @@
    "followers": 1,
    "created": "2026-06-29",
    "size": 1,
-   "listing_id": "TS-134"
+   "listing_id": "TS-134",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:justprime",
@@ -867,7 +1023,9 @@
    "followers": null,
    "created": "2026-09-27",
    "size": 1,
-   "listing_id": "TS-034"
+   "listing_id": "TS-034",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:KapGain",
@@ -878,7 +1036,9 @@
    "followers": 0,
    "created": "2026-10-01",
    "size": 1,
-   "listing_id": "TS-035"
+   "listing_id": "TS-035",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:KC_trade",
@@ -889,7 +1049,9 @@
    "followers": 0,
    "created": "2026-08-10",
    "size": 1,
-   "listing_id": "TS-166"
+   "listing_id": "TS-166",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Kor_yphe23",
@@ -900,7 +1062,9 @@
    "followers": 0,
    "created": "2026-06-26",
    "size": 1,
-   "listing_id": "TS-036"
+   "listing_id": "TS-036",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:levbryce",
@@ -911,7 +1075,9 @@
    "followers": 0,
    "created": "2026-10-25",
    "size": 1,
-   "listing_id": "TS-172"
+   "listing_id": "TS-172",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:levpat",
@@ -922,7 +1088,9 @@
    "followers": 0,
    "created": "2026-10-26",
    "size": 1,
-   "listing_id": "TS-177"
+   "listing_id": "TS-177",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Libertytrader",
@@ -933,7 +1101,9 @@
    "followers": 1,
    "created": "2026-09-22",
    "size": 1,
-   "listing_id": "TS-100"
+   "listing_id": "TS-100",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:Macro_Mechanics",
@@ -944,7 +1114,9 @@
    "followers": 8,
    "created": "2026-08-15",
    "size": 1,
-   "listing_id": "TS-219"
+   "listing_id": "TS-219",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:MarginConqueror948",
@@ -955,7 +1127,9 @@
    "followers": 0,
    "created": "2026-09-18",
    "size": 1,
-   "listing_id": "TS-037"
+   "listing_id": "TS-037",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:MarginDreamer243",
@@ -966,7 +1140,9 @@
    "followers": 3,
    "created": "2026-07-06",
    "size": 1,
-   "listing_id": "TS-105"
+   "listing_id": "TS-105",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:MARS_LEE",
@@ -977,7 +1153,9 @@
    "followers": 3,
    "created": "2026-08-18",
    "size": 1,
-   "listing_id": "TS-101"
+   "listing_id": "TS-101",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:masais",
@@ -988,7 +1166,9 @@
    "followers": 2,
    "created": "2026-08-29",
    "size": 1,
-   "listing_id": "TS-136"
+   "listing_id": "TS-136",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:Maverick_chambl",
@@ -999,7 +1179,9 @@
    "followers": 0,
    "created": "2026-08-12",
    "size": 1,
-   "listing_id": "TS-106"
+   "listing_id": "TS-106",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:Maverick_chamble",
@@ -1010,7 +1192,9 @@
    "followers": 0,
    "created": "2026-08-10",
    "size": 1,
-   "listing_id": "TS-107"
+   "listing_id": "TS-107",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:MAYA_BLAKE",
@@ -1021,7 +1205,9 @@
    "followers": 0,
    "created": "2026-08-24",
    "size": 1,
-   "listing_id": "TS-038"
+   "listing_id": "TS-038",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Meden",
@@ -1032,7 +1218,9 @@
    "followers": 0,
    "created": "2026-11-11",
    "size": 1,
-   "listing_id": "TS-212"
+   "listing_id": "TS-212",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:micheal0",
@@ -1043,7 +1231,9 @@
    "followers": 0,
    "created": "2026-10-28",
    "size": 1,
-   "listing_id": "TS-178"
+   "listing_id": "TS-178",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Michealanderson",
@@ -1054,7 +1244,9 @@
    "followers": 16,
    "created": "2026-09-29",
    "size": 1,
-   "listing_id": "TS-039"
+   "listing_id": "TS-039",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Micheall",
@@ -1065,7 +1257,9 @@
    "followers": 4,
    "created": "2026-10-19",
    "size": 1,
-   "listing_id": "TS-173"
+   "listing_id": "TS-173",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:MISTER_GAIN",
@@ -1076,7 +1270,9 @@
    "followers": 4,
    "created": "2026-09-28",
    "size": 1,
-   "listing_id": "TS-040"
+   "listing_id": "TS-040",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Mogan",
@@ -1087,7 +1283,9 @@
    "followers": 0,
    "created": "2026-10-16",
    "size": 1,
-   "listing_id": "TS-163"
+   "listing_id": "TS-163",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:MOLLY_",
@@ -1098,7 +1296,9 @@
    "followers": 2,
    "created": "2026-08-12",
    "size": 1,
-   "listing_id": "TS-102"
+   "listing_id": "TS-102",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:MomentumWhisper145",
@@ -1109,7 +1309,9 @@
    "followers": 0,
    "created": "2026-10-09",
    "size": 1,
-   "listing_id": "TS-041"
+   "listing_id": "TS-041",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:money_maker",
@@ -1120,7 +1322,9 @@
    "followers": null,
    "created": "2026-10-10",
    "size": 1,
-   "listing_id": "TS-042"
+   "listing_id": "TS-042",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:MOONWALKER02",
@@ -1131,7 +1335,9 @@
    "followers": 7,
    "created": "2026-06-29",
    "size": 1,
-   "listing_id": "TS-103"
+   "listing_id": "TS-103",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:moonwalker17",
@@ -1142,7 +1348,9 @@
    "followers": 0,
    "created": "2026-06-25",
    "size": 1,
-   "listing_id": "TS-137"
+   "listing_id": "TS-137",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:moonwalker7",
@@ -1153,7 +1361,9 @@
    "followers": null,
    "created": "2026-09-28",
    "size": 1,
-   "listing_id": "TS-043"
+   "listing_id": "TS-043",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:morisoptions",
@@ -1164,7 +1374,9 @@
    "followers": 0,
    "created": "2026-11-01",
    "size": 1,
-   "listing_id": "TS-188"
+   "listing_id": "TS-188",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:mQC",
@@ -1175,7 +1387,9 @@
    "followers": 0,
    "created": "2026-09-13",
    "size": 1,
-   "listing_id": "TS-135"
+   "listing_id": "TS-135",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:mr_ben_signal",
@@ -1186,7 +1400,9 @@
    "followers": 0,
    "created": "2026-10-12",
    "size": 1,
-   "listing_id": "TS-164"
+   "listing_id": "TS-164",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:MR_BINCO52",
@@ -1197,7 +1413,9 @@
    "followers": 10,
    "created": "2026-08-19",
    "size": 1,
-   "listing_id": "TS-104"
+   "listing_id": "TS-104",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:mr_bob32",
@@ -1208,7 +1426,9 @@
    "followers": 1,
    "created": "2026-05-29",
    "size": 1,
-   "listing_id": "TS-044"
+   "listing_id": "TS-044",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:mr_bobb1",
@@ -1219,7 +1439,9 @@
    "followers": 1,
    "created": "2026-10-14",
    "size": 1,
-   "listing_id": "TS-154"
+   "listing_id": "TS-154",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:mr_danstock",
@@ -1230,7 +1452,9 @@
    "followers": 0,
    "created": "2026-11-05",
    "size": 1,
-   "listing_id": "TS-201"
+   "listing_id": "TS-201",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:MR_FORTUNE",
@@ -1241,7 +1465,9 @@
    "followers": 5,
    "created": "2026-10-07",
    "size": 1,
-   "listing_id": "TS-045"
+   "listing_id": "TS-045",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Mr_Gains",
@@ -1252,7 +1478,9 @@
    "followers": 1,
    "created": "2026-08-10",
    "size": 1,
-   "listing_id": "TS-110"
+   "listing_id": "TS-110",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:Mr_pri",
@@ -1263,7 +1491,9 @@
    "followers": null,
    "created": null,
    "size": 1,
-   "listing_id": "TS-046"
+   "listing_id": "TS-046",
+   "activity_status": "undetermined",
+   "banner": false
   },
   {
    "id": "ah:Mr_Q1",
@@ -1274,7 +1504,9 @@
    "followers": 0,
    "created": "2026-07-17",
    "size": 1,
-   "listing_id": "TS-047"
+   "listing_id": "TS-047",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:mrashmore",
@@ -1285,7 +1517,9 @@
    "followers": 0,
    "created": "2026-11-04",
    "size": 1,
-   "listing_id": "TS-195"
+   "listing_id": "TS-195",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Mrbobsignals",
@@ -1296,7 +1530,9 @@
    "followers": 0,
    "created": "2026-07-19",
    "size": 1,
-   "listing_id": "TS-111"
+   "listing_id": "TS-111",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:MrCashFlow1",
@@ -1307,7 +1543,9 @@
    "followers": 2,
    "created": "2026-08-25",
    "size": 1,
-   "listing_id": "TS-108"
+   "listing_id": "TS-108",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:MrGonzo01",
@@ -1318,7 +1556,9 @@
    "followers": 7,
    "created": "2026-08-18",
    "size": 1,
-   "listing_id": "TS-109"
+   "listing_id": "TS-109",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:mrkq",
@@ -1329,7 +1569,9 @@
    "followers": 1,
    "created": "2026-08-12",
    "size": 1,
-   "listing_id": "TS-138"
+   "listing_id": "TS-138",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:MrRyan",
@@ -1340,7 +1582,9 @@
    "followers": 0,
    "created": "2026-11-10",
    "size": 1,
-   "listing_id": "TS-214"
+   "listing_id": "TS-214",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Mrsteele",
@@ -1351,7 +1595,9 @@
    "followers": 12,
    "created": "2026-08-21",
    "size": 1,
-   "listing_id": "TS-112"
+   "listing_id": "TS-112",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:NexD",
@@ -1362,7 +1608,9 @@
    "followers": null,
    "created": "2026-08-18",
    "size": 1,
-   "listing_id": "TS-048"
+   "listing_id": "TS-048",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Nexmarket",
@@ -1373,7 +1621,9 @@
    "followers": 0,
    "created": "2026-11-19",
    "size": 1,
-   "listing_id": "TS-230"
+   "listing_id": "TS-230",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:noguesswork3",
@@ -1384,7 +1634,9 @@
    "followers": null,
    "created": "2026-10-08",
    "size": 1,
-   "listing_id": "TS-049"
+   "listing_id": "TS-049",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:nostress_profits",
@@ -1395,7 +1647,9 @@
    "followers": null,
    "created": "2026-09-10",
    "size": 1,
-   "listing_id": "TS-050"
+   "listing_id": "TS-050",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:ODTETRADE",
@@ -1406,7 +1660,9 @@
    "followers": 1,
    "created": "2026-11-05",
    "size": 1,
-   "listing_id": "TS-202"
+   "listing_id": "TS-202",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Olivia_Fx",
@@ -1417,7 +1673,9 @@
    "followers": 0,
    "created": "2026-11-08",
    "size": 1,
-   "listing_id": "TS-205"
+   "listing_id": "TS-205",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:OptionCatalyst396",
@@ -1428,7 +1686,9 @@
    "followers": 6,
    "created": "2026-08-12",
    "size": 1,
-   "listing_id": "TS-113"
+   "listing_id": "TS-113",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:optiongains",
@@ -1439,7 +1699,9 @@
    "followers": 5,
    "created": "2026-10-16",
    "size": 1,
-   "listing_id": "TS-157"
+   "listing_id": "TS-157",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Owenmoshey",
@@ -1450,7 +1712,9 @@
    "followers": 1,
    "created": "2026-08-26",
    "size": 1,
-   "listing_id": "TS-051"
+   "listing_id": "TS-051",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:PAVELSTOCK",
@@ -1461,7 +1725,9 @@
    "followers": 4,
    "created": "2026-11-09",
    "size": 1,
-   "listing_id": "TS-222"
+   "listing_id": "TS-222",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:pecolaprofits",
@@ -1472,7 +1738,9 @@
    "followers": 0,
    "created": "2026-09-21",
    "size": 1,
-   "listing_id": "TS-159"
+   "listing_id": "TS-159",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:pecolastocks",
@@ -1483,7 +1751,9 @@
    "followers": null,
    "created": "2026-09-21",
    "size": 1,
-   "listing_id": "TS-052"
+   "listing_id": "TS-052",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Pentagon",
@@ -1494,7 +1764,9 @@
    "followers": null,
    "created": "2026-06-07",
    "size": 1,
-   "listing_id": "TS-053"
+   "listing_id": "TS-053",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:PERFICIENT",
@@ -1505,7 +1777,9 @@
    "followers": 0,
    "created": "2026-10-11",
    "size": 1,
-   "listing_id": "TS-179"
+   "listing_id": "TS-179",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:PhtSamuel",
@@ -1516,7 +1790,9 @@
    "followers": 5,
    "created": "2026-08-20",
    "size": 1,
-   "listing_id": "TS-114"
+   "listing_id": "TS-114",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:PivotalFX",
@@ -1527,7 +1803,9 @@
    "followers": null,
    "created": "2026-06-02",
    "size": 1,
-   "listing_id": "TS-054"
+   "listing_id": "TS-054",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:PortfolioAnalyst18",
@@ -1538,7 +1816,9 @@
    "followers": null,
    "created": "2026-09-18",
    "size": 1,
-   "listing_id": "TS-055"
+   "listing_id": "TS-055",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Pratt_stock",
@@ -1549,7 +1829,9 @@
    "followers": null,
    "created": "2026-08-11",
    "size": 1,
-   "listing_id": "TS-056"
+   "listing_id": "TS-056",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:PrecisionPipsClub01",
@@ -1560,7 +1842,9 @@
    "followers": null,
    "created": null,
    "size": 1,
-   "listing_id": "TS-155"
+   "listing_id": "TS-155",
+   "activity_status": "undetermined",
+   "banner": false
   },
   {
    "id": "ah:primecapital",
@@ -1571,7 +1855,9 @@
    "followers": 0,
    "created": "2026-10-28",
    "size": 1,
-   "listing_id": "TS-180"
+   "listing_id": "TS-180",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Primestocks",
@@ -1582,7 +1868,9 @@
    "followers": null,
    "created": "2026-07-05",
    "size": 1,
-   "listing_id": "TS-057"
+   "listing_id": "TS-057",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:primestockss",
@@ -1593,7 +1881,9 @@
    "followers": 0,
    "created": "2026-10-22",
    "size": 1,
-   "listing_id": "TS-174"
+   "listing_id": "TS-174",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:primex2",
@@ -1604,7 +1894,9 @@
    "followers": 2,
    "created": "2026-08-08",
    "size": 1,
-   "listing_id": "TS-139"
+   "listing_id": "TS-139",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:profitpathfinder03",
@@ -1615,7 +1907,9 @@
    "followers": null,
    "created": "2026-09-29",
    "size": 1,
-   "listing_id": "TS-058"
+   "listing_id": "TS-058",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Quantaris",
@@ -1626,7 +1920,9 @@
    "followers": 0,
    "created": "2026-03-08",
    "size": 1,
-   "listing_id": "TS-228"
+   "listing_id": "TS-228",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:raven_",
@@ -1637,7 +1933,9 @@
    "followers": 4,
    "created": "2026-10-14",
    "size": 1,
-   "listing_id": "TS-151"
+   "listing_id": "TS-151",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:remy1",
@@ -1648,7 +1946,9 @@
    "followers": 0,
    "created": "2026-06-17",
    "size": 1,
-   "listing_id": "TS-059"
+   "listing_id": "TS-059",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:ResistanceSplicer912",
@@ -1659,7 +1959,9 @@
    "followers": 0,
    "created": "2026-08-22",
    "size": 1,
-   "listing_id": "TS-115"
+   "listing_id": "TS-115",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:ReversalHustler458",
@@ -1670,7 +1972,9 @@
    "followers": 0,
    "created": "2026-10-14",
    "size": 1,
-   "listing_id": "TS-152"
+   "listing_id": "TS-152",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:ReversalPlayer615",
@@ -1681,7 +1985,9 @@
    "followers": 16,
    "created": "2026-09-29",
    "size": 1,
-   "listing_id": "TS-060"
+   "listing_id": "TS-060",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:RiskGuru204",
@@ -1692,7 +1998,9 @@
    "followers": 0,
    "created": "2026-08-28",
    "size": 1,
-   "listing_id": "TS-116"
+   "listing_id": "TS-116",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:Rixk",
@@ -1703,7 +2011,9 @@
    "followers": null,
    "created": "2026-10-01",
    "size": 1,
-   "listing_id": "TS-061"
+   "listing_id": "TS-061",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Ronk",
@@ -1714,7 +2024,9 @@
    "followers": null,
    "created": "2026-09-16",
    "size": 1,
-   "listing_id": "TS-062"
+   "listing_id": "TS-062",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Seneri",
@@ -1725,7 +2037,9 @@
    "followers": 36,
    "created": "2026-09-25",
    "size": 1,
-   "listing_id": "TS-063"
+   "listing_id": "TS-063",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:seven33",
@@ -1736,7 +2050,9 @@
    "followers": null,
    "created": "2026-10-04",
    "size": 1,
-   "listing_id": "TS-064"
+   "listing_id": "TS-064",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:seven778",
@@ -1747,7 +2063,9 @@
    "followers": 1,
    "created": "2026-09-16",
    "size": 1,
-   "listing_id": "TS-140"
+   "listing_id": "TS-140",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:shaw12",
@@ -1758,7 +2076,9 @@
    "followers": null,
    "created": "2026-09-16",
    "size": 1,
-   "listing_id": "TS-065"
+   "listing_id": "TS-065",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Shaytrades",
@@ -1769,7 +2089,9 @@
    "followers": 2,
    "created": "2026-11-04",
    "size": 1,
-   "listing_id": "TS-197"
+   "listing_id": "TS-197",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:ShortJuggler37",
@@ -1780,7 +2102,9 @@
    "followers": 1,
    "created": "2026-06-25",
    "size": 1,
-   "listing_id": "TS-121"
+   "listing_id": "TS-121",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:SHUMDY09",
@@ -1791,7 +2115,9 @@
    "followers": 1,
    "created": "2026-06-25",
    "size": 1,
-   "listing_id": "TS-117"
+   "listing_id": "TS-117",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:SHUMDY26",
@@ -1802,7 +2128,9 @@
    "followers": 8,
    "created": "2026-06-09",
    "size": 1,
-   "listing_id": "TS-118"
+   "listing_id": "TS-118",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:SHUMDY40",
@@ -1813,7 +2141,9 @@
    "followers": 0,
    "created": "2026-06-16",
    "size": 1,
-   "listing_id": "TS-119"
+   "listing_id": "TS-119",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:SHUMDY99",
@@ -1824,7 +2154,9 @@
    "followers": 1,
    "created": "2026-06-03",
    "size": 1,
-   "listing_id": "TS-120"
+   "listing_id": "TS-120",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:SignalParagon341",
@@ -1835,7 +2167,9 @@
    "followers": 0,
    "created": "2026-10-30",
    "size": 1,
-   "listing_id": "TS-185"
+   "listing_id": "TS-185",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:SignalPlanner95",
@@ -1846,7 +2180,9 @@
    "followers": 16,
    "created": "2026-09-30",
    "size": 1,
-   "listing_id": "TS-066"
+   "listing_id": "TS-066",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:skynet11",
@@ -1857,7 +2193,9 @@
    "followers": null,
    "created": null,
    "size": 1,
-   "listing_id": "TS-067"
+   "listing_id": "TS-067",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:skytec",
@@ -1868,7 +2206,9 @@
    "followers": null,
    "created": "2026-09-17",
    "size": 1,
-   "listing_id": "TS-068"
+   "listing_id": "TS-068",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:sliqstar",
@@ -1879,7 +2219,9 @@
    "followers": null,
    "created": null,
    "size": 1,
-   "listing_id": "TS-069"
+   "listing_id": "TS-069",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:smartmoneyorder01",
@@ -1890,7 +2232,9 @@
    "followers": 1,
    "created": "2026-08-03",
    "size": 1,
-   "listing_id": "TS-141"
+   "listing_id": "TS-141",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:smartmoneyorder02",
@@ -1901,7 +2245,9 @@
    "followers": 1,
    "created": "2026-08-04",
    "size": 1,
-   "listing_id": "TS-070"
+   "listing_id": "TS-070",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:smartstocks",
@@ -1912,7 +2258,9 @@
    "followers": 0,
    "created": "2026-11-10",
    "size": 1,
-   "listing_id": "TS-208"
+   "listing_id": "TS-208",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:SpreadFalcon354",
@@ -1923,7 +2271,9 @@
    "followers": 1,
    "created": "2026-11-18",
    "size": 1,
-   "listing_id": "TS-227"
+   "listing_id": "TS-227",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:SpreadFox501",
@@ -1934,7 +2284,9 @@
    "followers": 0,
    "created": "2026-08-14",
    "size": 1,
-   "listing_id": "TS-122"
+   "listing_id": "TS-122",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:SpreadSpy808",
@@ -1945,7 +2297,9 @@
    "followers": 1,
    "created": "2026-08-30",
    "size": 1,
-   "listing_id": "TS-123"
+   "listing_id": "TS-123",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:SpreadStrategist951",
@@ -1956,7 +2310,9 @@
    "followers": 1,
    "created": "2026-06-27",
    "size": 1,
-   "listing_id": "TS-124"
+   "listing_id": "TS-124",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:spygains",
@@ -1967,7 +2323,9 @@
    "followers": 0,
    "created": "2026-10-25",
    "size": 1,
-   "listing_id": "TS-175"
+   "listing_id": "TS-175",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:stock6",
@@ -1978,7 +2336,9 @@
    "followers": 1,
    "created": "2026-08-25",
    "size": 1,
-   "listing_id": "TS-142"
+   "listing_id": "TS-142",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:stock7",
@@ -1989,7 +2349,9 @@
    "followers": 2,
    "created": "2026-08-20",
    "size": 1,
-   "listing_id": "TS-143"
+   "listing_id": "TS-143",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:stockacisst",
@@ -2000,7 +2362,9 @@
    "followers": null,
    "created": "2026-09-10",
    "size": 1,
-   "listing_id": "TS-071"
+   "listing_id": "TS-071",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Stockacist002",
@@ -2011,7 +2375,9 @@
    "followers": 9,
    "created": "2026-09-15",
    "size": 1,
-   "listing_id": "TS-125"
+   "listing_id": "TS-125",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:Stockacist008",
@@ -2022,7 +2388,9 @@
    "followers": null,
    "created": "2026-09-27",
    "size": 1,
-   "listing_id": "TS-072"
+   "listing_id": "TS-072",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Stockacist3",
@@ -2033,7 +2401,9 @@
    "followers": 7,
    "created": "2026-09-13",
    "size": 1,
-   "listing_id": "TS-126"
+   "listing_id": "TS-126",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:stockalgo",
@@ -2044,7 +2414,9 @@
    "followers": 4,
    "created": "2026-06-23",
    "size": 1,
-   "listing_id": "TS-144"
+   "listing_id": "TS-144",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:stockdesk",
@@ -2055,7 +2427,9 @@
    "followers": 2,
    "created": "2026-10-30",
    "size": 1,
-   "listing_id": "TS-186"
+   "listing_id": "TS-186",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:stockdragon1",
@@ -2066,7 +2440,9 @@
    "followers": null,
    "created": "2026-07-23",
    "size": 1,
-   "listing_id": "TS-073"
+   "listing_id": "TS-073",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:stockechelon",
@@ -2077,7 +2453,9 @@
    "followers": 0,
    "created": "2026-11-06",
    "size": 1,
-   "listing_id": "TS-216"
+   "listing_id": "TS-216",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Stockhaus",
@@ -2088,7 +2466,9 @@
    "followers": 2,
    "created": "2026-11-13",
    "size": 1,
-   "listing_id": "TS-218"
+   "listing_id": "TS-218",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:StockHub288",
@@ -2099,7 +2479,9 @@
    "followers": 0,
    "created": "2026-11-05",
    "size": 1,
-   "listing_id": "TS-203"
+   "listing_id": "TS-203",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:stockintelligence",
@@ -2110,7 +2492,9 @@
    "followers": 0,
    "created": "2026-10-21",
    "size": 1,
-   "listing_id": "TS-169"
+   "listing_id": "TS-169",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:stockkyy",
@@ -2121,7 +2505,9 @@
    "followers": 0,
    "created": "2026-08-18",
    "size": 1,
-   "listing_id": "TS-145"
+   "listing_id": "TS-145",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:stockmap",
@@ -2132,7 +2518,9 @@
    "followers": null,
    "created": "2026-06-04",
    "size": 1,
-   "listing_id": "TS-074"
+   "listing_id": "TS-074",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Stockmarketuni_1",
@@ -2143,7 +2531,9 @@
    "followers": 0,
    "created": "2026-11-08",
    "size": 1,
-   "listing_id": "TS-210"
+   "listing_id": "TS-210",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:stockonly5",
@@ -2154,7 +2544,9 @@
    "followers": 0,
    "created": "2026-11-02",
    "size": 1,
-   "listing_id": "TS-198"
+   "listing_id": "TS-198",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:StockOps",
@@ -2165,7 +2557,9 @@
    "followers": 0,
    "created": "2026-10-27",
    "size": 1,
-   "listing_id": "TS-199"
+   "listing_id": "TS-199",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:StockpeakHQ_",
@@ -2176,7 +2570,9 @@
    "followers": 0,
    "created": "2026-10-20",
    "size": 1,
-   "listing_id": "TS-167"
+   "listing_id": "TS-167",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:stockprof",
@@ -2187,7 +2583,9 @@
    "followers": 0,
    "created": "2026-08-24",
    "size": 1,
-   "listing_id": "TS-075"
+   "listing_id": "TS-075",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:stockproft",
@@ -2198,7 +2596,9 @@
    "followers": null,
    "created": "2026-09-01",
    "size": 1,
-   "listing_id": "TS-076"
+   "listing_id": "TS-076",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:stockpros",
@@ -2209,7 +2609,9 @@
    "followers": null,
    "created": "2026-10-01",
    "size": 1,
-   "listing_id": "TS-077"
+   "listing_id": "TS-077",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:stocksopt",
@@ -2220,7 +2622,9 @@
    "followers": 0,
    "created": "2026-10-29",
    "size": 1,
-   "listing_id": "TS-181"
+   "listing_id": "TS-181",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:STOCKSTALKERX",
@@ -2231,7 +2635,9 @@
    "followers": 0,
    "created": "2026-10-25",
    "size": 1,
-   "listing_id": "TS-207"
+   "listing_id": "TS-207",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:stockwill",
@@ -2242,7 +2648,9 @@
    "followers": 0,
    "created": "2026-11-01",
    "size": 1,
-   "listing_id": "TS-189"
+   "listing_id": "TS-189",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:STOCKWISE",
@@ -2253,7 +2661,9 @@
    "followers": 2,
    "created": "2026-04-11",
    "size": 1,
-   "listing_id": "TS-078"
+   "listing_id": "TS-078",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:stocnarketconsultant",
@@ -2264,7 +2674,9 @@
    "followers": 0,
    "created": "2026-11-13",
    "size": 1,
-   "listing_id": "TS-224"
+   "listing_id": "TS-224",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:StrategyWhisperer205",
@@ -2275,7 +2687,9 @@
    "followers": 7,
    "created": "2026-08-25",
    "size": 1,
-   "listing_id": "TS-127"
+   "listing_id": "TS-127",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:Swing_Trades01",
@@ -2286,7 +2700,9 @@
    "followers": 3,
    "created": "2026-10-14",
    "size": 1,
-   "listing_id": "TS-162"
+   "listing_id": "TS-162",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:t_rex_trade",
@@ -2297,7 +2713,9 @@
    "followers": 1,
    "created": "2026-08-12",
    "size": 1,
-   "listing_id": "TS-079"
+   "listing_id": "TS-079",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:TargetHustler202",
@@ -2308,7 +2726,9 @@
    "followers": 0,
    "created": "2026-10-16",
    "size": 1,
-   "listing_id": "TS-158"
+   "listing_id": "TS-158",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:TargetThrasher796",
@@ -2319,7 +2739,9 @@
    "followers": 6,
    "created": "2026-06-19",
    "size": 1,
-   "listing_id": "TS-128"
+   "listing_id": "TS-128",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:the_mentalist",
@@ -2330,7 +2752,9 @@
    "followers": 0,
    "created": "2026-09-21",
    "size": 1,
-   "listing_id": "TS-080"
+   "listing_id": "TS-080",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Themarketanalyst",
@@ -2341,7 +2765,9 @@
    "followers": 0,
    "created": "2026-11-09",
    "size": 1,
-   "listing_id": "TS-206"
+   "listing_id": "TS-206",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Themarketraven",
@@ -2352,7 +2778,9 @@
    "followers": 0,
    "created": "2026-10-17",
    "size": 1,
-   "listing_id": "TS-161"
+   "listing_id": "TS-161",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:THESTOCKAUTHORITY",
@@ -2363,7 +2791,9 @@
    "followers": 1,
    "created": "2026-11-13",
    "size": 1,
-   "listing_id": "TS-220"
+   "listing_id": "TS-220",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Thestockdesk",
@@ -2374,7 +2804,9 @@
    "followers": 0,
    "created": "2026-11-16",
    "size": 1,
-   "listing_id": "TS-223"
+   "listing_id": "TS-223",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Thestockprime",
@@ -2385,7 +2817,9 @@
    "followers": 0,
    "created": "2026-11-18",
    "size": 1,
-   "listing_id": "TS-225"
+   "listing_id": "TS-225",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Tokenaxis",
@@ -2396,7 +2830,9 @@
    "followers": 0,
    "created": "2026-10-12",
    "size": 1,
-   "listing_id": "TS-183"
+   "listing_id": "TS-183",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:TrendCollector618",
@@ -2407,7 +2843,9 @@
    "followers": 11,
    "created": "2026-10-01",
    "size": 1,
-   "listing_id": "TS-081"
+   "listing_id": "TS-081",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:vanguard8",
@@ -2418,7 +2856,9 @@
    "followers": null,
    "created": "2026-09-14",
    "size": 1,
-   "listing_id": "TS-082"
+   "listing_id": "TS-082",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:vanguard9",
@@ -2429,7 +2869,9 @@
    "followers": 0,
    "created": "2026-09-14",
    "size": 1,
-   "listing_id": "TS-146"
+   "listing_id": "TS-146",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:vanstock6",
@@ -2440,7 +2882,9 @@
    "followers": 10,
    "created": "2026-08-21",
    "size": 1,
-   "listing_id": "TS-147"
+   "listing_id": "TS-147",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:vanstock67",
@@ -2451,7 +2895,9 @@
    "followers": 0,
    "created": "2026-09-14",
    "size": 1,
-   "listing_id": "TS-148"
+   "listing_id": "TS-148",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:verified",
@@ -2462,7 +2908,9 @@
    "followers": null,
    "created": "2026-10-04",
    "size": 1,
-   "listing_id": "TS-083"
+   "listing_id": "TS-083",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Visionarywealth",
@@ -2473,7 +2921,9 @@
    "followers": 0,
    "created": "2026-11-05",
    "size": 1,
-   "listing_id": "TS-211"
+   "listing_id": "TS-211",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:VOXCAPITALS",
@@ -2484,7 +2934,9 @@
    "followers": 0,
    "created": "2026-11-11",
    "size": 1,
-   "listing_id": "TS-215"
+   "listing_id": "TS-215",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:WallstreetChaser305",
@@ -2495,7 +2947,9 @@
    "followers": 3,
    "created": "2026-08-06",
    "size": 1,
-   "listing_id": "TS-129"
+   "listing_id": "TS-129",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:WICKED_GAINER",
@@ -2506,7 +2960,9 @@
    "followers": 4,
    "created": "2026-10-03",
    "size": 1,
-   "listing_id": "TS-084"
+   "listing_id": "TS-084",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:willeright",
@@ -2517,7 +2973,9 @@
    "followers": 0,
    "created": "2026-06-24",
    "size": 1,
-   "listing_id": "TS-149"
+   "listing_id": "TS-149",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:William_Stocks",
@@ -2528,7 +2986,9 @@
    "followers": null,
    "created": "2026-08-15",
    "size": 1,
-   "listing_id": "TS-085"
+   "listing_id": "TS-085",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:williams111",
@@ -2539,7 +2999,9 @@
    "followers": 1,
    "created": "2026-10-19",
    "size": 1,
-   "listing_id": "TS-165"
+   "listing_id": "TS-165",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:CCBAnalysis",
@@ -2550,7 +3012,9 @@
    "followers": 0,
    "created": "2026-11-20",
    "size": 1,
-   "listing_id": "TS-232"
+   "listing_id": "TS-232",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:jamie3",
@@ -2561,7 +3025,9 @@
    "followers": 0,
    "created": "2026-08-03",
    "size": 1,
-   "listing_id": "TS-233"
+   "listing_id": "TS-233",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:alpharinker",
@@ -2572,7 +3038,9 @@
    "followers": 0,
    "created": "2026-11-21",
    "size": 1,
-   "listing_id": "TS-234"
+   "listing_id": "TS-234",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:mr_cohen_trader",
@@ -2583,7 +3051,9 @@
    "followers": 0,
    "created": "2026-11-14",
    "size": 1,
-   "listing_id": "TS-235"
+   "listing_id": "TS-235",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:brent01",
@@ -2594,7 +3064,9 @@
    "followers": 0,
    "created": "2026-11-22",
    "size": 1,
-   "listing_id": "TS-236"
+   "listing_id": "TS-236",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Alpha_Trades",
@@ -2605,7 +3077,9 @@
    "followers": 1,
    "created": "2026-11-23",
    "size": 1,
-   "listing_id": "TS-237"
+   "listing_id": "TS-237",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:J_COLE",
@@ -2616,7 +3090,9 @@
    "followers": 1,
    "created": "2026-11-15",
    "size": 1,
-   "listing_id": "TS-238"
+   "listing_id": "TS-238",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:STP_TRADE",
@@ -2627,7 +3103,9 @@
    "followers": 0,
    "created": "2026-11-23",
    "size": 1,
-   "listing_id": "TS-239"
+   "listing_id": "TS-239",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:TargetSeer73",
@@ -2638,7 +3116,9 @@
    "followers": 0,
    "created": "2026-11-21",
    "size": 1,
-   "listing_id": "TS-240"
+   "listing_id": "TS-240",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:vick_",
@@ -2649,7 +3129,9 @@
    "followers": 4,
    "created": "2026-11-23",
    "size": 1,
-   "listing_id": "TS-241"
+   "listing_id": "TS-241",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:GENERALGONZO",
@@ -2660,7 +3142,9 @@
    "followers": 101,
    "created": "2026-09-24",
    "size": 1,
-   "listing_id": "TS-242"
+   "listing_id": "TS-242",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:HONEST_DOLPHIN",
@@ -2671,7 +3155,9 @@
    "followers": 0,
    "created": "2026-10-10",
    "size": 1,
-   "listing_id": "TS-243"
+   "listing_id": "TS-243",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:optionsJessica",
@@ -2682,7 +3168,9 @@
    "followers": 38,
    "created": "2026-09-29",
    "size": 1,
-   "listing_id": "TS-244"
+   "listing_id": "TS-244",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:PRIMESTOCK",
@@ -2693,7 +3181,9 @@
    "followers": 0,
    "created": "2026-11-23",
    "size": 1,
-   "listing_id": "TS-245"
+   "listing_id": "TS-245",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:BEASTGUY",
@@ -2704,7 +3194,9 @@
    "followers": 7,
    "created": "2026-11-22",
    "size": 1,
-   "listing_id": "TS-246"
+   "listing_id": "TS-246",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:stockvaultt",
@@ -2715,7 +3207,9 @@
    "followers": 0,
    "created": "2026-11-23",
    "size": 1,
-   "listing_id": "TS-247"
+   "listing_id": "TS-247",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:krakeniq",
@@ -2726,7 +3220,9 @@
    "followers": 4,
    "created": "2026-10-27",
    "size": 1,
-   "listing_id": "TS-248"
+   "listing_id": "TS-248",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:trum",
@@ -2737,7 +3233,9 @@
    "followers": 0,
    "created": "2026-11-11",
    "size": 1,
-   "listing_id": "TS-249"
+   "listing_id": "TS-249",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:MR_DERICK",
@@ -2748,7 +3246,9 @@
    "followers": 1,
    "created": "2026-11-25",
    "size": 1,
-   "listing_id": "TS-250"
+   "listing_id": "TS-250",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:BearChaser56",
@@ -2759,7 +3259,9 @@
    "followers": 2,
    "created": "2026-09-28",
    "size": 1,
-   "listing_id": "TS-251"
+   "listing_id": "TS-251",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:PivotMaverick239",
@@ -2770,7 +3272,9 @@
    "followers": 0,
    "created": "2026-11-25",
    "size": 1,
-   "listing_id": "TS-252"
+   "listing_id": "TS-252",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:swingskid",
@@ -2781,7 +3285,9 @@
    "followers": 2,
    "created": "2026-09-28",
    "size": 1,
-   "listing_id": "TS-253"
+   "listing_id": "TS-253",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Alwaysmovingchrisss",
@@ -2792,7 +3298,9 @@
    "followers": 0,
    "created": "2026-11-26",
    "size": 1,
-   "listing_id": "TS-254"
+   "listing_id": "TS-254",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Billie_hayess",
@@ -2803,7 +3311,9 @@
    "followers": 0,
    "created": "2026-11-26",
    "size": 1,
-   "listing_id": "TS-255"
+   "listing_id": "TS-255",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Bluepeak10",
@@ -2814,7 +3324,9 @@
    "followers": 1,
    "created": "2026-11-21",
    "size": 1,
-   "listing_id": "TS-256"
+   "listing_id": "TS-256",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:primestocksonly",
@@ -2825,7 +3337,9 @@
    "followers": 0,
    "created": "2026-11-26",
    "size": 1,
-   "listing_id": "TS-257"
+   "listing_id": "TS-257",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:Stockdrive72",
@@ -2836,7 +3350,9 @@
    "followers": 10,
    "created": "2026-04-10",
    "size": 1,
-   "listing_id": "TS-258"
+   "listing_id": "TS-258",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Neocalls",
@@ -2847,7 +3363,9 @@
    "followers": 0,
    "created": "2026-11-27",
    "size": 1,
-   "listing_id": "TS-259"
+   "listing_id": "TS-259",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Veronprimal",
@@ -2858,7 +3376,9 @@
    "followers": 0,
    "created": "2026-06-27",
    "size": 1,
-   "listing_id": "TS-260"
+   "listing_id": "TS-260",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Riskyjack",
@@ -2869,7 +3389,9 @@
    "followers": 4,
    "created": "2026-11-25",
    "size": 1,
-   "listing_id": "TS-261"
+   "listing_id": "TS-261",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:Csfx",
@@ -2880,7 +3402,9 @@
    "followers": 0,
    "created": "2026-11-25",
    "size": 1,
-   "listing_id": "TS-262"
+   "listing_id": "TS-262",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:EliteBlock",
@@ -2891,7 +3415,9 @@
    "followers": 0,
    "created": "2026-11-24",
    "size": 1,
-   "listing_id": "TS-263"
+   "listing_id": "TS-263",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:ivory01",
@@ -2902,7 +3428,9 @@
    "followers": 2,
    "created": "2026-11-26",
    "size": 1,
-   "listing_id": "TS-264"
+   "listing_id": "TS-264",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:tradeboistersss",
@@ -2913,7 +3441,9 @@
    "followers": 24,
    "created": "2026-10-02",
    "size": 1,
-   "listing_id": "TS-265"
+   "listing_id": "TS-265",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:Tradefalcon",
@@ -2924,7 +3454,9 @@
    "followers": 4,
    "created": "2026-10-07",
    "size": 1,
-   "listing_id": "TS-266"
+   "listing_id": "TS-266",
+   "activity_status": "inactive_7d",
+   "banner": true
   },
   {
    "id": "ah:DanSPY",
@@ -2935,7 +3467,9 @@
    "followers": 0,
    "created": "2026-11-28",
    "size": 1,
-   "listing_id": "TS-267"
+   "listing_id": "TS-267",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:juantrades",
@@ -2946,7 +3480,9 @@
    "followers": 3,
    "created": "2026-11-13",
    "size": 1,
-   "listing_id": "TS-268"
+   "listing_id": "TS-268",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:spysignals",
@@ -2957,7 +3493,9 @@
    "followers": 0,
    "created": "2026-11-30",
    "size": 1,
-   "listing_id": "TS-269"
+   "listing_id": "TS-269",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:besttrade",
@@ -2968,7 +3506,9 @@
    "followers": 0,
    "created": "2026-11-30",
    "size": 1,
-   "listing_id": "TS-270"
+   "listing_id": "TS-270",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:greatmega01",
@@ -2979,7 +3519,9 @@
    "followers": 3,
    "created": "2026-11-30",
    "size": 1,
-   "listing_id": "TS-271"
+   "listing_id": "TS-271",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:PrimePips",
@@ -2990,7 +3532,9 @@
    "followers": 0,
    "created": "2026-11-25",
    "size": 1,
-   "listing_id": "TS-272"
+   "listing_id": "TS-272",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Squeezet",
@@ -3001,7 +3545,9 @@
    "followers": 1,
    "created": "2026-11-29",
    "size": 1,
-   "listing_id": "TS-273"
+   "listing_id": "TS-273",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:MomentumRanger519",
@@ -3012,7 +3558,9 @@
    "followers": 0,
    "created": "2026-12-01",
    "size": 1,
-   "listing_id": "TS-274"
+   "listing_id": "TS-274",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:stocklvr",
@@ -3023,7 +3571,9 @@
    "followers": 0,
    "created": "2026-12-01",
    "size": 1,
-   "listing_id": "TS-275"
+   "listing_id": "TS-275",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:kelvin1",
@@ -3034,7 +3584,9 @@
    "followers": 1,
    "created": "2026-11-27",
    "size": 1,
-   "listing_id": "TS-276"
+   "listing_id": "TS-276",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:MA_STER",
@@ -3045,7 +3597,9 @@
    "followers": 1,
    "created": "2026-12-01",
    "size": 1,
-   "listing_id": "TS-277"
+   "listing_id": "TS-277",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:ontop",
@@ -3056,7 +3610,9 @@
    "followers": 0,
    "created": "2026-12-02",
    "size": 1,
-   "listing_id": "TS-278"
+   "listing_id": "TS-278",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:ggindicator_signals",
@@ -3067,7 +3623,9 @@
    "followers": 1,
    "created": "2026-12-02",
    "size": 1,
-   "listing_id": "TS-279"
+   "listing_id": "TS-279",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:yoloSTOCK",
@@ -3078,7 +3636,9 @@
    "followers": 0,
    "created": "2026-12-02",
    "size": 1,
-   "listing_id": "TS-280"
+   "listing_id": "TS-280",
+   "activity_status": "gone",
+   "banner": true
   },
   {
    "id": "ah:SPYmaster",
@@ -3089,7 +3649,9 @@
    "followers": 0,
    "created": "2026-12-04",
    "size": 1,
-   "listing_id": "TS-281"
+   "listing_id": "TS-281",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:BrokerageVirtue156",
@@ -3100,7 +3662,9 @@
    "followers": 0,
    "created": "2026-12-04",
    "size": 1,
-   "listing_id": "TS-282"
+   "listing_id": "TS-282",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:ValueThrasher297",
@@ -3111,7 +3675,9 @@
    "followers": 1,
    "created": "2026-12-03",
    "size": 1,
-   "listing_id": "TS-283"
+   "listing_id": "TS-283",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:blueprint_",
@@ -3122,7 +3688,9 @@
    "followers": 4,
    "created": "2026-12-01",
    "size": 1,
-   "listing_id": "TS-284"
+   "listing_id": "TS-284",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Quanteris",
@@ -3133,7 +3701,9 @@
    "followers": 1,
    "created": "2026-12-04",
    "size": 1,
-   "listing_id": "TS-285"
+   "listing_id": "TS-285",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:jackbrown",
@@ -3144,7 +3714,9 @@
    "followers": 8,
    "created": "2026-12-01",
    "size": 1,
-   "listing_id": "TS-286"
+   "listing_id": "TS-286",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:Andrewstock",
@@ -3155,7 +3727,9 @@
    "followers": 3,
    "created": "2026-11-20",
    "size": 1,
-   "listing_id": "TS-287"
+   "listing_id": "TS-287",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:DanielSPY",
@@ -3166,7 +3740,9 @@
    "followers": 0,
    "created": "2026-12-05",
    "size": 1,
-   "listing_id": "TS-288"
+   "listing_id": "TS-288",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:11Robert",
@@ -3177,7 +3753,9 @@
    "followers": 2,
    "created": "2026-12-01",
    "size": 1,
-   "listing_id": "TS-289"
+   "listing_id": "TS-289",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ah:stockonly",
@@ -3188,7 +3766,9 @@
    "followers": 0,
    "created": "2026-12-06",
    "size": 1,
-   "listing_id": "TS-290"
+   "listing_id": "TS-290",
+   "activity_status": "active",
+   "banner": false
   },
   {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",

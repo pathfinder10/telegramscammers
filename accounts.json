@@ -42,7 +42,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Alexbell",
@@ -53,7 +58,7 @@
   "telegram_links": [
    "https://t.me/clintonstock1"
   ],
-  "bio": "Trading stocks & crypto with structure\nEvery move planned, every risk defined 🎯\nNo guessing — just execution\nProcess always comes first\n",
+  "bio": "Trading stocks & crypto with structure\nEvery move planned, every risk defined \ud83c\udfaf\nNo guessing \u2014 just execution\nProcess always comes first\n",
   "link_in_bio": "https://t.me/clintonstock1",
   "created_at": "2026-06-06",
   "post_count": 0,
@@ -86,7 +91,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "alexright",
@@ -131,7 +141,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "alldaygains",
@@ -140,7 +155,7 @@
   "telegram_links": [
    "https://t.me/+_P3hgPzTcr45NWM0"
   ],
-  "bio": "Expert trader 📈\n8 years experience and counting\nJoin my community for free tips and gains",
+  "bio": "Expert trader \ud83d\udcc8\n8 years experience and counting\nJoin my community for free tips and gains",
   "link_in_bio": "https://t.me/+_P3hgPzTcr45NWM0",
   "created_at": "2026-10-17",
   "post_count": null,
@@ -175,7 +190,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-17",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-21T18:03:29.119Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "alpha6",
@@ -186,7 +206,7 @@
   "telegram_links": [
    "https://t.me/alphasyndicate11"
   ],
-  "bio": "Stock trader.                                                      Tap in👇🏻",
+  "bio": "Stock trader.                                                      Tap in\ud83d\udc47\ud83c\udffb",
   "link_in_bio": "https://t.me/alphasyndicate11",
   "created_at": "2026-06-08",
   "post_count": 4,
@@ -213,12 +233,17 @@
   "deleted_telegram": false,
   "deleted_afterhour": false,
   "deleted_checked_at": "2026-12-06",
-  "telegram_display_name": "Traderxsphere Group📈",
+  "telegram_display_name": "Traderxsphere Group\ud83d\udcc8",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-06-09T19:14:58.979Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Alpha_Queeni",
@@ -229,7 +254,7 @@
   "telegram_links": [
    "https://t.me/queen214567"
   ],
-  "bio": "Female trader with winging \n\nGood strategy 🔥🔥",
+  "bio": "Female trader with winging \n\nGood strategy \ud83d\udd25\ud83d\udd25",
   "link_in_bio": "https://t.me/queen214567",
   "created_at": "2026-11-19",
   "post_count": null,
@@ -261,7 +286,13 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-05T07:22:42.328Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06",
+  "deleted_telegram": false
  },
  {
   "username": "AlphaExpert866",
@@ -304,7 +335,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-02",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T16:39:39.629Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "AlphaMaster274",
@@ -347,7 +383,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-01",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-24T16:51:06.073Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "alphasyndicatetrd",
@@ -358,7 +399,7 @@
   "telegram_links": [
    "https://t.me/+aiOqbbfNDi8zMGU0"
   ],
-  "bio": "Building wealth through price action, market trends, and disciplined execution.\nFree community 👇.",
+  "bio": "Building wealth through price action, market trends, and disciplined execution.\nFree community \ud83d\udc47.",
   "link_in_bio": "https://t.me/+aiOqbbfNDi8zMGU0",
   "created_at": "2026-06-03",
   "post_count": null,
@@ -391,7 +432,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-06-03T19:27:53.838Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "alphatrades01",
@@ -402,7 +448,7 @@
   "telegram_links": [
    "https://t.me/+cuHd5_1-K5o4MWVk"
   ],
-  "bio": "Stock Options Enthusiast 📈 | Building Towards $500M 💰 | Growth • Signals • Opportunities | NFA",
+  "bio": "Stock Options Enthusiast \ud83d\udcc8 | Building Towards $500M \ud83d\udcb0 | Growth \u2022 Signals \u2022 Opportunities | NFA",
   "link_in_bio": "https://t.me/+cuHd5_1-K5o4MWVk",
   "created_at": "2026-11-08",
   "post_count": null,
@@ -433,7 +479,12 @@
   "tier": "corroborated",
   "cluster_key": "t.me/+cuHd5_1-K5o4MWVk",
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-11-30T14:42:10.192Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "apexequity",
@@ -478,7 +529,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-16",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-05T16:21:12.034Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "APEXSTOCKHUB",
@@ -513,7 +569,7 @@
   "risk_factors": [
    "single funnel observation"
   ],
-  "deleted_telegram": false,
+  "deleted_telegram": true,
   "deleted_afterhour": false,
   "deleted_checked_at": "2026-12-06",
   "telegram_display_name": null,
@@ -521,7 +577,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-08-19T22:27:19.926Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "dead",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Apextrade3",
@@ -566,7 +627,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T16:15:59.570Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Apextrader67",
@@ -577,7 +643,7 @@
   "telegram_links": [
    "https://t.me/ApextraderKoryphae"
   ],
-  "bio": "👑 APEX\n💰 Building wealth one trade at a time\n📊 Options Trader | Market Strategist\n🏛️ Join the Telegram👇",
+  "bio": "\ud83d\udc51 APEX\n\ud83d\udcb0 Building wealth one trade at a time\n\ud83d\udcca Options Trader | Market Strategist\n\ud83c\udfdb\ufe0f Join the Telegram\ud83d\udc47",
   "link_in_bio": "https://t.me/ApextraderKoryphae",
   "created_at": "2026-06-30",
   "post_count": 0,
@@ -604,12 +670,17 @@
   "deleted_telegram": false,
   "deleted_afterhour": true,
   "deleted_checked_at": "2026-12-06",
-  "telegram_display_name": "Apex Trader free hits🤑",
+  "telegram_display_name": "Apex Trader free hits\ud83e\udd11",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "apexvault",
@@ -620,7 +691,7 @@
   "telegram_links": [
    "https://t.me/EquityApexvault2"
   ],
-  "bio": "Options Trader |Calls | Puts | Market Analysis\nReal Trades | No Hype | (NFA) |Join my community ⬇️",
+  "bio": "Options Trader |Calls | Puts | Market Analysis\nReal Trades | No Hype | (NFA) |Join my community \u2b07\ufe0f",
   "link_in_bio": "https://t.me/EquityApexvault2",
   "created_at": "2026-11-14",
   "post_count": null,
@@ -652,7 +723,13 @@
   "tier": "corroborated",
   "cluster_key": "t.me/equityapexvault2",
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-05T19:26:41.464Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06",
+  "deleted_telegram": false
  },
  {
   "username": "Arviontradez",
@@ -663,7 +740,7 @@
   "telegram_links": [
    "https://t.me/arvion_trades"
   ],
-  "bio": "High and Profitable Setups Precision Entries Expert Guidance.JOIN THE COMMUNITY NOW 🔥🚀🐂",
+  "bio": "High and Profitable Setups Precision Entries Expert Guidance.JOIN THE COMMUNITY NOW \ud83d\udd25\ud83d\ude80\ud83d\udc02",
   "link_in_bio": "https://t.me/arvion_trades",
   "created_at": "2026-11-10",
   "post_count": null,
@@ -681,7 +758,7 @@
   "first_seen": "2026-11-14",
   "first_seen_source": "scan new_hit",
   "is_new": true,
-  "telegram_display_name": "ARVION FREE CHANNEL 🚨",
+  "telegram_display_name": "ARVION FREE CHANNEL \ud83d\udea8",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-14",
   "telegram_links_norm": [
@@ -694,7 +771,13 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T14:30:57.626Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06",
+  "deleted_telegram": false
  },
  {
   "username": "atlasedgefx",
@@ -705,7 +788,7 @@
   "telegram_links": [
    "https://t.me/Atlasedgesignals"
   ],
-  "bio": "Trade setups • Market structure precision over hype win some, learn always™️",
+  "bio": "Trade setups \u2022 Market structure precision over hype win some, learn always\u2122\ufe0f",
   "link_in_bio": "https://t.me/Atlasedgesignals",
   "created_at": "2026-10-29",
   "post_count": null,
@@ -729,7 +812,7 @@
   "link_status": "ok",
   "tier": "reported",
   "cluster_key": null,
-  "deleted_telegram": true,
+  "deleted_telegram": false,
   "deleted_afterhour": false,
   "deleted_checked_at": "2026-12-06",
   "telegram_display_name": null,
@@ -737,7 +820,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-02",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-25T15:04:15.760Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "axisalgorithmictrade",
@@ -780,7 +868,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-09T15:06:48.417Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "BeartrapThrasher36",
@@ -791,7 +884,7 @@
   "telegram_links": [
    "https://t.me/+kHxJ76ebbx1hMTY0"
   ],
-  "bio": "Options Trader, Scalper, Market Strategist • Turning Market Volatility into Daily Income ➡️ ",
+  "bio": "Options Trader, Scalper, Market Strategist \u2022 Turning Market Volatility into Daily Income \u27a1\ufe0f ",
   "link_in_bio": "https://t.me/+kHxJ76ebbx1hMTY0",
   "created_at": "2026-08-19",
   "post_count": 0,
@@ -825,7 +918,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "beatdaodds",
@@ -869,7 +967,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-07-03T23:42:04.021Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "BIGKILLS",
@@ -880,7 +983,7 @@
   "telegram_links": [
    "https://t.me/bigkills5"
   ],
-  "bio": "\nCloud engineer . I like trading stocks options tho.  crypto is cool tho . I don’t give financial advice",
+  "bio": "\nCloud engineer . I like trading stocks options tho.  crypto is cool tho . I don\u2019t give financial advice",
   "link_in_bio": "https://t.me/bigkills5",
   "created_at": "2026-11-05",
   "post_count": null,
@@ -912,7 +1015,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-08",
   "first_seen_source": "accounts backup",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-11T01:36:05.615Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Bigmovefx",
@@ -923,7 +1031,7 @@
   "telegram_links": [
    "https://t.me/cartersteele45"
   ],
-  "bio": "📈 Options Trader | Market Analyst\n🎯 High-Conviction Trade Setups\n💰 Entries • Exits • Trade Results\n⚠️ Risk management always matters",
+  "bio": "\ud83d\udcc8 Options Trader | Market Analyst\n\ud83c\udfaf High-Conviction Trade Setups\n\ud83d\udcb0 Entries \u2022 Exits \u2022 Trade Results\n\u26a0\ufe0f Risk management always matters",
   "link_in_bio": "https://t.me/cartersteele45",
   "created_at": "2026-11-01",
   "post_count": null,
@@ -955,7 +1063,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-03",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-05T15:21:23.944Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "bigsimms",
@@ -966,7 +1079,7 @@
   "telegram_links": [
    "https://t.me/THEDONFREEACCESS"
   ],
-  "bio": "All you need is patience and small size to make a lot of money trading.\n\nYour problem is that you want instant results.\n\nSo you take shortcuts and loss 📉 ",
+  "bio": "All you need is patience and small size to make a lot of money trading.\n\nYour problem is that you want instant results.\n\nSo you take shortcuts and loss \ud83d\udcc9 ",
   "link_in_bio": "https://t.me/THEDONFREEACCESS",
   "created_at": "2026-11-04",
   "post_count": null,
@@ -998,7 +1111,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-10",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T15:02:42.294Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "black_card07",
@@ -1043,7 +1161,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-01T14:27:43.638Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "blockwave01",
@@ -1088,7 +1211,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-29T14:18:11.909Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "BNICE02",
@@ -1132,7 +1260,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-05",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-05T22:00:13.250Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Bnice2",
@@ -1175,7 +1308,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-26",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T07:33:14.774Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "bobsignals21",
@@ -1186,7 +1324,7 @@
   "telegram_links": [
    "https://t.me/bob_signalsfreealert"
   ],
-  "bio": "no noise, no guessing.\nJust elite setups, private strategies, and real guidance for traders ready to level up®...",
+  "bio": "no noise, no guessing.\nJust elite setups, private strategies, and real guidance for traders ready to level up\u00ae...",
   "link_in_bio": "https://t.me/bob_signalsfreealert",
   "created_at": "2026-08-19",
   "post_count": 0,
@@ -1219,7 +1357,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "BondMaster355",
@@ -1265,7 +1408,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-28T20:28:32.904Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "BrokerageOrator414",
@@ -1276,7 +1424,7 @@
   "telegram_links": [
    "https://t.me/dylan_brook_alart"
   ],
-  "bio": "Trading isn’t about quick money.\nIt’s about discipline, patience, and making smarter decisions consistently.",
+  "bio": "Trading isn\u2019t about quick money.\nIt\u2019s about discipline, patience, and making smarter decisions consistently.",
   "link_in_bio": "https://t.me/dylan_brook_alart",
   "created_at": "2026-10-26",
   "post_count": null,
@@ -1308,7 +1456,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-30",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-12T14:38:38.345Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Capitalguru",
@@ -1319,7 +1472,7 @@
   "telegram_links": [
    "https://t.me/+96DWha7Da9oxY2M8"
   ],
-  "bio": "Free market community 📊",
+  "bio": "Free market community \ud83d\udcca",
   "link_in_bio": "https://t.me/+96DWha7Da9oxY2M8",
   "created_at": "2026-06-09",
   "post_count": null,
@@ -1353,7 +1506,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-06-09T17:04:23.237Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "CapitalNavigator415",
@@ -1398,7 +1556,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "ChartX",
@@ -1443,7 +1606,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-15T22:06:53.629Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "ClintAwana",
@@ -1488,7 +1656,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-11T22:37:42.332Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "clintonstocks2",
@@ -1533,7 +1706,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-06-04T16:03:30.781Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "clone1",
@@ -1544,7 +1722,7 @@
   "telegram_links": [
    "https://t.me/+eptXqalvCEo0ZTg0"
   ],
-  "bio": "Welcome to a place where 80% win rate signals will be shared.join the link for daily free trades💰 \n\nhttps://t.me/+eptXqalvCEo0ZTg0",
+  "bio": "Welcome to a place where 80% win rate signals will be shared.join the link for daily free trades\ud83d\udcb0 \n\nhttps://t.me/+eptXqalvCEo0ZTg0",
   "link_in_bio": "https://t.me/+eptXqalvCEo0ZTg0",
   "created_at": "2026-08-10",
   "post_count": null,
@@ -1577,12 +1755,17 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-04T15:49:50.904Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "listing_id": "TS-150",
   "username": "cont",
-  "bio": "Independent trader Forex •crypto •indices Discipline •patience •consistency",
+  "bio": "Independent trader Forex \u2022crypto \u2022indices Discipline \u2022patience \u2022consistency",
   "telegram_links": [
    "https://t.me/+DUfKjdeI7v1kZGQ0"
   ],
@@ -1618,7 +1801,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-16",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "undetermined",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "cooper_",
@@ -1629,7 +1817,7 @@
   "telegram_links": [
    "https://t.me/+kHxJ76ebbx1hMTY0"
   ],
-  "bio": "Options Trader, Scalper, Market Strategist • Turning Market Volatility into Daily Income",
+  "bio": "Options Trader, Scalper, Market Strategist \u2022 Turning Market Volatility into Daily Income",
   "link_in_bio": "https://t.me/+kHxJ76ebbx1hMTY0",
   "created_at": "2026-09-07",
   "post_count": null,
@@ -1665,7 +1853,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-27T16:24:22.921Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "CRESTOPTIONS",
@@ -1712,7 +1905,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-30T13:54:34.570Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "crestoverload",
@@ -1757,7 +1955,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T02:41:45.259Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "CrownCapital",
@@ -1800,7 +2003,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-02",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-23T15:40:10.775Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "CryptoGodjohn",
@@ -1842,7 +2050,12 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-18T17:05:10.593Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "CStrades",
@@ -1853,7 +2066,7 @@
   "telegram_links": [
    "https://t.me/cartersteele45"
   ],
-  "bio": "Put my money where my mouth is🗿",
+  "bio": "Put my money where my mouth is\ud83d\uddff",
   "link_in_bio": "https://t.me/cartersteele45",
   "created_at": "2026-11-02",
   "post_count": null,
@@ -1886,7 +2099,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-02",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-21T18:25:07.597Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "DannyCWayne",
@@ -1931,7 +2149,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T19:03:53.437Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "DE_GAINERS",
@@ -1975,7 +2198,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "DE_GAINERS101",
@@ -1986,7 +2214,7 @@
   "telegram_links": [
    "https://t.me/F_TRAD_FREE_CHANNEL"
   ],
-  "bio": "\nNavigating global markets with discipline and precision.\nTechnical analysis • Risk management • Price action • Every trade documented.",
+  "bio": "\nNavigating global markets with discipline and precision.\nTechnical analysis \u2022 Risk management \u2022 Price action \u2022 Every trade documented.",
   "link_in_bio": "https://t.me/F_TRAD_FREE_CHANNEL",
   "created_at": "2026-07-29",
   "post_count": 0,
@@ -2019,7 +2247,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "dennisbtc",
@@ -2030,7 +2263,7 @@
   "telegram_links": [
    "https://t.me/dennis1btc1"
   ],
-  "bio": "A trader here  let’s follow up",
+  "bio": "A trader here  let\u2019s follow up",
   "link_in_bio": "https://t.me/Dennis1btc1",
   "created_at": "2026-07-15",
   "post_count": 2,
@@ -2057,12 +2290,17 @@
   "deleted_telegram": false,
   "deleted_afterhour": false,
   "deleted_checked_at": "2026-12-06",
-  "telegram_display_name": "Dennis | Market Mastery🔊",
+  "telegram_display_name": "Dennis | Market Mastery\ud83d\udd0a",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-07-30T03:12:08.973Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "DGainers",
@@ -2073,7 +2311,7 @@
   "telegram_links": [
    "https://t.me/f_trad_free_channel"
   ],
-  "bio": "📈 Options Trader | Sharing real-time trade setups\n💰 VIP members get exclusive alerts and entries.\n🤝 Trade smart. Grow together.",
+  "bio": "\ud83d\udcc8 Options Trader | Sharing real-time trade setups\n\ud83d\udcb0 VIP members get exclusive alerts and entries.\n\ud83e\udd1d Trade smart. Grow together.",
   "link_in_bio": "https://t.me/F_TRAD_FREE_CHANNEL",
   "created_at": "2026-10-01",
   "post_count": 16,
@@ -2107,7 +2345,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-01T22:10:41.548Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "DocICU",
@@ -2150,7 +2393,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-06-12T12:39:38.583Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "error",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "EARNERS",
@@ -2161,7 +2409,7 @@
   "telegram_links": [
    "https://t.me/F_TRAD_FREE_CHANNEL"
   ],
-  "bio": "God’s Timing. 🕊️",
+  "bio": "God\u2019s Timing. \ud83d\udd4a\ufe0f",
   "link_in_bio": "https://t.me/F_TRAD_FREE_CHANNEL",
   "created_at": "2026-08-31",
   "post_count": 0,
@@ -2195,7 +2443,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Einsteinofwallstreet",
@@ -2206,7 +2459,7 @@
   "telegram_links": [
    "https://t.me/stockmarketvault"
   ],
-  "bio": "I follow market trends, execute with precision, and manage risk with discipline. Strategy over luck. Consistency over emotion. 📈",
+  "bio": "I follow market trends, execute with precision, and manage risk with discipline. Strategy over luck. Consistency over emotion. \ud83d\udcc8",
   "link_in_bio": "https://t.me/stockmarketvault",
   "created_at": "2026-10-08",
   "post_count": null,
@@ -2239,7 +2492,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-12T23:23:41.642Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "EntryParagon687",
@@ -2248,7 +2506,7 @@
   "telegram_links": [
    "https://t.me/+Ld2Jkh5snPY1ODFh"
   ],
-  "bio": "📈 Quiet mind, smart trades.\n🌿 Patience, discipline & growth.\n🕊️ Peace over pressure.",
+  "bio": "\ud83d\udcc8 Quiet mind, smart trades.\n\ud83c\udf3f Patience, discipline & growth.\n\ud83d\udd4a\ufe0f Peace over pressure.",
   "link_in_bio": "https://t.me/+Ld2Jkh5snPY1ODFh",
   "created_at": "2026-10-31",
   "post_count": null,
@@ -2282,7 +2540,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-31",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T18:36:33.288Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "EntryScholar477",
@@ -2293,7 +2556,7 @@
   "telegram_links": [
    "https://t.me/legacypublicroom"
   ],
-  "bio": "👑 Building a legacy through trading 📈 One setup at a time",
+  "bio": "\ud83d\udc51 Building a legacy through trading \ud83d\udcc8 One setup at a time",
   "link_in_bio": "https://t.me/legacypublicroom",
   "created_at": "2026-06-27",
   "post_count": 0,
@@ -2325,7 +2588,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "EntrySpy862",
@@ -2369,7 +2637,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "everyoptuo",
@@ -2378,7 +2651,7 @@
   "telegram_links": [
    "https://t.me/+763LUWfDcWhiOTQ0"
   ],
-  "bio": "8+ years option trading.\nI deliver 2–4 high-probability tickers daily (Stocks & Crypto)\nPrecision-based analysis on my community. Tap the link ",
+  "bio": "8+ years option trading.\nI deliver 2\u20134 high-probability tickers daily (Stocks & Crypto)\nPrecision-based analysis on my community. Tap the link ",
   "link_in_bio": "https://t.me/+763LUWfDcWhiOTQ0",
   "created_at": "2026-10-16",
   "post_count": null,
@@ -2412,7 +2685,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-21",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-18T23:01:36.038Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "ExitSurfer308",
@@ -2423,7 +2701,7 @@
   "telegram_links": [
    "https://t.me/vertexpublic"
   ],
-  "bio": "👑 Building a legacy through trading 📈 One setup at a time",
+  "bio": "\ud83d\udc51 Building a legacy through trading \ud83d\udcc8 One setup at a time",
   "link_in_bio": "https://t.me/vertexpublic",
   "created_at": "2026-06-26",
   "post_count": 2,
@@ -2456,7 +2734,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-06-30T09:43:56.587Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "ExitTitan000",
@@ -2496,12 +2779,17 @@
   "deleted_telegram": false,
   "deleted_afterhour": false,
   "deleted_checked_at": "2026-12-06",
-  "telegram_display_name": "QUICKER’S FREE OPTIONS TRADING",
+  "telegram_display_name": "QUICKER\u2019S FREE OPTIONS TRADING",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T15:41:23.102Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "falcon01",
@@ -2540,12 +2828,17 @@
   "deleted_telegram": false,
   "deleted_afterhour": false,
   "deleted_checked_at": "2026-12-06",
-  "telegram_display_name": "BLUE FALCON CAPITAL📊",
+  "telegram_display_name": "BLUE FALCON CAPITAL\ud83d\udcca",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-07-03T15:25:28.491Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "FinanceParagon611",
@@ -2556,7 +2849,7 @@
   "telegram_links": [
    "https://t.me/+g2BhdV1gnkIyZDMx"
   ],
-  "bio": "Wealth Builders Club Learn • Invest • Grow Insights • Ideas • Wealth",
+  "bio": "Wealth Builders Club Learn \u2022 Invest \u2022 Grow Insights \u2022 Ideas \u2022 Wealth",
   "link_in_bio": "https://t.me/+g2BhdV1gnkIyZDMx",
   "created_at": "2026-07-28",
   "post_count": 0,
@@ -2590,7 +2883,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "FiscalPlayer50",
@@ -2635,7 +2933,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "G_alert",
@@ -2646,7 +2949,7 @@
   "telegram_links": [
    "https://t.me/gammasphere47"
   ],
-  "bio": "🚨Options Signals & Smart Stock Entries \n🏆Day Trader💸🔥\n🚀 Join My trading community⬇️\n",
+  "bio": "\ud83d\udea8Options Signals & Smart Stock Entries \n\ud83c\udfc6Day Trader\ud83d\udcb8\ud83d\udd25\n\ud83d\ude80 Join My trading community\u2b07\ufe0f\n",
   "link_in_bio": "https://t.me/gammasphere47",
   "created_at": "2026-08-28",
   "post_count": 0,
@@ -2675,12 +2978,17 @@
   "deleted_telegram": false,
   "deleted_afterhour": true,
   "deleted_checked_at": "2026-12-06",
-  "telegram_display_name": "Gamma Sphere - Trade Alert📈",
+  "telegram_display_name": "Gamma Sphere - Trade Alert\ud83d\udcc8",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "GAINERS1",
@@ -2691,7 +2999,7 @@
   "telegram_links": [
    "https://t.me/F_TRAD_FREE_CHANNEL"
   ],
-  "bio": "\n\nOptions flow. Clean setups. Disciplined execution.\nTrading with purpose, not emotions. ✨",
+  "bio": "\n\nOptions flow. Clean setups. Disciplined execution.\nTrading with purpose, not emotions. \u2728",
   "link_in_bio": "https://t.me/F_TRAD_FREE_CHANNEL",
   "created_at": "2026-08-25",
   "post_count": 0,
@@ -2725,7 +3033,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "gamma_sphere0",
@@ -2736,7 +3049,7 @@
   "telegram_links": [
    "https://t.me/gammasphere47"
   ],
-  "bio": "🚨Options Signals & Smart Stock Entries \n🏆ODTE/SWING💸🔥\n🚀 Join My trading community⬇️",
+  "bio": "\ud83d\udea8Options Signals & Smart Stock Entries \n\ud83c\udfc6ODTE/SWING\ud83d\udcb8\ud83d\udd25\n\ud83d\ude80 Join My trading community\u2b07\ufe0f",
   "link_in_bio": null,
   "created_at": "2026-10-06",
   "post_count": 5,
@@ -2767,12 +3080,17 @@
   "deleted_telegram": false,
   "deleted_afterhour": false,
   "deleted_checked_at": "2026-12-06",
-  "telegram_display_name": "Gamma Sphere - Trade Alert📈",
+  "telegram_display_name": "Gamma Sphere - Trade Alert\ud83d\udcc8",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-08T15:10:49.881Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "gammalart",
@@ -2783,7 +3101,7 @@
   "telegram_links": [
    "https://t.me/gammasphere47"
   ],
-  "bio": "🚨Options Signals & Smart Stock Entries \n🏆ODTE/SWING💸🔥\n🚀 Join My trading community⬇️",
+  "bio": "\ud83d\udea8Options Signals & Smart Stock Entries \n\ud83c\udfc6ODTE/SWING\ud83d\udcb8\ud83d\udd25\n\ud83d\ude80 Join My trading community\u2b07\ufe0f",
   "link_in_bio": "https://t.me/gammasphere47",
   "created_at": "2026-10-12",
   "post_count": null,
@@ -2814,12 +3132,17 @@
   "deleted_telegram": false,
   "deleted_afterhour": false,
   "deleted_checked_at": "2026-12-06",
-  "telegram_display_name": "Gamma Sphere - Trade Alert📈",
+  "telegram_display_name": "Gamma Sphere - Trade Alert\ud83d\udcc8",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-18T02:40:07.617Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "gammalart0",
@@ -2830,7 +3153,7 @@
   "telegram_links": [
    "https://t.me/gammasphere47"
   ],
-  "bio": "🚨Options Signals & Smart Stock Entries \n🏆ODTE/SWING💸🔥\n🚀 Join My trading community⬇️",
+  "bio": "\ud83d\udea8Options Signals & Smart Stock Entries \n\ud83c\udfc6ODTE/SWING\ud83d\udcb8\ud83d\udd25\n\ud83d\ude80 Join My trading community\u2b07\ufe0f",
   "link_in_bio": "https://t.me/gammasphere47",
   "created_at": "2026-10-12",
   "post_count": null,
@@ -2860,12 +3183,17 @@
   "deleted_telegram": false,
   "deleted_afterhour": false,
   "deleted_checked_at": "2026-12-06",
-  "telegram_display_name": "Gamma Sphere - Trade Alert📈",
+  "telegram_display_name": "Gamma Sphere - Trade Alert\ud83d\udcc8",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-15",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-02T19:30:14.367Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "gammash",
@@ -2876,7 +3204,7 @@
   "telegram_links": [
    "https://t.me/gammasphere47"
   ],
-  "bio": "🚨Options Signals & Smart Stock Entries \n🏆Day Trader💸🔥\n🚀 Join My trading community⬇️",
+  "bio": "\ud83d\udea8Options Signals & Smart Stock Entries \n\ud83c\udfc6Day Trader\ud83d\udcb8\ud83d\udd25\n\ud83d\ude80 Join My trading community\u2b07\ufe0f",
   "link_in_bio": "https://t.me/gammasphere47",
   "created_at": "2026-07-31",
   "post_count": 0,
@@ -2905,12 +3233,17 @@
   "deleted_telegram": false,
   "deleted_afterhour": true,
   "deleted_checked_at": "2026-12-06",
-  "telegram_display_name": "Gamma Sphere - Trade Alert📈",
+  "telegram_display_name": "Gamma Sphere - Trade Alert\ud83d\udcc8",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "gammaspere",
@@ -2921,7 +3254,7 @@
   "telegram_links": [
    "https://t.me/gammasphere47"
   ],
-  "bio": "🚨Options Signals & Smart Stock Entries \n🏆Day Trader💸🔥\n🚀 Join My trading community⬇️\nhttps://t.me/gammasphere47",
+  "bio": "\ud83d\udea8Options Signals & Smart Stock Entries \n\ud83c\udfc6Day Trader\ud83d\udcb8\ud83d\udd25\n\ud83d\ude80 Join My trading community\u2b07\ufe0f\nhttps://t.me/gammasphere47",
   "link_in_bio": "https://t.me/gammasphere47",
   "created_at": "2026-07-14",
   "post_count": 3,
@@ -2951,12 +3284,17 @@
   "deleted_telegram": false,
   "deleted_afterhour": false,
   "deleted_checked_at": "2026-12-06",
-  "telegram_display_name": "Gamma Sphere - Trade Alert📈",
+  "telegram_display_name": "Gamma Sphere - Trade Alert\ud83d\udcc8",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-08-05T14:08:28.042Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "gammasphere47",
@@ -2967,7 +3305,7 @@
   "telegram_links": [
    "https://t.me/gammasphere47"
   ],
-  "bio": "🚨Options Signals & Smart Stock Entries \n🏆Day Trader💸🔥\n🚀 Join My trading community⬇️",
+  "bio": "\ud83d\udea8Options Signals & Smart Stock Entries \n\ud83c\udfc6Day Trader\ud83d\udcb8\ud83d\udd25\n\ud83d\ude80 Join My trading community\u2b07\ufe0f",
   "link_in_bio": "https://t.me/gammasphere47",
   "created_at": "2026-08-13",
   "post_count": 0,
@@ -2995,12 +3333,17 @@
   "deleted_telegram": false,
   "deleted_afterhour": true,
   "deleted_checked_at": "2026-12-06",
-  "telegram_display_name": "Gamma Sphere - Trade Alert📈",
+  "telegram_display_name": "Gamma Sphere - Trade Alert\ud83d\udcc8",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "goodname",
@@ -3011,7 +3354,7 @@
   "telegram_links": [
    "https://t.me/+a9-qzQJhCe8yZmRk"
   ],
-  "bio": "📈 Stocks | Options | Market Moves\n🎯 Precision over hype.\n💰 Trade smart. Stay disciplined.\n📊 Setups. Strategy. Execution.\n⚡ 5+ Years in the Markets.",
+  "bio": "\ud83d\udcc8 Stocks | Options | Market Moves\n\ud83c\udfaf Precision over hype.\n\ud83d\udcb0 Trade smart. Stay disciplined.\n\ud83d\udcca Setups. Strategy. Execution.\n\u26a1 5+ Years in the Markets.",
   "link_in_bio": "https://t.me/+a9-qzQJhCe8yZmRk",
   "created_at": "2026-10-25",
   "post_count": null,
@@ -3043,7 +3386,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-04",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-02T16:01:38.029Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "GreenPump",
@@ -3085,7 +3433,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-25",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T21:09:07.918Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "hamiltonstock",
@@ -3130,7 +3483,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-06-05T00:22:04.655Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "helpinghand",
@@ -3141,7 +3499,7 @@
   "telegram_links": [
    "https://t.me/+VnqxEqSxamExOTY8"
   ],
-  "bio": "Check chain🔗. Here to give a helping hand tag along 🤸🚀",
+  "bio": "Check chain\ud83d\udd17. Here to give a helping hand tag along \ud83e\udd38\ud83d\ude80",
   "link_in_bio": "https://t.me/+VnqxEqSxamExOTY8",
   "created_at": "2026-08-28",
   "post_count": null,
@@ -3175,7 +3533,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-08-31T14:27:52.183Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "hiddenzon",
@@ -3218,7 +3581,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-07-31T17:43:06.192Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "InvestorChampion242",
@@ -3229,7 +3597,7 @@
   "telegram_links": [
    "https://t.me/+Be2xnBQP6CM2YjQ8"
   ],
-  "bio": "📈 Stock Trader | Market Enthusiast\nFocused on smart investments, financial growth, and building wealth. 💰🚀",
+  "bio": "\ud83d\udcc8 Stock Trader | Market Enthusiast\nFocused on smart investments, financial growth, and building wealth. \ud83d\udcb0\ud83d\ude80",
   "link_in_bio": "https://t.me/+Be2xnBQP6CM2YjQ8",
   "created_at": "2026-11-10",
   "post_count": null,
@@ -3261,7 +3629,12 @@
   "telegram_display_name_checked": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-10T11:24:56.228Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "jackieshaw",
@@ -3312,7 +3685,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T12:52:23.135Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Jackson87",
@@ -3323,7 +3701,7 @@
   "telegram_links": [
    "https://t.me/bzjzhzhzuzzu"
   ],
-  "bio": "📈 Professional Trader\nHelping you trade smarter with quality setups and consistent market insights.\nVIP Signals | Risk Management |",
+  "bio": "\ud83d\udcc8 Professional Trader\nHelping you trade smarter with quality setups and consistent market insights.\nVIP Signals | Risk Management |",
   "link_in_bio": "https://t.me/bzjzhzhzuzzu",
   "created_at": "2026-04-22",
   "post_count": null,
@@ -3358,7 +3736,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-21T16:29:00.173Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Jax4",
@@ -3401,7 +3784,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-28",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-03T14:49:53.599Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "jerryright",
@@ -3445,7 +3833,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "justprime",
@@ -3456,7 +3849,7 @@
   "telegram_links": [
    "https://t.me/+P7rXbMLjRyU2OTk0"
   ],
-  "bio": "Growing alone is easy,growing together is way easier, let’s get it",
+  "bio": "Growing alone is easy,growing together is way easier, let\u2019s get it",
   "link_in_bio": "https://t.me/+P7rXbMLjRyU2OTk0",
   "created_at": "2026-09-27",
   "post_count": null,
@@ -3491,7 +3884,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-21T13:21:52.784Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "KapGain",
@@ -3502,7 +3900,7 @@
   "telegram_links": [
    "https://t.me/bzjzhzhzuzzu"
   ],
-  "bio": "📈 Professional Trader\nHelping you trade smarter with quality setups and consistent market insights.\nVIP Signals | Risk Management |",
+  "bio": "\ud83d\udcc8 Professional Trader\nHelping you trade smarter with quality setups and consistent market insights.\nVIP Signals | Risk Management |",
   "link_in_bio": null,
   "created_at": "2026-10-01",
   "post_count": 4,
@@ -3538,7 +3936,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-09T18:44:23.886Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "KC_trade",
@@ -3582,7 +3985,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-20",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T15:28:56.983Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Kor_yphe23",
@@ -3622,12 +4030,17 @@
   "deleted_telegram": false,
   "deleted_afterhour": false,
   "deleted_checked_at": "2026-12-06",
-  "telegram_display_name": "Apex Trader free hits🤑",
+  "telegram_display_name": "Apex Trader free hits\ud83e\udd11",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-04T14:41:16.999Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "levbryce",
@@ -3638,7 +4051,7 @@
   "telegram_links": [
    "https://t.me/bzjzhzhzuzzu"
   ],
-  "bio": "📈 Professional Trader\nHelping you trade smarter with quality setups and consistent market insights.\nVIP Signals | Risk Management |",
+  "bio": "\ud83d\udcc8 Professional Trader\nHelping you trade smarter with quality setups and consistent market insights.\nVIP Signals | Risk Management |",
   "link_in_bio": "https://t.me/bzjzhzhzuzzu",
   "created_at": "2026-10-25",
   "post_count": null,
@@ -3670,7 +4083,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-26",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-09T15:02:23.374Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "levpat",
@@ -3681,7 +4099,7 @@
   "telegram_links": [
    "https://t.me/bzjzhzhzuzzu"
   ],
-  "bio": "📈 Professional Trader\nHelping you trade smarter with quality setups and consistent market insights.\nVIP Signals | Risk Management |",
+  "bio": "\ud83d\udcc8 Professional Trader\nHelping you trade smarter with quality setups and consistent market insights.\nVIP Signals | Risk Management |",
   "link_in_bio": "https://t.me/bzjzhzhzuzzu",
   "created_at": "2026-10-26",
   "post_count": null,
@@ -3713,7 +4131,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-28",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-28T14:47:30.361Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Libertytrader",
@@ -3724,7 +4147,7 @@
   "telegram_links": [
    "https://t.me/bzjzhzhzuzzu"
   ],
-  "bio": "📈 Professional Trader\nHelping you trade smarter with quality setups and consistent market insights.\nVIP Signals | Risk Management |",
+  "bio": "\ud83d\udcc8 Professional Trader\nHelping you trade smarter with quality setups and consistent market insights.\nVIP Signals | Risk Management |",
   "link_in_bio": "https://t.me/bzjzhzhzuzzu",
   "created_at": "2026-09-22",
   "post_count": 0,
@@ -3757,7 +4180,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Macro_Mechanics",
@@ -3768,7 +4196,7 @@
   "telegram_links": [
    "https://t.me/+tyJ5LKnu86wxMmU0"
   ],
-  "bio": "Market intelligence for people who read the filing.\nNot financial advice. follow👍🏻",
+  "bio": "Market intelligence for people who read the filing.\nNot financial advice. follow\ud83d\udc4d\ud83c\udffb",
   "link_in_bio": "https://t.me/+tyJ5LKnu86wxMmU0",
   "created_at": "2026-08-15",
   "post_count": null,
@@ -3800,7 +4228,12 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-25T14:28:10.202Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "MarginConqueror948",
@@ -3842,12 +4275,17 @@
   "deleted_telegram": false,
   "deleted_afterhour": false,
   "deleted_checked_at": "2026-12-06",
-  "telegram_display_name": "QUICKER’S FREE OPTIONS TRADING",
+  "telegram_display_name": "QUICKER\u2019S FREE OPTIONS TRADING",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-18T23:44:07.225Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "MarginDreamer243",
@@ -3858,7 +4296,7 @@
   "telegram_links": [
    "https://t.me/+g2BhdV1gnkIyZDMx"
   ],
-  "bio": "Wealth Builders Club Learn • Invest • Grow Insights • Ideas • Wealth",
+  "bio": "Wealth Builders Club Learn \u2022 Invest \u2022 Grow Insights \u2022 Ideas \u2022 Wealth",
   "link_in_bio": "https://t.me/+g2BhdV1gnkIyZDMx",
   "created_at": "2026-07-06",
   "post_count": 0,
@@ -3892,7 +4330,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "MARS_LEE",
@@ -3903,7 +4346,7 @@
   "telegram_links": [
    "https://t.me/xyrofxfreegains19"
   ],
-  "bio": "I study the charts, follow the trend and respect risk. Trading is not luck — it’s discipline, timing, and consistency over time.",
+  "bio": "I study the charts, follow the trend and respect risk. Trading is not luck \u2014 it\u2019s discipline, timing, and consistency over time.",
   "link_in_bio": "https://t.me/xyrofxfreegains19",
   "created_at": "2026-08-18",
   "post_count": 0,
@@ -3936,7 +4379,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "masais",
@@ -3972,7 +4420,7 @@
    "burner pattern: new + low posts",
    "shared Telegram link"
   ],
-  "deleted_telegram": false,
+  "deleted_telegram": true,
   "deleted_afterhour": true,
   "deleted_checked_at": "2026-12-06",
   "telegram_display_name": null,
@@ -3980,7 +4428,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "dead",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Maverick_chambl",
@@ -4024,7 +4477,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Maverick_chamble",
@@ -4068,7 +4526,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "MAYA_BLAKE",
@@ -4079,7 +4542,7 @@
   "telegram_links": [
    "https://t.me/mayablakefreealert"
   ],
-  "bio": "Options • Market Insights • Trade Setups\n✨ Smart analysis. Disciplined execution.\n💼 Building consistency, one trade at a time.",
+  "bio": "Options \u2022 Market Insights \u2022 Trade Setups\n\u2728 Smart analysis. Disciplined execution.\n\ud83d\udcbc Building consistency, one trade at a time.",
   "link_in_bio": "https://t.me/mayablakefreealert",
   "created_at": "2026-08-24",
   "post_count": 1,
@@ -4113,7 +4576,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-08-24T22:03:31.178Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Meden",
@@ -4153,7 +4621,12 @@
   "tier": "corroborated",
   "cluster_key": "t.me/+3fVjl5p1hGs5MzFk",
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-12T02:43:06.060Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "micheal0",
@@ -4164,7 +4637,7 @@
   "telegram_links": [
    "https://t.me/equityForgelite"
   ],
-  "bio": "Not a financial advisor…. I’m never wrong…shhhh🤫",
+  "bio": "Not a financial advisor\u2026. I\u2019m never wrong\u2026shhhh\ud83e\udd2b",
   "link_in_bio": "https://t.me/equityForgelite",
   "created_at": "2026-10-28",
   "post_count": null,
@@ -4197,7 +4670,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-28",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T18:21:31.430Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Michealanderson",
@@ -4208,7 +4686,7 @@
   "telegram_links": [
    "https://t.me/nexacointrade"
   ],
-  "bio": "Not a financial advice \nJoin the free channel 🤝",
+  "bio": "Not a financial advice \nJoin the free channel \ud83e\udd1d",
   "link_in_bio": null,
   "created_at": "2026-09-29",
   "post_count": 200,
@@ -4240,7 +4718,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-03T05:36:43.412Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Micheall",
@@ -4275,7 +4758,7 @@
   "link_status": "ok",
   "tier": "reported",
   "cluster_key": null,
-  "deleted_telegram": true,
+  "deleted_telegram": false,
   "deleted_afterhour": false,
   "deleted_checked_at": "2026-12-06",
   "telegram_display_name": null,
@@ -4283,7 +4766,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-26",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T17:26:40.558Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "MISTER_GAIN",
@@ -4328,7 +4816,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-30T20:21:44.502Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Mogan",
@@ -4339,7 +4832,7 @@
   "telegram_links": [
    "https://t.me/trexvonanalyst231"
   ],
-  "bio": "TREXVON 📈🚀 | Different Mindset. Higher Standards. No Noise, Just Focus. Every Move Has a Purpose, Every Setback Is a Lesson.",
+  "bio": "TREXVON \ud83d\udcc8\ud83d\ude80 | Different Mindset. Higher Standards. No Noise, Just Focus. Every Move Has a Purpose, Every Setback Is a Lesson.",
   "link_in_bio": "https://t.me/trexvonanalyst231",
   "created_at": "2026-10-16",
   "post_count": null,
@@ -4372,7 +4865,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-19",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-23T18:04:11.185Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "MOLLY_",
@@ -4383,7 +4881,7 @@
   "telegram_links": [
    "https://t.me/xyrofxfreegains19"
   ],
-  "bio": "I study the charts, follow the trend and respect risk. Trading is not luck — it’s discipline, timing, and consistency over time.",
+  "bio": "I study the charts, follow the trend and respect risk. Trading is not luck \u2014 it\u2019s discipline, timing, and consistency over time.",
   "link_in_bio": "https://t.me/xyrofxfreegains19",
   "created_at": "2026-08-12",
   "post_count": 0,
@@ -4415,7 +4913,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "MomentumWhisper145",
@@ -4460,7 +4963,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-12T19:22:05.554Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "money_maker",
@@ -4505,7 +5013,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-23T01:15:54.413Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "MOONWALKER02",
@@ -4548,7 +5061,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "moonwalker17",
@@ -4592,7 +5110,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "moonwalker7",
@@ -4603,7 +5126,7 @@
   "telegram_links": [
    "https://t.me/moonwalkertrades2"
   ],
-  "bio": "⏳ Stay patient. Stay disciplined. Let the results speak. 📈🔥",
+  "bio": "\u23f3 Stay patient. Stay disciplined. Let the results speak. \ud83d\udcc8\ud83d\udd25",
   "link_in_bio": "https://t.me/moonwalkertrades2",
   "created_at": "2026-09-28",
   "post_count": null,
@@ -4638,7 +5161,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-05T13:53:54.213Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "morisoptions",
@@ -4681,7 +5209,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-01",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-09T00:22:12.647Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "mQC",
@@ -4692,7 +5225,7 @@
   "telegram_links": [
    "https://t.me/mrquickerfreealert"
   ],
-  "bio": "A professional trader. Improving. One trade at a time expectations includes: market analysis. key levels. trade ideas. educational content. 🧑🏻‍💻",
+  "bio": "A professional trader. Improving. One trade at a time expectations includes: market analysis. key levels. trade ideas. educational content. \ud83e\uddd1\ud83c\udffb\u200d\ud83d\udcbb",
   "link_in_bio": "https://t.me/mrquickerfreealert",
   "created_at": "2026-09-13",
   "post_count": 0,
@@ -4722,12 +5255,17 @@
   "deleted_telegram": false,
   "deleted_afterhour": true,
   "deleted_checked_at": "2026-12-06",
-  "telegram_display_name": "QUICKER’S FREE OPTIONS TRADING",
+  "telegram_display_name": "QUICKER\u2019S FREE OPTIONS TRADING",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "mr_ben_signal",
@@ -4738,7 +5276,7 @@
   "telegram_links": [
    "https://t.me/mrbensignals"
   ],
-  "bio": "Trade smart. Manage risk. Stay disciplined. 📈\nEvery trade is a lesson. Every day is an opportunity.",
+  "bio": "Trade smart. Manage risk. Stay disciplined. \ud83d\udcc8\nEvery trade is a lesson. Every day is an opportunity.",
   "link_in_bio": "https://t.me/mrbensignals",
   "created_at": "2026-10-12",
   "post_count": null,
@@ -4763,15 +5301,20 @@
   "link_status": "ok",
   "tier": "reported",
   "cluster_key": null,
-  "deleted_telegram": false,
+  "deleted_telegram": true,
   "deleted_afterhour": false,
   "deleted_checked_at": "2026-12-06",
-  "telegram_display_name": "MR BEN FREE ALERT 📊📈",
+  "telegram_display_name": "MR BEN FREE ALERT \ud83d\udcca\ud83d\udcc8",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-19",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T19:32:10.230Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "dead",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "MR_BINCO52",
@@ -4815,7 +5358,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "mr_bob32",
@@ -4859,7 +5407,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-05-29T14:29:48.189Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "mr_bobb1",
@@ -4905,7 +5458,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-15",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-05T01:52:48.197Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "mr_danstock",
@@ -4949,7 +5507,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-05",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-28T16:37:27.464Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "MR_FORTUNE",
@@ -4960,7 +5523,7 @@
   "telegram_links": [
    "https://t.me/mrfortunefreeflow"
   ],
-  "bio": "Just here for the good setups 👀 | MR FORTUNE",
+  "bio": "Just here for the good setups \ud83d\udc40 | MR FORTUNE",
   "link_in_bio": null,
   "created_at": "2026-10-07",
   "post_count": 70,
@@ -4992,7 +5555,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-11-30T21:14:01.514Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Mr_Gains",
@@ -5003,7 +5571,7 @@
   "telegram_links": [
    "https://t.me/F_TRAD_FREE_CHANNEL"
   ],
-  "bio": "Quiet moves. Clean setups. Loud results. 📈",
+  "bio": "Quiet moves. Clean setups. Loud results. \ud83d\udcc8",
   "link_in_bio": "https://t.me/F_TRAD_FREE_CHANNEL",
   "created_at": "2026-08-10",
   "post_count": 0,
@@ -5036,7 +5604,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Mr_pri",
@@ -5072,7 +5645,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "undetermined",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "no_link",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Mr_Q1",
@@ -5113,12 +5691,17 @@
   "deleted_telegram": false,
   "deleted_afterhour": false,
   "deleted_checked_at": "2026-12-06",
-  "telegram_display_name": "QUICKER’S FREE OPTIONS TRADING",
+  "telegram_display_name": "QUICKER\u2019S FREE OPTIONS TRADING",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-07-23T14:34:49.516Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "mrashmore",
@@ -5131,7 +5714,7 @@
    "https://t.me/frantzashmore",
    "https://t.me/MrSplinter001"
   ],
-  "bio": "6 years of disciplined profitable options trading. \nSharing ideas— Not financial advice. ⬇️⬇️",
+  "bio": "6 years of disciplined profitable options trading. \nSharing ideas\u2014 Not financial advice. \u2b07\ufe0f\u2b07\ufe0f",
   "link_in_bio": "https://t.me/frantzashmore",
   "created_at": "2026-11-04",
   "post_count": null,
@@ -5166,7 +5749,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-04",
   "first_seen_source": "accounts backup",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-09T15:45:32.288Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Mrbobsignals",
@@ -5210,7 +5798,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "MrCashFlow1",
@@ -5221,7 +5814,7 @@
   "telegram_links": [
    "https://t.me/MRCASHFLOWFREEALERTS"
   ],
-  "bio": "Crypto & stock analyst. Teaching traders how to win. Daily setups, real entries, free signals. Discipline over luck join the community. Link below 🚀",
+  "bio": "Crypto & stock analyst. Teaching traders how to win. Daily setups, real entries, free signals. Discipline over luck join the community. Link below \ud83d\ude80",
   "link_in_bio": "https://t.me/MRCASHFLOWFREEALERTS",
   "created_at": "2026-08-25",
   "post_count": 0,
@@ -5254,7 +5847,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "MrGonzo01",
@@ -5298,7 +5896,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "mrkq",
@@ -5341,12 +5944,17 @@
   "deleted_telegram": false,
   "deleted_afterhour": false,
   "deleted_checked_at": "2026-12-06",
-  "telegram_display_name": "QUICKER’S FREE OPTIONS TRADING",
+  "telegram_display_name": "QUICKER\u2019S FREE OPTIONS TRADING",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-22T13:30:23.004Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "MrRyan",
@@ -5357,7 +5965,7 @@
   "telegram_links": [
    "https://t.me/thewallstreettrading"
   ],
-  "bio": "Helping traders find high-quality setups & real-time trade signals. 📈\nLearn. Trade & Grow.",
+  "bio": "Helping traders find high-quality setups & real-time trade signals. \ud83d\udcc8\nLearn. Trade & Grow.",
   "link_in_bio": "https://t.me/thewallstreettrading",
   "created_at": "2026-11-10",
   "post_count": null,
@@ -5388,7 +5996,13 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-03T14:48:58.833Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06",
+  "deleted_telegram": false
  },
  {
   "username": "Mrsteele",
@@ -5399,7 +6013,7 @@
   "telegram_links": [
    "https://t.me/cartersteele21"
   ],
-  "bio": "Where Trading Meets Technology🔱\nhttps://t.me/cartersteele21",
+  "bio": "Where Trading Meets Technology\ud83d\udd31\nhttps://t.me/cartersteele21",
   "link_in_bio": "https://t.me/cartersteele21",
   "created_at": "2026-08-21",
   "post_count": 0,
@@ -5432,7 +6046,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "NexD",
@@ -5477,7 +6096,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T20:07:49.097Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Nexmarket",
@@ -5488,7 +6112,7 @@
   "telegram_links": [
    "https://t.me/+2SCHrc-a_HU3Mjk0"
   ],
-  "bio": "Turning vision into value. 📊\n",
+  "bio": "Turning vision into value. \ud83d\udcca\n",
   "link_in_bio": "https://t.me/+2SCHrc-a_HU3Mjk0",
   "created_at": "2026-11-19",
   "post_count": null,
@@ -5520,7 +6144,12 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-25T12:17:37.540Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "noguesswork3",
@@ -5565,7 +6194,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-09T20:26:56.101Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "nostress_profits",
@@ -5610,7 +6244,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-29T04:52:16.611Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "ODTETRADE",
@@ -5621,7 +6260,7 @@
   "telegram_links": [
    "https://t.me/+NLjTftkqjXljODI0"
   ],
-  "bio": "📈 Trade smart. Stay disciplined. Build wealth. 💎",
+  "bio": "\ud83d\udcc8 Trade smart. Stay disciplined. Build wealth. \ud83d\udc8e",
   "link_in_bio": "https://t.me/+NLjTftkqjXljODI0",
   "created_at": "2026-11-05",
   "post_count": null,
@@ -5653,7 +6292,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-05",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-28T13:39:05.558Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Olivia_Fx",
@@ -5664,7 +6308,7 @@
   "telegram_links": [
    "https://t.me/+-PKPrtUU2zs1NWY0"
   ],
-  "bio": "Join My Talegram Channel And Enjoy Daily Confirm Signal's 👇👇",
+  "bio": "Join My Talegram Channel And Enjoy Daily Confirm Signal's \ud83d\udc47\ud83d\udc47",
   "link_in_bio": "https://t.me/+-PKPrtUU2zs1NWY0",
   "created_at": "2026-11-08",
   "post_count": null,
@@ -5697,7 +6341,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-08",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-08T21:54:38.510Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "OptionCatalyst396",
@@ -5708,7 +6357,7 @@
   "telegram_links": [
    "https://t.me/+kHxJ76ebbx1hMTY0"
   ],
-  "bio": "Options Trader, Scalper, Market Strategist • Turning Market Volatility into Daily Income ➡️ ",
+  "bio": "Options Trader, Scalper, Market Strategist \u2022 Turning Market Volatility into Daily Income \u27a1\ufe0f ",
   "link_in_bio": "https://t.me/+kHxJ76ebbx1hMTY0",
   "created_at": "2026-08-12",
   "post_count": 0,
@@ -5741,7 +6390,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "optiongains",
@@ -5787,7 +6441,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-16",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-16T18:18:09.295Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Owenmoshey",
@@ -5831,7 +6490,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-08-27T12:42:00.999Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "PAVELSTOCK",
@@ -5874,7 +6538,13 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T19:29:40.800Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06",
+  "deleted_telegram": false
  },
  {
   "username": "pecolaprofits",
@@ -5919,7 +6589,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-16",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-17T01:30:33.810Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "pecolastocks",
@@ -5964,7 +6639,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-17T01:30:33.810Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Pentagon",
@@ -6008,7 +6688,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-06-08T16:18:52.052Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "PERFICIENT",
@@ -6019,7 +6704,7 @@
   "telegram_links": [
    "https://t.me/perficient_trades"
   ],
-  "bio": "Contact PERFICIENT_TRADES on Telegram for your FOREX /CRYPTO & discipline. God 1st  📊 Dm to get signals and start earning now. Forex coaching and Investment.",
+  "bio": "Contact PERFICIENT_TRADES on Telegram for your FOREX /CRYPTO & discipline. God 1st  \ud83d\udcca Dm to get signals and start earning now. Forex coaching and Investment.",
   "link_in_bio": "https://t.me/perficient_trades",
   "created_at": "2026-10-11",
   "post_count": null,
@@ -6051,7 +6736,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-28",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-28T15:35:02.224Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "PhtSamuel",
@@ -6062,7 +6752,7 @@
   "telegram_links": [
    "https://t.me/cartersteele21"
   ],
-  "bio": "📈 FxTrader. 👁️Turning market structure into opportunity. Say less, Control yourself,  Strategy over Emotions🦊 Say Less🤫",
+  "bio": "\ud83d\udcc8 FxTrader. \ud83d\udc41\ufe0fTurning market structure into opportunity. Say less, Control yourself,  Strategy over Emotions\ud83e\udd8a Say Less\ud83e\udd2b",
   "link_in_bio": "https://t.me/cartersteele21",
   "created_at": "2026-08-20",
   "post_count": 0,
@@ -6095,7 +6785,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "PivotalFX",
@@ -6106,7 +6801,7 @@
   "telegram_links": [
    "https://t.me/+96DWha7Da9oxY2M8"
   ],
-  "bio": "Join the winning circle👇",
+  "bio": "Join the winning circle\ud83d\udc47",
   "link_in_bio": "https://t.me/+96DWha7Da9oxY2M8",
   "created_at": "2026-06-02",
   "post_count": null,
@@ -6140,7 +6835,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-06-02T20:55:45.848Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "PortfolioAnalyst18",
@@ -6185,7 +6885,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-25T09:03:51.390Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Pratt_stock",
@@ -6196,7 +6901,7 @@
   "telegram_links": [
    "https://t.me/+eiqBZOBmpYwxNWY0"
   ],
-  "bio": "Trying to become a billionaire on Wall Street 🤲",
+  "bio": "Trying to become a billionaire on Wall Street \ud83e\udd32",
   "link_in_bio": "https://t.me/+eiqBZOBmpYwxNWY0",
   "created_at": "2026-08-11",
   "post_count": null,
@@ -6229,7 +6934,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-31T07:17:51.939Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "PrecisionPipsClub01",
@@ -6240,7 +6950,7 @@
   "telegram_links": [
    "https://t.me/PrecisionPipsClub01"
   ],
-  "bio": "Precision Pips | Free Club (324 subscribers) — daily setups and mindset tips; free channel funnels into a paid 'Private Club'. Cross-reference: Whop profile 'Sergentbruno' (SRT Bruno, Precision Pips Club banner) links X @Srtbrunooo; X @PrecisionPipsCb ('Founder of Precision Pips Club') links this Telegram.",
+  "bio": "Precision Pips | Free Club (324 subscribers) \u2014 daily setups and mindset tips; free channel funnels into a paid 'Private Club'. Cross-reference: Whop profile 'Sergentbruno' (SRT Bruno, Precision Pips Club banner) links X @Srtbrunooo; X @PrecisionPipsCb ('Founder of Precision Pips Club') links this Telegram.",
   "link_in_bio": null,
   "created_at": null,
   "post_count": null,
@@ -6275,7 +6985,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-15",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "undetermined",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "primecapital",
@@ -6318,7 +7033,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-29",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-02T15:25:21.593Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Primestocks",
@@ -6363,7 +7083,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-07-05T16:33:09.226Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "primestockss",
@@ -6405,7 +7130,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-27",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T07:48:38.334Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "primex2",
@@ -6448,7 +7178,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "profitpathfinder03",
@@ -6459,7 +7194,7 @@
   "telegram_links": [
    "https://t.me/+SUS"
   ],
-  "bio": "Sticking to the charts no matter how many times it breaks me😤",
+  "bio": "Sticking to the charts no matter how many times it breaks me\ud83d\ude24",
   "link_in_bio": "https://t.me/+SUS-YHAVyHBlMmM8",
   "created_at": "2026-09-29",
   "post_count": null,
@@ -6493,7 +7228,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-23T14:16:39.912Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Quantaris",
@@ -6535,7 +7275,12 @@
   "tier": "corroborated",
   "cluster_key": "t.me/+WZRwVNZqee1jYjA0",
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "raven_",
@@ -6581,7 +7326,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-16T19:49:45.097Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "remy1",
@@ -6592,7 +7342,7 @@
   "telegram_links": [
    "https://t.me/legacypublicroom"
   ],
-  "bio": "👑 Building a legacy through trading 📈 One setup at a time",
+  "bio": "\ud83d\udc51 Building a legacy through trading \ud83d\udcc8 One setup at a time",
   "link_in_bio": "https://t.me/legacypublicroom",
   "created_at": "2026-06-17",
   "post_count": 2,
@@ -6626,7 +7376,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-06-17T12:54:32.014Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "ResistanceSplicer912",
@@ -6671,7 +7426,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "ReversalHustler458",
@@ -6680,7 +7440,7 @@
   "telegram_links": [
    "https://t.me/+YOstz6z1etFkZTdk"
   ],
-  "bio": "Everything happens in my TG community \n\nLink has been posted below 👇",
+  "bio": "Everything happens in my TG community \n\nLink has been posted below \ud83d\udc47",
   "link_in_bio": "https://t.me/+YOstz6z1etFkZTdk",
   "created_at": "2026-10-14",
   "post_count": null,
@@ -6716,7 +7476,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T15:19:23.907Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "ReversalPlayer615",
@@ -6727,7 +7492,7 @@
   "telegram_links": [
    "https://t.me/ajfreealart32"
   ],
-  "bio": "Independent Trader 📈\nForex • Crypto • Indices\nStrategy over emotion.\nDiscipline • Patience • Consistency\n📊 Markets | Lifestyle | Growth",
+  "bio": "Independent Trader \ud83d\udcc8\nForex \u2022 Crypto \u2022 Indices\nStrategy over emotion.\nDiscipline \u2022 Patience \u2022 Consistency\n\ud83d\udcca Markets | Lifestyle | Growth",
   "link_in_bio": null,
   "created_at": "2026-09-29",
   "post_count": 200,
@@ -6760,7 +7525,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-02T17:24:11.557Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "RiskGuru204",
@@ -6805,7 +7575,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Rixk",
@@ -6852,7 +7627,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-14T15:33:16.246Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Ronk",
@@ -6899,7 +7679,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-18T09:23:48.090Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Seneri",
@@ -6910,7 +7695,7 @@
   "telegram_links": [
    "https://t.me/xyrofxfreegains508"
   ],
-  "bio": "I study the charts, follow the trend and respect risk. Trading is not luck — it’s discipline, timing, and consistency over time.",
+  "bio": "I study the charts, follow the trend and respect risk. Trading is not luck \u2014 it\u2019s discipline, timing, and consistency over time.",
   "link_in_bio": null,
   "created_at": "2026-09-25",
   "post_count": 300,
@@ -6934,7 +7719,7 @@
   "risk_factors": [
    "evidence captured & checked"
   ],
-  "deleted_telegram": false,
+  "deleted_telegram": true,
   "deleted_afterhour": false,
   "deleted_checked_at": "2026-12-06",
   "telegram_display_name": null,
@@ -6942,7 +7727,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T21:03:31.599Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "dead",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "seven33",
@@ -6987,7 +7777,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T00:40:27.975Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "seven778",
@@ -6998,7 +7793,7 @@
   "telegram_links": [
    "https://t.me/driftkingalerts"
   ],
-  "bio": "📈 DRIFTKING | TRADER\n🎯 Setups • Entries • Exits\n⚡ Real-Time Trade Alerts\n💎 Exclusive Plays\n🧠 Trade Smart. Stay Disciplined.\n📊 Results Speak Lo",
+  "bio": "\ud83d\udcc8 DRIFTKING | TRADER\n\ud83c\udfaf Setups \u2022 Entries \u2022 Exits\n\u26a1 Real-Time Trade Alerts\n\ud83d\udc8e Exclusive Plays\n\ud83e\udde0 Trade Smart. Stay Disciplined.\n\ud83d\udcca Results Speak Lo",
   "link_in_bio": "https://t.me/driftkingalerts",
   "created_at": "2026-09-16",
   "post_count": 0,
@@ -7031,7 +7826,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "shaw12",
@@ -7042,7 +7842,7 @@
   "telegram_links": [
    "https://t.me/+WzqwGSEydclhNDA0"
   ],
-  "bio": "Just a dude tryna be rich asf!💸",
+  "bio": "Just a dude tryna be rich asf!\ud83d\udcb8",
   "link_in_bio": "https://t.me/+WzqwGSEydclhNDA0",
   "created_at": "2026-09-16",
   "post_count": null,
@@ -7076,7 +7876,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-17T18:07:04.518Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Shaytrades",
@@ -7120,7 +7925,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-04",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-02T23:46:00.250Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "ShortJuggler37",
@@ -7131,7 +7941,7 @@
   "telegram_links": [
    "https://t.me/+g2BhdV1gnkIyZDMx"
   ],
-  "bio": "Wealth Builders Club Learn • Invest • Grow Insights • Ideas • Wealth",
+  "bio": "Wealth Builders Club Learn \u2022 Invest \u2022 Grow Insights \u2022 Ideas \u2022 Wealth",
   "link_in_bio": "https://t.me/+g2BhdV1gnkIyZDMx",
   "created_at": "2026-06-25",
   "post_count": 0,
@@ -7165,7 +7975,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "SHUMDY09",
@@ -7209,7 +8024,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "SHUMDY26",
@@ -7252,7 +8072,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "SHUMDY40",
@@ -7296,7 +8121,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "SHUMDY99",
@@ -7339,7 +8169,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "SignalParagon341",
@@ -7381,7 +8216,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-31",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "SignalPlanner95",
@@ -7426,7 +8266,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-11-30T19:33:09.699Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "skynet11",
@@ -7472,7 +8317,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-27T15:11:42.420Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "skytec",
@@ -7523,7 +8373,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-18T09:55:34.929Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "sliqstar",
@@ -7566,7 +8421,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-05T20:43:01.843Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "smartmoneyorder01",
@@ -7609,7 +8469,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "smartmoneyorder02",
@@ -7653,7 +8518,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-08-14T13:54:00.927Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "smartstocks",
@@ -7664,7 +8534,7 @@
   "telegram_links": [
    "https://t.me/+WNcdoFw0i-UzOWU0"
   ],
-  "bio": "Professional Stock Options Trader | 8 Years of Experience 📈\nSkilled in options trading, market analysis, and strategic investments.\nJoin my free community 👇",
+  "bio": "Professional Stock Options Trader | 8 Years of Experience \ud83d\udcc8\nSkilled in options trading, market analysis, and strategic investments.\nJoin my free community \ud83d\udc47",
   "link_in_bio": "https://t.me/+WNcdoFw0i-UzOWU0",
   "created_at": "2026-11-10",
   "post_count": null,
@@ -7697,7 +8567,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-10",
   "first_seen_source": "accounts backup",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "SpreadFalcon354",
@@ -7740,7 +8615,12 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-22T22:21:09.276Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "SpreadFox501",
@@ -7784,7 +8664,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "SpreadSpy808",
@@ -7795,7 +8680,7 @@
   "telegram_links": [
    "https://t.me/whalecryptotradingsignals"
   ],
-  "bio": "10+ years experience | Price Action Only |\nTrade smart | Trade like whales.\n\n📩VIP ACCESS: Contact Admin\nTelegram channel link ",
+  "bio": "10+ years experience | Price Action Only |\nTrade smart | Trade like whales.\n\n\ud83d\udce9VIP ACCESS: Contact Admin\nTelegram channel link ",
   "link_in_bio": "https://t.me/whalecryptotradingsignals",
   "created_at": "2026-08-30",
   "post_count": 0,
@@ -7820,7 +8705,7 @@
    "burner pattern: new + low posts",
    "shared Telegram link"
   ],
-  "deleted_telegram": false,
+  "deleted_telegram": true,
   "deleted_afterhour": true,
   "deleted_checked_at": "2026-12-06",
   "telegram_display_name": null,
@@ -7828,7 +8713,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "dead",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "SpreadStrategist951",
@@ -7839,7 +8729,7 @@
   "telegram_links": [
    "https://t.me/+g2BhdV1gnkIyZDMx"
   ],
-  "bio": "Wealth Builders Club Learn • Invest • Grow Insights • Ideas • Wealth",
+  "bio": "Wealth Builders Club Learn \u2022 Invest \u2022 Grow Insights \u2022 Ideas \u2022 Wealth",
   "link_in_bio": "https://t.me/+g2BhdV1gnkIyZDMx",
   "created_at": "2026-06-27",
   "post_count": 0,
@@ -7873,7 +8763,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "spygains",
@@ -7882,7 +8777,7 @@
   "telegram_links": [
    "https://t.me/+_P3hgPzTcr45NWM0"
   ],
-  "bio": "Expert trader 📈\nWith 9 years experience making gains\nTap link below Join my community let's win together.\n",
+  "bio": "Expert trader \ud83d\udcc8\nWith 9 years experience making gains\nTap link below Join my community let's win together.\n",
   "link_in_bio": "https://t.me/+_P3hgPzTcr45NWM0",
   "created_at": "2026-10-25",
   "post_count": null,
@@ -7915,7 +8810,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-27",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-28T14:01:35.183Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "stock6",
@@ -7960,7 +8860,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "stock7",
@@ -8004,7 +8909,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "stockacisst",
@@ -8049,7 +8959,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-10T04:56:11.360Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Stockacist002",
@@ -8094,7 +9009,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Stockacist008",
@@ -8105,7 +9025,7 @@
   "telegram_links": [
    "https://t.me/+EhgBCiBnaeo0MjY0"
   ],
-  "bio": "Everything happens on Telegram, search for link below⬇️",
+  "bio": "Everything happens on Telegram, search for link below\u2b07\ufe0f",
   "link_in_bio": "https://t.me/+EhgBCiBnaeo0MjY0",
   "created_at": "2026-09-27",
   "post_count": null,
@@ -8139,7 +9059,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-07T07:20:08.959Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Stockacist3",
@@ -8184,7 +9109,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "stockalgo",
@@ -8228,7 +9158,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "stockdesk",
@@ -8270,7 +9205,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-31",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-05T15:50:46.307Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "stockdragon1",
@@ -8314,7 +9254,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-07-30T15:44:08.204Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "stockechelon",
@@ -8325,7 +9270,7 @@
   "telegram_links": [
    "https://t.me/+r4_FkpHz7sQ4MWE0"
   ],
-  "bio": "Take Profits 📉\n\nhttps://t.me/+r4_FkpHz7sQ4MWE0",
+  "bio": "Take Profits \ud83d\udcc9\n\nhttps://t.me/+r4_FkpHz7sQ4MWE0",
   "link_in_bio": "https://t.me/+r4_FkpHz7sQ4MWE0",
   "created_at": "2026-11-06",
   "post_count": null,
@@ -8356,7 +9301,12 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T17:15:27.628Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Stockhaus",
@@ -8367,7 +9317,7 @@
   "telegram_links": [
    "https://t.me/+yOukYhFzxR05M2U0"
   ],
-  "bio": "Experts trader📈\nI get traders profitability in record time with me click the chain below 👇",
+  "bio": "Experts trader\ud83d\udcc8\nI get traders profitability in record time with me click the chain below \ud83d\udc47",
   "link_in_bio": "https://t.me/+yOukYhFzxR05M2U0",
   "created_at": "2026-11-13",
   "post_count": null,
@@ -8398,7 +9348,12 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-20T09:01:48.047Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "StockHub288",
@@ -8441,7 +9396,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-05",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-23T10:04:16.552Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "stockintelligence",
@@ -8485,7 +9445,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-21",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T00:10:58.782Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "stockkyy",
@@ -8531,7 +9496,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "stockmap",
@@ -8575,7 +9545,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-06-05T08:13:10.076Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Stockmarketuni_1",
@@ -8586,7 +9561,7 @@
   "telegram_links": [
    "https://t.me/+goNczRc7c9QzNzFk"
   ],
-  "bio": "📈 Stock Market Professional | After-Hours Trader\n💹 Market Insights • Smart Strategies • Discipline\n🎯 Building Wealth Through Knowledge.",
+  "bio": "\ud83d\udcc8 Stock Market Professional | After-Hours Trader\n\ud83d\udcb9 Market Insights \u2022 Smart Strategies \u2022 Discipline\n\ud83c\udfaf Building Wealth Through Knowledge.",
   "link_in_bio": "https://t.me/+goNczRc7c9QzNzFk",
   "created_at": "2026-11-08",
   "post_count": null,
@@ -8618,7 +9593,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-10",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-16T07:54:25.424Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "stockonly5",
@@ -8661,7 +9641,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-04",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-04T21:08:43.708Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "StockOps",
@@ -8704,7 +9689,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-04",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-05T17:01:17.162Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "StockpeakHQ_",
@@ -8715,7 +9705,7 @@
   "telegram_links": [
    "https://t.me/StockPeakCapitalChat"
   ],
-  "bio": "Full-time options trader 📈| Technical analysis & risk management🧠| Sharing trade ideas\nJoin the Elites⬇️",
+  "bio": "Full-time options trader \ud83d\udcc8| Technical analysis & risk management\ud83e\udde0| Sharing trade ideas\nJoin the Elites\u2b07\ufe0f",
   "link_in_bio": "https://t.me/StockPeakCapitalChat",
   "created_at": "2026-10-20",
   "post_count": null,
@@ -8749,7 +9739,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-20",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-23T13:53:31.606Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "stockprof",
@@ -8795,7 +9790,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-08-24T12:37:31.995Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "stockproft",
@@ -8841,7 +9841,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-02T11:53:56.862Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "stockpros",
@@ -8852,7 +9857,7 @@
   "telegram_links": [
    "https://t.me/+763LUWfDcWhiOTQ0"
   ],
-  "bio": "Expert traders 🏆\nAll about stock 📈\n\nFollow up my journey let's grow together ✅️",
+  "bio": "Expert traders \ud83c\udfc6\nAll about stock \ud83d\udcc8\n\nFollow up my journey let's grow together \u2705\ufe0f",
   "link_in_bio": "https://t.me/+763LUWfDcWhiOTQ0",
   "created_at": "2026-10-01",
   "post_count": null,
@@ -8886,7 +9891,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-02T17:21:08.876Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "stocksopt",
@@ -8895,7 +9905,7 @@
   "telegram_links": [
    "https://t.me/+AAtRqNXnLxc1MzA8"
   ],
-  "bio": "Love this app 🔥",
+  "bio": "Love this app \ud83d\udd25",
   "link_in_bio": "https://t.me/+AAtRqNXnLxc1MzA8",
   "created_at": "2026-10-29",
   "post_count": null,
@@ -8929,7 +9939,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-29",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-30T04:24:08.174Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "STOCKSTALKERX",
@@ -8972,7 +9987,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-09",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-03T22:56:15.023Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "stockwill",
@@ -9015,7 +10035,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-01",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-01T15:02:01.498Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "STOCKWISE",
@@ -9026,7 +10051,7 @@
   "telegram_links": [
    "https://t.me/stockwise01"
   ],
-  "bio": "Only for stock families 💰💰 t.me/stockwise01",
+  "bio": "Only for stock families \ud83d\udcb0\ud83d\udcb0 t.me/stockwise01",
   "link_in_bio": "https://t.me/stockwise01",
   "created_at": "2026-04-11",
   "post_count": 16,
@@ -9058,7 +10083,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-02T13:59:26.593Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "stocnarketconsultant",
@@ -9100,7 +10130,12 @@
   "tier": "corroborated",
   "cluster_key": "t.me/+Ikek5pKbg80zNjc0",
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-17T17:15:02.180Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "StrategyWhisperer205",
@@ -9145,7 +10180,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Swing_Trades01",
@@ -9154,7 +10194,7 @@
   "telegram_links": [
    "https://t.me/+DUfKjdeI7v1kZGQ0"
   ],
-  "bio": "Independent trader 📈\nForex •crypto •indices\nDiscipline •patience •consistency \n📊 markets| lifestyle| Growth ",
+  "bio": "Independent trader \ud83d\udcc8\nForex \u2022crypto \u2022indices\nDiscipline \u2022patience \u2022consistency \n\ud83d\udcca markets| lifestyle| Growth ",
   "link_in_bio": "https://t.me/+DUfKjdeI7v1kZGQ0",
   "created_at": "2026-10-14",
   "post_count": null,
@@ -9188,7 +10228,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-18",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T14:57:01.858Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "t_rex_trade",
@@ -9231,7 +10276,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T20:31:30.979Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "TargetHustler202",
@@ -9242,7 +10292,7 @@
   "telegram_links": [
    "https://t.me/legacypublicroom"
   ],
-  "bio": "Welcome to Legacy | SPY • Options • Futures | Free trading insights daily",
+  "bio": "Welcome to Legacy | SPY \u2022 Options \u2022 Futures | Free trading insights daily",
   "link_in_bio": "https://t.me/legacypublicroom",
   "created_at": "2026-10-16",
   "post_count": null,
@@ -9276,7 +10326,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-16",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-12T15:27:01.716Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "TargetThrasher796",
@@ -9287,7 +10342,7 @@
   "telegram_links": [
    "https://t.me/bob_signalsfreealert"
   ],
-  "bio": "no noise, no guessing.\nJust elite setups, private strategies, and real guidance for traders ready to level up®...",
+  "bio": "no noise, no guessing.\nJust elite setups, private strategies, and real guidance for traders ready to level up\u00ae...",
   "link_in_bio": "https://t.me/bob_signalsfreealert",
   "created_at": "2026-06-19",
   "post_count": 0,
@@ -9319,7 +10374,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "the_mentalist",
@@ -9330,7 +10390,7 @@
   "telegram_links": [
    "https://t.me/tradevisionst"
   ],
-  "bio": "📈 Stock Trader\n📊 Market Analysis & Trade Setups\n💰 Trade smart. Stay disciplined.",
+  "bio": "\ud83d\udcc8 Stock Trader\n\ud83d\udcca Market Analysis & Trade Setups\n\ud83d\udcb0 Trade smart. Stay disciplined.",
   "link_in_bio": "https://t.me/tradevisionst",
   "created_at": "2026-09-21",
   "post_count": 1,
@@ -9364,7 +10424,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-04T14:52:37.144Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Themarketanalyst",
@@ -9375,7 +10440,7 @@
   "telegram_links": [
    "https://t.me/+goNczRc7c9QzNzFk"
   ],
-  "bio": "📈 Stock Market Trader Investor\n💹 Sharing market insights, trading ideas & stock updates.\n🎯 Learn, grow and trade smarter.\n🤝 Connect with like-minded trade",
+  "bio": "\ud83d\udcc8 Stock Market Trader Investor\n\ud83d\udcb9 Sharing market insights, trading ideas & stock updates.\n\ud83c\udfaf Learn, grow and trade smarter.\n\ud83e\udd1d Connect with like-minded trade",
   "link_in_bio": "https://t.me/+goNczRc7c9QzNzFk",
   "created_at": "2026-11-09",
   "post_count": null,
@@ -9408,7 +10473,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-09",
   "first_seen_source": "accounts backup",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T23:01:10.435Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Themarketraven",
@@ -9453,7 +10523,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-17",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T16:03:11.934Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "THESTOCKAUTHORITY",
@@ -9464,7 +10539,7 @@
   "telegram_links": [
    "https://t.me/+iU930Qz2zFA5YmVk"
   ],
-  "bio": "📈 Professional Stock Trader | Market Analyst\n💹 Turning Market Insights Into Opportunities\n🎯 Discipline • Strategy • Consistency",
+  "bio": "\ud83d\udcc8 Professional Stock Trader | Market Analyst\n\ud83d\udcb9 Turning Market Insights Into Opportunities\n\ud83c\udfaf Discipline \u2022 Strategy \u2022 Consistency",
   "link_in_bio": "https://t.me/+iU930Qz2zFA5YmVk",
   "created_at": "2026-11-13",
   "post_count": null,
@@ -9496,7 +10571,12 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T19:13:39.776Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Thestockdesk",
@@ -9539,7 +10619,12 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T16:37:39.295Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Thestockprime",
@@ -9582,7 +10667,12 @@
   "tier": "corroborated",
   "cluster_key": "t.me/+Ikek5pKbg80zNjc0",
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T16:48:12.247Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Tokenaxis",
@@ -9625,7 +10715,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-30",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T16:14:48.633Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "TrendCollector618",
@@ -9668,7 +10763,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-27T17:55:39.641Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "vanguard8",
@@ -9714,7 +10814,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-14T09:32:01.936Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "vanguard9",
@@ -9760,7 +10865,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-14T10:44:17.386Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "vanstock6",
@@ -9804,7 +10914,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "vanstock67",
@@ -9850,7 +10965,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-14T14:07:51.750Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "verified",
@@ -9895,7 +11015,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-10-21T17:13:07.003Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Visionarywealth",
@@ -9906,7 +11031,7 @@
   "telegram_links": [
    "https://t.me/+52VaL7ay38k1N2U0"
   ],
-  "bio": "Motions 💪No Emotions 🙅🏻‍♂️- keep the day job👜& build a side hustle💰 - Never give up. THE BEST INVESTMENT YOU CAN MAKE IS ON YOURSELF🚀",
+  "bio": "Motions \ud83d\udcaaNo Emotions \ud83d\ude45\ud83c\udffb\u200d\u2642\ufe0f- keep the day job\ud83d\udc5c& build a side hustle\ud83d\udcb0 - Never give up. THE BEST INVESTMENT YOU CAN MAKE IS ON YOURSELF\ud83d\ude80",
   "link_in_bio": "https://t.me/+52VaL7ay38k1N2U0",
   "created_at": "2026-11-05",
   "post_count": null,
@@ -9938,7 +11063,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-10",
   "first_seen_source": "scan new_hit",
-  "is_new": true
+  "is_new": true,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-25T14:51:20.761Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "VOXCAPITALS",
@@ -9949,7 +11079,7 @@
   "telegram_links": [
    "https://t.me/thevoxcommunityfree"
   ],
-  "bio": "OPTIONS TRADER 📈\nSetups. Entries. Targets.\nDocumenting the wins and the lessons, one 💰trade at a time.\nMore of our work lives on our page, link below.👇",
+  "bio": "OPTIONS TRADER \ud83d\udcc8\nSetups. Entries. Targets.\nDocumenting the wins and the lessons, one \ud83d\udcb0trade at a time.\nMore of our work lives on our page, link below.\ud83d\udc47",
   "link_in_bio": "https://t.me/thevoxcommunityfree",
   "created_at": "2026-11-11",
   "post_count": null,
@@ -9980,7 +11110,13 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T15:07:45.369Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06",
+  "deleted_telegram": false
  },
  {
   "username": "WallstreetChaser305",
@@ -10023,7 +11159,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "WICKED_GAINER",
@@ -10034,7 +11175,7 @@
   "telegram_links": [
    "https://t.me/de_gainers_free_circle"
   ],
-  "bio": "Options trader 💰 Catching moves, stacking gains.",
+  "bio": "Options trader \ud83d\udcb0 Catching moves, stacking gains.",
   "link_in_bio": null,
   "created_at": "2026-10-03",
   "post_count": 59,
@@ -10061,12 +11202,17 @@
   "deleted_telegram": false,
   "deleted_afterhour": false,
   "deleted_checked_at": "2026-12-06",
-  "telegram_display_name": "DE GAINERS FREE CIRCLE⭕️",
+  "telegram_display_name": "DE GAINERS FREE CIRCLE\u2b55\ufe0f",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-02T21:39:51.105Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "willeright",
@@ -10111,7 +11257,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-13",
   "first_seen_source": "source field",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "William_Stocks",
@@ -10158,7 +11309,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-09-21T03:04:34.540Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "williams111",
@@ -10202,7 +11358,12 @@
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-19",
   "first_seen_source": "scan new_hit",
-  "is_new": false
+  "is_new": false,
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-20T22:01:10.842Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "CCBAnalysis",
@@ -10245,7 +11406,12 @@
   "telegram_display_name_checked": "2026-11-21",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-25T11:03:16.488Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "jamie3",
@@ -10256,7 +11422,7 @@
   "telegram_links": [
    "https://t.me/jamietrade"
   ],
-  "bio": "Verified Crypto Analyst 📊\nTelegram=@jamietrade📌\nWhatsApp= +1 (724) 467-8497",
+  "bio": "Verified Crypto Analyst \ud83d\udcca\nTelegram=@jamietrade\ud83d\udccc\nWhatsApp= +1 (724) 467-8497",
   "link_in_bio": "",
   "created_at": "2026-08-03",
   "post_count": null,
@@ -10288,7 +11454,12 @@
   "telegram_display_name_checked": "2026-11-21",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-02T14:08:28.441Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "alpharinker",
@@ -10299,7 +11470,7 @@
   "telegram_links": [
    "https://t.me/+HV1iyZIcoBkyNWM0"
   ],
-  "bio": "Want to be part of my exclusive inner circle? Click the link in my bio to gain access. 🔗",
+  "bio": "Want to be part of my exclusive inner circle? Click the link in my bio to gain access. \ud83d\udd17",
   "link_in_bio": "https://t.me/+HV1iyZIcoBkyNWM0",
   "created_at": "2026-11-21",
   "post_count": null,
@@ -10331,7 +11502,12 @@
   "telegram_display_name_checked": "2026-11-21",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "mr_cohen_trader",
@@ -10342,7 +11518,7 @@
   "telegram_links": [
    "https://t.me/cohen2336"
   ],
-  "bio": "Trade smart. Manage risk. Stay disciplined. 📈\nEvery trade is a lesson. Every day is an opportunity.",
+  "bio": "Trade smart. Manage risk. Stay disciplined. \ud83d\udcc8\nEvery trade is a lesson. Every day is an opportunity.",
   "link_in_bio": "https://t.me/cohen2336",
   "created_at": "2026-11-14",
   "post_count": null,
@@ -10368,12 +11544,17 @@
   "telegram_links_norm": [
    "t.me/cohen2336"
   ],
-  "telegram_display_name": "COHEN FREE ALERT📊🔥",
+  "telegram_display_name": "COHEN FREE ALERT\ud83d\udcca\ud83d\udd25",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-22",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T20:01:30.556Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "brent01",
@@ -10416,7 +11597,12 @@
   "telegram_display_name_checked": "2026-11-22",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T16:49:05.686Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Alpha_Trades",
@@ -10459,7 +11645,12 @@
   "telegram_display_name_checked": "2026-11-23",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-24T14:45:27.505Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "J_COLE",
@@ -10470,7 +11661,7 @@
   "telegram_links": [
    "https://t.me/j_cole132"
   ],
-  "bio": "Trade smart. Manage risk. Stay disciplined. 📈\nEvery trade is a lesson. Every day is an opportunity.",
+  "bio": "Trade smart. Manage risk. Stay disciplined. \ud83d\udcc8\nEvery trade is a lesson. Every day is an opportunity.",
   "link_in_bio": "https://t.me/j_cole132",
   "created_at": "2026-11-15",
   "post_count": null,
@@ -10496,12 +11687,17 @@
   "telegram_links_norm": [
    "t.me/j_cole132"
   ],
-  "telegram_display_name": "J-COLE FREE ALERT📊💼",
+  "telegram_display_name": "J-COLE FREE ALERT\ud83d\udcca\ud83d\udcbc",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-23",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T20:26:35.522Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "STP_TRADE",
@@ -10512,7 +11708,7 @@
   "telegram_links": [
    "https://t.me/smartfreealertss"
   ],
-  "bio": "For traders serious about growth. Gain access to premium trading setups, proven strategies, and expert support to trade smarter ￼",
+  "bio": "For traders serious about growth. Gain access to premium trading setups, proven strategies, and expert support to trade smarter \ufffc",
   "link_in_bio": "https://t.me/smartfreealertss",
   "created_at": "2026-11-23",
   "post_count": null,
@@ -10544,7 +11740,12 @@
   "telegram_display_name_checked": "2026-11-23",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-05T20:34:56.738Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "TargetSeer73",
@@ -10555,7 +11756,7 @@
   "telegram_links": [
    "https://t.me/SOROS00"
   ],
-  "bio": "SOROS | Trader\nFocused on the process, not the noise.\nEvery trade is a lesson. Every loss is experience.\nConsistency is the real flex. 📊",
+  "bio": "SOROS | Trader\nFocused on the process, not the noise.\nEvery trade is a lesson. Every loss is experience.\nConsistency is the real flex. \ud83d\udcca",
   "link_in_bio": "https://t.me/SOROS00",
   "created_at": "2026-11-21",
   "post_count": null,
@@ -10586,7 +11787,12 @@
   "telegram_display_name_checked": "2026-11-23",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-24T16:05:00.080Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "vick_",
@@ -10597,7 +11803,7 @@
   "telegram_links": [
    "https://t.me/vellaro1"
   ],
-  "bio": "📈 Trader | Options & Swing Trading\n💹 Turning Market Opportunities Into Strategies\n📊 Real-Time Setups • Market Insights • ",
+  "bio": "\ud83d\udcc8 Trader | Options & Swing Trading\n\ud83d\udcb9 Turning Market Opportunities Into Strategies\n\ud83d\udcca Real-Time Setups \u2022 Market Insights \u2022 ",
   "link_in_bio": "https://t.me/vellaro1",
   "created_at": "2026-11-23",
   "post_count": null,
@@ -10629,7 +11835,12 @@
   "telegram_display_name_checked": "2026-11-23",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-24T16:55:30.072Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "GENERALGONZO",
@@ -10645,7 +11856,7 @@
   "created_at": "2026-09-24",
   "post_count": null,
   "num_followers": 101,
-  "source": "afternoon scan 2026-11-23 (afterhour public feed) — Telegram via tiny.bio link-in-bio",
+  "source": "afternoon scan 2026-11-23 (afterhour public feed) \u2014 Telegram via tiny.bio link-in-bio",
   "platform": "afterhour",
   "destination_platform": "telegram",
   "listing_id": "TS-242",
@@ -10672,7 +11883,12 @@
   "telegram_display_name_checked": "2026-11-23",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T21:19:00.302Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "HONEST_DOLPHIN",
@@ -10688,7 +11904,7 @@
   "created_at": "2026-10-10",
   "post_count": null,
   "num_followers": 0,
-  "source": "afternoon scan 2026-11-23 (afterhour public feed) — Telegram via tiny.bio link-in-bio",
+  "source": "afternoon scan 2026-11-23 (afterhour public feed) \u2014 Telegram via tiny.bio link-in-bio",
   "platform": "afterhour",
   "destination_platform": "telegram",
   "listing_id": "TS-243",
@@ -10716,7 +11932,12 @@
   "telegram_display_name_checked": "2026-11-23",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T21:30:47.212Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "optionsJessica",
@@ -10734,7 +11955,7 @@
   "created_at": "2026-09-29",
   "post_count": null,
   "num_followers": 38,
-  "source": "bio-link scan 2026-11-23 (afterhour public feed) — Telegram via linktr.ee link-in-bio",
+  "source": "bio-link scan 2026-11-23 (afterhour public feed) \u2014 Telegram via linktr.ee link-in-bio",
   "platform": "afterhour",
   "destination_platform": "telegram",
   "listing_id": "TS-244",
@@ -10762,7 +11983,12 @@
   "telegram_display_name_checked": "2026-11-23",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-24T20:25:59.896Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "PRIMESTOCK",
@@ -10773,7 +11999,7 @@
   "telegram_links": [
    "https://t.me/+JPYsRPb-ZEM0MzM0"
   ],
-  "bio": "See you at the top🚀",
+  "bio": "See you at the top\ud83d\ude80",
   "link_in_bio": "https://t.me/+JPYsRPb-ZEM0MzM0",
   "created_at": "2026-11-23",
   "post_count": null,
@@ -10805,7 +12031,12 @@
   "telegram_display_name_checked": "2026-11-23",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "BEASTGUY",
@@ -10816,7 +12047,7 @@
   "telegram_links": [
    "https://t.me/+yLs-2HAScD1hZDk0"
   ],
-  "bio": "Top 2 best traders you will ever meet, and I’m not even No.2 😈🔥\n\nRisk with me 😈📉🔥\n\n",
+  "bio": "Top 2 best traders you will ever meet, and I\u2019m not even No.2 \ud83d\ude08\ud83d\udd25\n\nRisk with me \ud83d\ude08\ud83d\udcc9\ud83d\udd25\n\n",
   "link_in_bio": "https://t.me/+yLs-2HAScD1hZDk0",
   "created_at": "2026-11-22",
   "post_count": null,
@@ -10842,12 +12073,17 @@
   "telegram_links_norm": [
    "t.me/+yLs-2HAScD1hZDk0"
   ],
-  "telegram_display_name": "STOCK SNIPER 📉📉🏪💹😈",
+  "telegram_display_name": "STOCK SNIPER \ud83d\udcc9\ud83d\udcc9\ud83c\udfea\ud83d\udcb9\ud83d\ude08",
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-24",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-25T16:09:59.807Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "stockvaultt",
@@ -10889,7 +12125,12 @@
   "telegram_display_name_checked": "2026-11-24",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T18:33:14.813Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "krakeniq",
@@ -10907,7 +12148,7 @@
   "created_at": "2026-10-27",
   "post_count": null,
   "num_followers": 4,
-  "source": "bio-link scan 2026-11-24 (afterhour public feed) — Telegram via linktr.ee link-in-bio",
+  "source": "bio-link scan 2026-11-24 (afterhour public feed) \u2014 Telegram via linktr.ee link-in-bio",
   "platform": "afterhour",
   "destination_platform": "telegram",
   "listing_id": "TS-248",
@@ -10936,7 +12177,12 @@
   "telegram_display_name_checked": "2026-11-24",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-03T15:30:20.241Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "trum",
@@ -10978,7 +12224,12 @@
   "telegram_display_name_checked": "2026-11-25",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-25T22:01:08.485Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "MR_DERICK",
@@ -10989,7 +12240,7 @@
   "telegram_links": [
    "https://t.me/optfreealerts"
   ],
-  "bio": "STOCK AND OPTION TRADING\ndon’t buy what I post or call. I’m not a financial advisor ",
+  "bio": "STOCK AND OPTION TRADING\ndon\u2019t buy what I post or call. I\u2019m not a financial advisor ",
   "link_in_bio": "https://t.me/optfreealerts",
   "created_at": "2026-11-25",
   "post_count": null,
@@ -11021,7 +12272,12 @@
   "telegram_display_name_checked": "2026-11-25",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T16:46:27.398Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "BearChaser56",
@@ -11034,12 +12290,12 @@
    "https://t.me/freecircleplays",
    "https://t.me/nonnyplays"
   ],
-  "bio": "Stocks + Options | Setups, entries & exits | Real-time commentary | Free signals /\nJoin the Inner Circle⬇️ click link 🔗 below 👇 to join",
+  "bio": "Stocks + Options | Setups, entries & exits | Real-time commentary | Free signals /\nJoin the Inner Circle\u2b07\ufe0f click link \ud83d\udd17 below \ud83d\udc47 to join",
   "link_in_bio": "https://linktr.ee/Nonnyplays8",
   "created_at": "2026-09-28",
   "post_count": null,
   "num_followers": 2,
-  "source": "bio-link scan 2026-11-25 (afterhour public feed) — Telegram via linktr.ee link-in-bio",
+  "source": "bio-link scan 2026-11-25 (afterhour public feed) \u2014 Telegram via linktr.ee link-in-bio",
   "platform": "afterhour",
   "destination_platform": "telegram",
   "listing_id": "TS-251",
@@ -11068,7 +12324,12 @@
   "telegram_display_name_checked": "2026-11-25",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-02T15:10:26.158Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "PivotMaverick239",
@@ -11081,12 +12342,12 @@
    "https://t.me/freecircleplays",
    "https://t.me/nonnyplays"
   ],
-  "bio": "Stocks + Options | Setups, entries & exits | Real-time commentary | Free signals /\nJoin the Inner Circle⬇️ click link 🔗 below 👇 to join",
+  "bio": "Stocks + Options | Setups, entries & exits | Real-time commentary | Free signals /\nJoin the Inner Circle\u2b07\ufe0f click link \ud83d\udd17 below \ud83d\udc47 to join",
   "link_in_bio": "https://linktr.ee/Nonnyplays8",
   "created_at": "2026-11-25",
   "post_count": null,
   "num_followers": 0,
-  "source": "bio-link scan 2026-11-25 (afterhour public feed) — Telegram via linktr.ee link-in-bio",
+  "source": "bio-link scan 2026-11-25 (afterhour public feed) \u2014 Telegram via linktr.ee link-in-bio",
   "platform": "afterhour",
   "destination_platform": "telegram",
   "listing_id": "TS-252",
@@ -11116,7 +12377,12 @@
   "telegram_display_name_checked": "2026-11-25",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T19:39:35.280Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "swingskid",
@@ -11129,12 +12395,12 @@
    "https://t.me/freecircleplays",
    "https://t.me/nonnyplays"
   ],
-  "bio": "Stocks + Options | Setups, entries & exits | Real-time commentary | Free signals /\nJoin the Inner Circle⬇️ click link 🔗 below 👇 to join",
+  "bio": "Stocks + Options | Setups, entries & exits | Real-time commentary | Free signals /\nJoin the Inner Circle\u2b07\ufe0f click link \ud83d\udd17 below \ud83d\udc47 to join",
   "link_in_bio": "https://linktr.ee/Nonnyplays8",
   "created_at": "2026-09-28",
   "post_count": null,
   "num_followers": 2,
-  "source": "bio-link scan 2026-11-25 (afterhour public feed) — Telegram via linktr.ee link-in-bio",
+  "source": "bio-link scan 2026-11-25 (afterhour public feed) \u2014 Telegram via linktr.ee link-in-bio",
   "platform": "afterhour",
   "destination_platform": "telegram",
   "listing_id": "TS-253",
@@ -11163,7 +12429,12 @@
   "telegram_display_name_checked": "2026-11-25",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-02T15:10:26.158Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Alwaysmovingchrisss",
@@ -11201,12 +12472,17 @@
   "telegram_links_norm": [
    "t.me/+SUS-YHAVyHBlMmM8"
   ],
-  "telegram_display_name": "ALPHA CAPITAL DESK📈",
+  "telegram_display_name": "ALPHA CAPITAL DESK\ud83d\udcc8",
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-26",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T15:11:45.482Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Billie_hayess",
@@ -11217,7 +12493,7 @@
   "telegram_links": [
    "https://t.me/+jlNOr0RCXv9iMDE8"
   ],
-  "bio": "Market Expert | 📈\nBuilt on research. Driven by strategy. Focused on the next opportunity.\n7years experience We stay prepared. 🎯",
+  "bio": "Market Expert | \ud83d\udcc8\nBuilt on research. Driven by strategy. Focused on the next opportunity.\n7years experience We stay prepared. \ud83c\udfaf",
   "link_in_bio": "https://t.me/+jlNOr0RCXv9iMDE8",
   "created_at": "2026-11-26",
   "post_count": null,
@@ -11249,7 +12525,12 @@
   "telegram_display_name_checked": "2026-11-26",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-11-29T23:03:05.718Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Bluepeak10",
@@ -11291,7 +12572,12 @@
   "telegram_display_name_checked": "2026-11-26",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T11:49:35.970Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "primestocksonly",
@@ -11302,7 +12588,7 @@
   "telegram_links": [
    "https://t.me/+8faURvbmxJUyZGU0"
   ],
-  "bio": "Growth matters over here🚀",
+  "bio": "Growth matters over here\ud83d\ude80",
   "link_in_bio": "https://t.me/+8faURvbmxJUyZGU0",
   "created_at": "2026-11-26",
   "post_count": null,
@@ -11334,7 +12620,12 @@
   "telegram_display_name_checked": "2026-11-26",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Stockdrive72",
@@ -11345,7 +12636,7 @@
   "telegram_links": [
    "https://t.me/+MhIhc7-a_35jYWE0"
   ],
-  "bio": "I’m not a financial advisor \n\n$SPY trades only ",
+  "bio": "I\u2019m not a financial advisor \n\n$SPY trades only ",
   "link_in_bio": "https://t.me/+MhIhc7-a_35jYWE0",
   "created_at": "2026-04-10",
   "post_count": null,
@@ -11376,7 +12667,12 @@
   "telegram_display_name_checked": "2026-11-26",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-26T19:43:28.942Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Neocalls",
@@ -11419,7 +12715,12 @@
   "telegram_display_name_checked": "2026-11-27",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T22:49:49.066Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Veronprimal",
@@ -11430,7 +12731,7 @@
   "telegram_links": [
    "https://t.me/+a4ZWd9YYDawyNmI0"
   ],
-  "bio": "https://t.me/+a4ZWd9YYDawyNmI0\nJoin my telegram channel for more update and signals 💹💹",
+  "bio": "https://t.me/+a4ZWd9YYDawyNmI0\nJoin my telegram channel for more update and signals \ud83d\udcb9\ud83d\udcb9",
   "link_in_bio": null,
   "created_at": "2026-06-27",
   "post_count": null,
@@ -11456,12 +12757,17 @@
   "telegram_links_norm": [
    "t.me/+a4ZWd9YYDawyNmI0"
   ],
-  "telegram_display_name": "Quantum Trade Empire💱💸",
+  "telegram_display_name": "Quantum Trade Empire\ud83d\udcb1\ud83d\udcb8",
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-27",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-02T14:56:53.333Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Riskyjack",
@@ -11503,7 +12809,12 @@
   "telegram_display_name_checked": "2026-11-27",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Csfx",
@@ -11514,7 +12825,7 @@
   "telegram_links": [
    "https://t.me/cartersteele45"
   ],
-  "bio": "The market rewards patience.\nWe trade probabilities, not emotions.\nCS Trading. Join the free channel 👇",
+  "bio": "The market rewards patience.\nWe trade probabilities, not emotions.\nCS Trading. Join the free channel \ud83d\udc47",
   "link_in_bio": "https://t.me/cartersteele45",
   "created_at": "2026-11-25",
   "post_count": null,
@@ -11545,7 +12856,12 @@
   "telegram_display_name_checked": "2026-11-27",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-03T16:05:02.604Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "EliteBlock",
@@ -11587,7 +12903,12 @@
   "telegram_display_name_checked": "2026-11-27",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-03T17:56:28.369Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "ivory01",
@@ -11598,7 +12919,7 @@
   "telegram_links": [
    "https://t.me/ivoryacess"
   ],
-  "bio": "Silent 🤫 moves loud result ",
+  "bio": "Silent \ud83e\udd2b moves loud result ",
   "link_in_bio": "https://t.me/ivoryacess",
   "created_at": "2026-11-26",
   "post_count": null,
@@ -11629,7 +12950,12 @@
   "telegram_display_name_checked": "2026-11-27",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T18:14:01.984Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "tradeboistersss",
@@ -11640,7 +12966,7 @@
   "telegram_links": [
    "https://t.me/+1q5e461l2i41NDQx"
   ],
-  "bio": "Stocks + Options | Setups, entries & exits | Real-time commentary | Free signals ↓\nJoin the Inner Circle ↓",
+  "bio": "Stocks + Options | Setups, entries & exits | Real-time commentary | Free signals \u2193\nJoin the Inner Circle \u2193",
   "link_in_bio": "https://linktr.ee/InnerCircleTrades",
   "created_at": "2026-10-02",
   "post_count": null,
@@ -11671,7 +12997,12 @@
   "telegram_display_name_checked": "2026-11-27",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-27T15:43:57.180Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Tradefalcon",
@@ -11682,12 +13013,12 @@
   "telegram_links": [
    "https://t.me/Tradefalcon1"
   ],
-  "bio": "Full-time profitable trader 💹\nI trade with discipline🎖️\nRisk managed📊\nStrategy tested✅\nResults earned🎯",
+  "bio": "Full-time profitable trader \ud83d\udcb9\nI trade with discipline\ud83c\udf96\ufe0f\nRisk managed\ud83d\udcca\nStrategy tested\u2705\nResults earned\ud83c\udfaf",
   "link_in_bio": "https://t.me/Tradefalcon1",
   "created_at": "2026-10-07",
   "post_count": null,
   "num_followers": 4,
-  "source": "evening scan 2026-11-27 tail check (afterhour public feed; main scan stopped early — first-old-item stop on a non-monotonic feed)",
+  "source": "evening scan 2026-11-27 tail check (afterhour public feed; main scan stopped early \u2014 first-old-item stop on a non-monotonic feed)",
   "platform": "afterhour",
   "destination_platform": "telegram",
   "listing_id": "TS-266",
@@ -11713,7 +13044,12 @@
   "telegram_display_name_checked": "2026-11-27",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "inactive_7d",
+  "last_posted_at": "2026-11-27T14:51:33.966Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "DanSPY",
@@ -11756,7 +13092,12 @@
   "telegram_display_name_checked": "2026-11-28",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-03T23:04:59.244Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "juantrades",
@@ -11767,7 +13108,7 @@
   "telegram_links": [
    "https://t.me/jralerts"
   ],
-  "bio": "💹 Stocks | Options | Financial Markets\nBuilt my edge through strategy, discipline & consistency. 28 | Six-figure portfolio investor.",
+  "bio": "\ud83d\udcb9 Stocks | Options | Financial Markets\nBuilt my edge through strategy, discipline & consistency. 28 | Six-figure portfolio investor.",
   "link_in_bio": "https://t.me/jralerts",
   "created_at": "2026-11-13",
   "post_count": null,
@@ -11798,7 +13139,12 @@
   "telegram_display_name_checked": "2026-11-30",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-05T05:03:22.946Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "spysignals",
@@ -11841,7 +13187,12 @@
   "telegram_display_name_checked": "2026-11-30",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T13:19:33.152Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "besttrade",
@@ -11884,7 +13235,12 @@
   "telegram_display_name_checked": "2026-11-30",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "greatmega01",
@@ -11922,12 +13278,17 @@
   "telegram_links_norm": [
    "t.me/back_up_greatmega"
   ],
-  "telegram_display_name": "GREAT MEGA 👑 FREE ⭐️",
+  "telegram_display_name": "GREAT MEGA \ud83d\udc51 FREE \u2b50\ufe0f",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-30",
-  "deleted_telegram": false,
+  "deleted_telegram": true,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T15:21:46.968Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "dead",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "PrimePips",
@@ -11938,7 +13299,7 @@
   "telegram_links": [
    "https://t.me/primepips7"
   ],
-  "bio": "⚡️ Options & Stock Market Analyst\n📉📈 Setups | Entries | Updates | Exits\n🎯 Charts. Strategy. Discipline.\n📩 Join the PrimePips Community 👇",
+  "bio": "\u26a1\ufe0f Options & Stock Market Analyst\n\ud83d\udcc9\ud83d\udcc8 Setups | Entries | Updates | Exits\n\ud83c\udfaf Charts. Strategy. Discipline.\n\ud83d\udce9 Join the PrimePips Community \ud83d\udc47",
   "link_in_bio": "https://t.me/primepips7",
   "created_at": "2026-11-25",
   "post_count": null,
@@ -11969,7 +13330,12 @@
   "telegram_display_name_checked": "2026-11-30",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T18:04:28.378Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Squeezet",
@@ -12011,7 +13377,12 @@
   "telegram_display_name_checked": "2026-11-30",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-01T23:15:15.435Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "MomentumRanger519",
@@ -12054,7 +13425,12 @@
   "telegram_display_name_checked": "2026-12-01",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T19:49:35.171Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "stocklvr",
@@ -12097,7 +13473,12 @@
   "telegram_display_name_checked": "2026-12-01",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "kelvin1",
@@ -12108,7 +13489,7 @@
   "telegram_links": [
    "https://t.me/kcfreealerts"
   ],
-  "bio": "No hype 😎 Just Smart moves \nStock Trader with years of experience ",
+  "bio": "No hype \ud83d\ude0e Just Smart moves \nStock Trader with years of experience ",
   "link_in_bio": "https://t.me/kcfreealerts",
   "created_at": "2026-11-27",
   "post_count": null,
@@ -12139,7 +13520,12 @@
   "telegram_display_name_checked": "2026-12-01",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-02T17:52:08.155Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "MA_STER",
@@ -12150,7 +13536,7 @@
   "telegram_links": [
    "https://t.me/TRADELENGENDFREECIRCLE"
   ],
-  "bio": "Trading community/ not financial advisors / 81% Win Rate 🎯 📈 ￼",
+  "bio": "Trading community/ not financial advisors / 81% Win Rate \ud83c\udfaf \ud83d\udcc8 \ufffc",
   "link_in_bio": "https://t.me/TRADELENGENDFREECIRCLE",
   "created_at": "2026-12-01",
   "post_count": null,
@@ -12177,12 +13563,17 @@
   "telegram_links_norm": [
    "t.me/tradelengendfreecircle"
   ],
-  "telegram_display_name": "TRADE LEGEND FREE CIRCLE ⭕️",
+  "telegram_display_name": "TRADE LEGEND FREE CIRCLE \u2b55\ufe0f",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-12-01",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-05T14:33:25.959Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "ontop",
@@ -12226,7 +13617,12 @@
   "telegram_display_name_checked": "2026-12-02",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "ggindicator_signals",
@@ -12242,7 +13638,7 @@
   "created_at": "2026-12-02",
   "post_count": null,
   "num_followers": 1,
-  "source": "morning scan 2026-12-03 (afterhour public feed) — Telegram via t.imem.me link-in-bio",
+  "source": "morning scan 2026-12-03 (afterhour public feed) \u2014 Telegram via t.imem.me link-in-bio",
   "platform": "afterhour",
   "destination_platform": "telegram",
   "listing_id": "TS-279",
@@ -12264,12 +13660,17 @@
   "telegram_links_norm": [
    "t.me/official_ggshot"
   ],
-  "telegram_display_name": "GG-Shøt. Indicator & Signals",
+  "telegram_display_name": "GG-Sh\u00f8t. Indicator & Signals",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-12-03",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "yoloSTOCK",
@@ -12312,7 +13713,12 @@
   "telegram_display_name_checked": "2026-12-03",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "SPYmaster",
@@ -12356,7 +13762,12 @@
   "telegram_display_name_checked": "2026-12-04",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-05T07:16:11.815Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "BrokerageVirtue156",
@@ -12399,7 +13810,12 @@
   "telegram_display_name_checked": "2026-12-04",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T15:23:40.226Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "ValueThrasher297",
@@ -12441,7 +13857,12 @@
   "telegram_display_name_checked": "2026-12-04",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-04T17:43:44.601Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "blueprint_",
@@ -12452,7 +13873,7 @@
   "telegram_links": [
    "https://t.me/rudy_signals"
   ],
-  "bio": "FROM $1k TO $100k 🚀\nStock & SPY Trader\nBuilding wealth ome trade at a time. \nNo hype. No shortcuts. Just discipline.\n📍watch the journey unfold.",
+  "bio": "FROM $1k TO $100k \ud83d\ude80\nStock & SPY Trader\nBuilding wealth ome trade at a time. \nNo hype. No shortcuts. Just discipline.\n\ud83d\udccdwatch the journey unfold.",
   "link_in_bio": "https://t.me/rudy_signals",
   "created_at": "2026-12-01",
   "post_count": null,
@@ -12478,12 +13899,17 @@
   "telegram_links_norm": [
    "t.me/rudy_signals"
   ],
-  "telegram_display_name": "Rudy’s Signals",
+  "telegram_display_name": "Rudy\u2019s Signals",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-12-04",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T14:47:57.479Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Quanteris",
@@ -12527,7 +13953,12 @@
   "telegram_display_name_checked": "2026-12-04",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-05T13:40:12.151Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "jackbrown",
@@ -12570,7 +14001,12 @@
   "telegram_display_name_checked": "2026-12-04",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T09:17:14.060Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "Andrewstock",
@@ -12581,7 +14017,7 @@
   "telegram_links": [
    "https://t.me/+qu85G6BnNuozMzFk"
   ],
-  "bio": "Professional stock trader\nMarket analysts turning market insight into opportunities disciplined and strategy\njoin up now to get full access 👇👇👇👇",
+  "bio": "Professional stock trader\nMarket analysts turning market insight into opportunities disciplined and strategy\njoin up now to get full access \ud83d\udc47\ud83d\udc47\ud83d\udc47\ud83d\udc47",
   "link_in_bio": "https://t.me/+qu85G6BnNuozMzFk",
   "created_at": "2026-11-20",
   "post_count": null,
@@ -12613,7 +14049,12 @@
   "telegram_display_name_checked": "2026-12-05",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T19:06:20.806Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "DanielSPY",
@@ -12624,7 +14065,7 @@
   "telegram_links": [
    "https://t.me/+MhIhc7-a_35jYWE0"
   ],
-  "bio": "SPY TRADER and AfterHour contest winner 🥇 ",
+  "bio": "SPY TRADER and AfterHour contest winner \ud83e\udd47 ",
   "link_in_bio": "https://t.me/+MhIhc7-a_35jYWE0",
   "created_at": "2026-12-05",
   "post_count": null,
@@ -12657,7 +14098,12 @@
   "telegram_display_name_checked": "2026-12-05",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T15:46:39.408Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "11Robert",
@@ -12673,7 +14119,7 @@
   "created_at": "2026-12-01",
   "post_count": null,
   "num_followers": 2,
-  "source": "bio-link scan 2026-12-06 morning (afterhour public feed) — Telegram via tr.ee link-in-bio",
+  "source": "bio-link scan 2026-12-06 morning (afterhour public feed) \u2014 Telegram via tr.ee link-in-bio",
   "platform": "afterhour",
   "destination_platform": "telegram",
   "listing_id": "TS-289",
@@ -12701,7 +14147,12 @@
   "telegram_display_name_checked": "2026-12-06",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T19:24:30.635Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  },
  {
   "username": "stockonly",
@@ -12712,7 +14163,7 @@
   "telegram_links": [
    "https://t.me/+MhIhc7-a_35jYWE0"
   ],
-  "bio": "Stocks related only \n\n$spy papa 👴 ",
+  "bio": "Stocks related only \n\n$spy papa \ud83d\udc74 ",
   "link_in_bio": "https://t.me/+MhIhc7-a_35jYWE0",
   "created_at": "2026-12-06",
   "post_count": null,
@@ -12745,6 +14196,11 @@
   "telegram_display_name_checked": "2026-12-05",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-06"
+  "deleted_checked_at": "2026-12-06",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-06T18:16:57.628Z",
+  "activity_checked_at": "2026-12-06",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-06"
  }
 ]
