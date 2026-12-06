@@ -96,6 +96,7 @@ pre{background:#251040;border:1px solid #4c2a85;border-radius:8px;padding:12px;w
 .chan>span{min-width:0;overflow-wrap:anywhere}
 .logo,.ph{width:30px;height:30px;flex:0 0 30px;font-size:14px}
 .banned-card .chan b,#newest .card .chan b,#list .card .chan b,#cards .mcard .chan b{font-size:14px!important;overflow-wrap:anywhere}
+.banned-card,.card,.mcard,.member,.gmember{overflow-wrap:anywhere}
 .banned-meta{font-size:11.5px;line-height:1.55}
 .pill{font-size:10px;padding:1px 7px}
 .newbadge{font-size:9px;padding:1px 6px}
@@ -116,7 +117,7 @@ pre{background:#251040;border:1px solid #4c2a85;border-radius:8px;padding:12px;w
 <div class="stat"><b>38</b><span>new since Nov 1</span></div>
 <div class="stat"><b id="deleted">—</b><span>deleted — caught Nov 11</span></div>
 </div>
-<p class="note">Last updated Dec 6, 2026, 5:05 PM ET — full re-check of all 290 accounts: 199 banned/silent, 88 active. A listing is a flag for investigation, not a finding of fraud.</p>
+<p class="note">Last updated Dec 6, 2026, 5:19 PM ET — full re-check of all 290 accounts: 199 banned/silent, 88 active. A listing is a flag for investigation, not a finding of fraud.</p>
 
 <div id="hits"></div>
 
@@ -237,12 +238,17 @@ function nameLink(r){
   var nm=String(r.poster||r.handle||r.id).toUpperCase();
   return '<span class="channame">NAME:</span> <b>'+esc(nm)+'</b>'+newBadge(r)+delHtml(r);
 }
+function tgLinkLine(r){
+  var label = r.tg_name ? esc(r.tg_name) : (r.private ? 'private invite' : '@'+esc(r.handle||''));
+  if(r.link) return '<a class="tglink" href="'+esc(r.link)+'" target="_blank" rel="noopener">'+label+' &#8599;</a>';
+  return '<span class="muted">'+label+'</span>';
+}
+function userLine(r){ return '<b>@'+esc(r.poster||r.handle||r.id)+'</b>'; }
 function rowHtml(r){
   var bannedBanner = (r.banner) ? '<div class="banned-banner">BANNED</div>' : '';
-  return '<div class="card">'+bannedBanner+'<div class="chan">'+logoHtml(r)
-  +'<span>'+titleLink(r)+newBadge(r)+delHtml(r)+' <span class="pill '+r.status+'">'+r.status+'</span><br>'
-  +'<span class="muted">'+(subLine(r)?subLine(r)+' · ':'')+r.id+'</span><br>'
-  +'<button class="repbtn" type="button" onclick="reportToTelegram(\''+r.id+'\')">Report to Telegram</button></span></div></div>';
+  return '<div class="card">'+bannedBanner
+  +userLine(r)+'<br>'+tgLinkLine(r)+'<br>'
+  +'<button class="repbtn" type="button" onclick="reportToTelegram(\''+r.id+'\')">Report to Telegram</button></div>';
 }
 function normLink(l){ return String(l||'').toLowerCase().replace(/^https?:\/\//,'').replace(/\/$/,''); }
 function buildGroups(){
@@ -253,13 +259,10 @@ function buildGroups(){
 }
 function groupHtml(gr,gi){
   var first=gr.members[0];
-  var delCount=gr.members.filter(function(r){ return r.deleted_tg||r.deleted_ah; }).length;
-  var h='<div class="ghead"><div class="chan">'+logoHtml(first)
-    +'<span>'+titleLink(first)
-    +(delCount? ' <span class="delmark">\u2713 '+delCount+' DELETED</span>':'')
-    +' <span class="cnt">Group '+gi+' \u00b7 '+gr.members.length+' account'+(gr.members.length>1?'s':'')+'</span></span></div></div>';
+  var h='<div class="ghead">'+tgLinkLine(first)
+    +' <span class="cnt">Group '+gi+' \u00b7 '+gr.members.length+' account'+(gr.members.length>1?'s':'')+'</span></div>';
   h+=gr.members.map(function(r){
-    return '<div class="gmember"><b>'+r.id+'</b> &middot; '+titleLink(r)+' <span class="pill '+r.status+'">'+r.status+'</span> <button class="repbtn" type="button" onclick="reportToTelegram(\''+r.id+'\')">Report to Telegram</button></div>';
+    return '<div class="gmember">'+userLine(r)+' &middot; '+tgLinkLine(r)+' <button class="repbtn" type="button" onclick="reportToTelegram(\''+r.id+'\')">Report to Telegram</button></div>';
   }).join('');
   return h;
 }
