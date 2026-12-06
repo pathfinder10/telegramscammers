@@ -157,7 +157,7 @@ pre{background:#251040;border:1px solid #4c2a85;border-radius:8px;padding:12px;w
   hero.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); toggle(); } });
   var see=document.getElementById('cd-see-all');
   if(see) see.addEventListener('click',function(e){
-    if(typeof window.showTab==='function'){ e.preventDefault(); window.showTab('banned'); var t=document.getElementById('tab-banned'); if(t) t.scrollIntoView({behavior:'smooth',block:'start'}); }
+    if(typeof window.showTab==='function'){ e.preventDefault(); window.showTab('banned'); var t=document.getElementById('viewmenu'); if(t) t.scrollIntoView({behavior:'smooth',block:'start'}); }
   });
 })();
 </script>

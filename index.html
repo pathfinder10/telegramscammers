@@ -162,7 +162,7 @@ a.tglink{color:#ffd60a;text-decoration:underline;font-weight:800}
 <input id="q" class="search" type="text" placeholder="Paste a Telegram link or username…" oninput="doSearch()">
 <div id="results"></div>
 <div class="latest-banned"><h2 style="color:#ffea00;text-transform:uppercase;letter-spacing:.06em;margin:18px 0 4px">🚫 Latest banned</h2>
-<p class="muted" style="margin:0 0 10px">Most recently gone or silent on AfterHour — no post in 7+ days, checked Dec 6, 2026. <a href="#banned" onclick="showTab('banned')">See all <span id="latest-banned-total">…</span> banned →</a></p>
+<p class="muted" style="margin:0 0 10px">Most recently gone or silent on AfterHour — no post in 7+ days, checked Dec 6, 2026. <a href="#banned" onclick="showTab('banned');document.getElementById('viewmenu').scrollIntoView({behavior:'smooth',block:'start'});return false;">See all <span id="latest-banned-total">…</span> banned →</a></p>
 <div class="banned-grid" id="latest-banned-list"></div></div>
 <div class="viewmenu" id="viewmenu">
 <button class="viewmenu-btn" id="viewmenu-btn" data-view="newest" aria-haspopup="listbox" aria-expanded="false" aria-controls="viewmenu-list" onclick="toggleMenu(event)"><span id="viewmenu-label">🆕 Newest scammers</span><span class="chev" aria-hidden="true">▾</span></button>
@@ -221,7 +221,7 @@ a.tglink{color:#ffd60a;text-decoration:underline;font-weight:800}
   hero.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); toggle(); } });
   var see=document.getElementById('cd-see-all');
   if(see) see.addEventListener('click',function(e){
-    if(typeof window.showTab==='function'){ e.preventDefault(); window.showTab('banned'); var t=document.getElementById('tab-banned'); if(t) t.scrollIntoView({behavior:'smooth',block:'start'}); }
+    if(typeof window.showTab==='function'){ e.preventDefault(); window.showTab('banned'); var t=document.getElementById('viewmenu'); if(t) t.scrollIntoView({behavior:'smooth',block:'start'}); }
   });
 })();
 </script>
@@ -374,8 +374,7 @@ function showTab(which){
   document.getElementById('viewmenu-btn').setAttribute('data-view',which);
   try{ history.replaceState(null,'',which==='newest'?location.pathname+location.search:'#'+which); }catch(e){}
 }
-if(location.hash==='#banned') showTab('banned');
-if(location.hash==='#clusters') showTab('clusters');
+if(location.hash==='#banned'||location.hash==='#clusters'){ showTab(location.hash.slice(1)); setTimeout(function(){document.getElementById('viewmenu').scrollIntoView({block:'start'});},60); }
 function doSearch(){
   const q=document.getElementById('q').value.trim().toLowerCase();
   const box=document.getElementById('results');
@@ -444,7 +443,7 @@ function copyTgReport(id,btn){
 
 (function(){ var h=location.hash && location.hash.slice(1); if(!h) return; var el=document.getElementById(h); if(el){ el.classList.add('hl'); el.scrollIntoView(); } })();
 </script>
-<p class="muted" style="font-size:12px;margin:28px 0 18px">Last updated Dec 6, 2026, 4:47 PM ET — full re-check of all 290 accounts: 199 banned/silent (73 gone + 126 silent 7+ days), 88 active; 6 dead Telegram channels.</p>
+<p class="muted" style="font-size:12px;margin:28px 0 18px">Last updated Dec 6, 2026, 4:52 PM ET — full re-check of all 290 accounts: 199 banned/silent (73 gone + 126 silent 7+ days), 88 active; 6 dead Telegram channels.</p>
 <script>
 (function(){var m=document.getElementById('navmenu');if(!m)return;var b=document.getElementById('navmenu-btn');
 function close(){m.classList.remove('open');b.setAttribute('aria-expanded','false');}
