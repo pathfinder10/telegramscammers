@@ -13022,8 +13022,8 @@
   "platform": "afterhour",
   "destination_platform": "telegram",
   "listing_id": "TS-266",
-  "tier": "reported",
-  "cluster_key": null,
+  "tier": "corroborated",
+  "cluster_key": "t.me/tradefalcon1",
   "link_status": "ok",
   "link_statuses": [
    "ok"
@@ -14299,6 +14299,194 @@
   "last_posted_at": "2026-12-07T12:03:50.660Z",
   "activity_checked_at": "2026-12-07",
   "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-07"
+ },
+ {
+  "username": "putpro",
+  "profile_id": "prf_6ea8ad92d5144ca58eeef5947385e649",
+  "telegram_handles": [
+   "Tradefalcon1"
+  ],
+  "telegram_links": [
+   "https://t.me/Tradefalcon1"
+  ],
+  "bio": "Strategy over Emotion.",
+  "link_in_bio": "https://t.me/Tradefalcon1",
+  "created_at": "2026-11-30",
+  "post_count": null,
+  "num_followers": 6,
+  "source": "midday scan 2026-12-07 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-293",
+  "tier": "corroborated",
+  "cluster_key": "t.me/tradefalcon1",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "low followers"
+  ],
+  "first_seen": "2026-12-07",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/tradefalcon1"
+  ],
+  "telegram_display_name": "Trade Falcon",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-07",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-07T17:21:52.451Z",
+  "activity_checked_at": "2026-12-07",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-07"
+ },
+ {
+  "username": "stockverse737",
+  "profile_id": "prf_43bec67e32b74474bad3f43014fda871",
+  "telegram_handles": [
+   "stockversefreetrades"
+  ],
+  "telegram_links": [
+   "https://t.me/stockversefreetrades"
+  ],
+  "bio": "Trading the markets. Managing risk. Building consistency.\nSPY • QQQ • SPX • Options",
+  "link_in_bio": "https://t.me/stockversefreetrades",
+  "created_at": "2026-12-05",
+  "post_count": null,
+  "num_followers": 1,
+  "source": "midday scan 2026-12-07 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-294",
+  "tier": "reported",
+  "cluster_key": null,
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "low followers"
+  ],
+  "first_seen": "2026-12-07",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/stockversefreetrades"
+  ],
+  "telegram_display_name": "STOCKVERSE COMMUNITY",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-07",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-07T17:14:26.607Z",
+  "activity_checked_at": "2026-12-07",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-07"
+ },
+ {
+  "username": "LADYGAINS",
+  "profile_id": "prf_f2edbb3d34f649d289651782830aafbd",
+  "telegram_handles": [
+   "LadyGains"
+  ],
+  "telegram_links": [
+   "https://t.me/LadyGains"
+  ],
+  "bio": "Not a Financial Advisor | Quantitative Trading Intelligence",
+  "link_in_bio": "https://t.me/LadyGains",
+  "created_at": "2026-12-03",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "midday scan 2026-12-07 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-295",
+  "tier": "reported",
+  "cluster_key": null,
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "low followers"
+  ],
+  "first_seen": "2026-12-07",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/ladygains"
+  ],
+  "telegram_display_name": "Lady Gains Alert 🚨",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-07",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-07T17:13:19.237Z",
+  "activity_checked_at": "2026-12-07",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-07"
+ },
+ {
+  "username": "LADYOPTIONS",
+  "profile_id": "prf_9e1131434b34458bac328c1ea5e1c497",
+  "telegram_handles": [
+   "ladyoption"
+  ],
+  "telegram_links": [
+   "https://t.me/ladyoption"
+  ],
+  "bio": "Not a Financial Advisor | Institutional Options Desk",
+  "link_in_bio": "https://t.me/ladyoption",
+  "created_at": "2026-12-03",
+  "post_count": null,
+  "num_followers": 1,
+  "source": "midday scan 2026-12-07 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-296",
+  "tier": "reported",
+  "cluster_key": null,
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "low followers"
+  ],
+  "first_seen": "2026-12-07",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/ladyoption"
+  ],
+  "telegram_display_name": "Lady Option Alert‼️",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-07",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-07T15:36:07.973Z",
+  "activity_checked_at": "2026-12-07",
+  "telegram_status": "live",
   "telegram_checked_at": "2026-12-07"
  }
 ]
