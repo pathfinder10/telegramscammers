@@ -3257,6 +3257,17 @@
    "listing_id": "TS-296"
   },
   {
+   "id": "ah:swingsk",
+   "label": "swingsk",
+   "type": "account",
+   "tier": "corroborated",
+   "cluster": "t.me/freecircleplays",
+   "followers": 4,
+   "created": "2026-12-07",
+   "size": 1,
+   "listing_id": "TS-297"
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -4671,10 +4682,11 @@
    "accounts": [
     "BearChaser56",
     "PivotMaverick239",
+    "swingsk",
     "swingskid"
    ],
    "cluster": "t.me/freecircleplays",
-   "size": 3
+   "size": 4
   },
   {
    "id": "ch:t.me/gammasphere47",
@@ -4977,10 +4989,11 @@
    "accounts": [
     "BearChaser56",
     "PivotMaverick239",
+    "swingsk",
     "swingskid"
    ],
    "cluster": "t.me/nonnyplays",
-   "size": 3
+   "size": 4
   },
   {
    "id": "ch:t.me/novatrade02",
@@ -6687,6 +6700,14 @@
   {
    "source": "ah:LADYOPTIONS",
    "target": "ch:t.me/ladyoption"
+  },
+  {
+   "source": "ah:swingsk",
+   "target": "ch:t.me/freecircleplays"
+  },
+  {
+   "source": "ah:swingsk",
+   "target": "ch:t.me/nonnyplays"
   }
  ]
 }
