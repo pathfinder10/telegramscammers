@@ -14541,5 +14541,255 @@
   "activity_checked_at": "2026-12-07",
   "telegram_status": "live",
   "telegram_checked_at": "2026-12-07"
+ },
+ {
+  "username": "blazetrades303",
+  "profile_id": "prf_d38ec6f9d91343b1ad50c5d480c0ce60",
+  "telegram_handles": [
+   "blaze_signalsfreealert"
+  ],
+  "telegram_links": [
+   "https://t.me/blaze_signalsfreealert"
+  ],
+  "bio": null,
+  "link_in_bio": "https://t.me/blaze_signalsfreealert",
+  "created_at": "2026-12-08",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-08 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-298",
+  "tier": "reported",
+  "cluster_key": "t.me/blaze_signalsfreealert",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "0 followers",
+   "account created same day as first post"
+  ],
+  "first_seen": "2026-12-08",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/blaze_signalsfreealert"
+  ],
+  "telegram_display_name": "BLAZE FREE CIRCLE",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-08",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-08T22:20:53.442Z",
+  "activity_checked_at": "2026-12-08",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-08"
+ },
+ {
+  "username": "SPD21",
+  "profile_id": "prf_609d1c39d5474e569be3571665f29853",
+  "telegram_handles": [
+   "spd2337"
+  ],
+  "telegram_links": [
+   "https://t.me/spd2337"
+  ],
+  "bio": null,
+  "link_in_bio": "https://t.me/spd2337",
+  "created_at": "2026-12-08",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-08 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-299",
+  "tier": "reported",
+  "cluster_key": "t.me/spd2337",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "0 followers",
+   "account created same day as first post"
+  ],
+  "first_seen": "2026-12-08",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/spd2337"
+  ],
+  "telegram_display_name": "S.P.D free channel",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-08",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-08T20:59:20.203Z",
+  "activity_checked_at": "2026-12-08",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-08"
+ },
+ {
+  "username": "stockverse36",
+  "profile_id": "prf_250821a4aa1c46869f1021d0d6e41dd5",
+  "telegram_handles": [
+   "stockversefreetrades"
+  ],
+  "telegram_links": [
+   "https://t.me/stockversefreetrades"
+  ],
+  "bio": "Trading the markets. Managing risk. Building consistency.\nSPY • QQQ • SPX • Options",
+  "link_in_bio": "https://t.me/stockversefreetrades",
+  "created_at": "2026-12-08",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-08 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-300",
+  "tier": "corroborated",
+  "cluster_key": "t.me/stockversefreetrades",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 45,
+  "risk_factors": [
+   "shared Telegram link",
+   "0 followers",
+   "account created same day as first post"
+  ],
+  "first_seen": "2026-12-08",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/stockversefreetrades"
+  ],
+  "telegram_display_name": "STOCKVERSE COMMUNITY",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-08",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-08T21:25:25.978Z",
+  "activity_checked_at": "2026-12-08",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-08"
+ },
+ {
+  "username": "OptionHustler112",
+  "profile_id": "prf_a32b89d7348b46339a9d6152ffcdc2fc",
+  "telegram_handles": [
+   "freecircleplays",
+   "nonnyplays"
+  ],
+  "telegram_links": [
+   "https://t.me/freecircleplays",
+   "https://t.me/nonnyplays"
+  ],
+  "bio": "Day trader \n\n📈 SPY Trader\n💰 Discipline. Patience. Execution.\n🔥 Market insights & trade discussions.\n👇 Tap in on Telegram.",
+  "link_in_bio": "https://linktr.ee/Nonnyplays8",
+  "created_at": "2026-12-07",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "bio-link scan 2026-12-08 evening (afterhour public feed) — Telegram via linktr.ee link-in-bio",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-301",
+  "tier": "corroborated",
+  "cluster_key": "t.me/freecircleplays",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok",
+   "ok"
+  ],
+  "age_days": 1,
+  "risk_score": 45,
+  "risk_factors": [
+   "Telegram hidden behind link-in-bio (linktr.ee)",
+   "shared Telegram link",
+   "0 followers"
+  ],
+  "first_seen": "2026-12-08",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/freecircleplays",
+   "t.me/nonnyplays"
+  ],
+  "telegram_display_name": "NONNY FREE CIRCLE",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-08",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-08T17:49:27.065Z",
+  "activity_checked_at": "2026-12-08",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-08"
+ },
+ {
+  "username": "Ralky_swings",
+  "profile_id": "prf_d6d713687e2a42c6b07eeab4377ff2f4",
+  "telegram_handles": [
+   "ralkyplays",
+   "ralkytrades"
+  ],
+  "telegram_links": [
+   "https://t.me/ralkyplays",
+   "https://t.me/ralkytrades"
+  ],
+  "bio": null,
+  "link_in_bio": "https://linktr.ee/RALKYTRADES",
+  "created_at": "2026-11-16",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "bio-link scan 2026-12-08 evening (afterhour public feed) — Telegram via linktr.ee link-in-bio",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-302",
+  "tier": "reported",
+  "cluster_key": "t.me/ralkyplays",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok",
+   "ok"
+  ],
+  "age_days": 22,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram hidden behind link-in-bio (linktr.ee)",
+   "0 followers"
+  ],
+  "first_seen": "2026-12-08",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/ralkyplays",
+   "t.me/ralkytrades"
+  ],
+  "telegram_display_name": "RALKY COMMUNITY",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-08",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-08T16:53:38.713Z",
+  "activity_checked_at": "2026-12-08",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-08"
  }
 ]

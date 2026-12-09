@@ -3268,6 +3268,61 @@
    "listing_id": "TS-297"
   },
   {
+   "id": "ah:blazetrades303",
+   "label": "blazetrades303",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/blaze_signalsfreealert",
+   "followers": 0,
+   "created": "2026-12-08",
+   "size": 1,
+   "listing_id": "TS-298"
+  },
+  {
+   "id": "ah:SPD21",
+   "label": "SPD21",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/spd2337",
+   "followers": 0,
+   "created": "2026-12-08",
+   "size": 1,
+   "listing_id": "TS-299"
+  },
+  {
+   "id": "ah:stockverse36",
+   "label": "stockverse36",
+   "type": "account",
+   "tier": "corroborated",
+   "cluster": "t.me/stockversefreetrades",
+   "followers": 0,
+   "created": "2026-12-08",
+   "size": 1,
+   "listing_id": "TS-300"
+  },
+  {
+   "id": "ah:OptionHustler112",
+   "label": "OptionHustler112",
+   "type": "account",
+   "tier": "corroborated",
+   "cluster": "t.me/freecircleplays",
+   "followers": 0,
+   "created": "2026-12-07",
+   "size": 1,
+   "listing_id": "TS-301"
+  },
+  {
+   "id": "ah:Ralky_swings",
+   "label": "Ralky_swings",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/ralkyplays",
+   "followers": 0,
+   "created": "2026-11-16",
+   "size": 1,
+   "listing_id": "TS-302"
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -4421,6 +4476,17 @@
    "size": 1
   },
   {
+   "id": "ch:t.me/blaze_signalsfreealert",
+   "label": "t.me/blaze_signalsfreealert",
+   "type": "channel",
+   "orig": "https://t.me/blaze_signalsfreealert",
+   "accounts": [
+    "blazetrades303"
+   ],
+   "cluster": "t.me/blaze_signalsfreealert",
+   "size": 1
+  },
+  {
    "id": "ch:t.me/blockwave10",
    "label": "t.me/blockwave10",
    "type": "channel",
@@ -4681,12 +4747,13 @@
    "orig": "https://t.me/freecircleplays",
    "accounts": [
     "BearChaser56",
+    "OptionHustler112",
     "PivotMaverick239",
     "swingsk",
     "swingskid"
    ],
    "cluster": "t.me/freecircleplays",
-   "size": 4
+   "size": 5
   },
   {
    "id": "ch:t.me/gammasphere47",
@@ -4988,12 +5055,13 @@
    "orig": "https://t.me/nonnyplays",
    "accounts": [
     "BearChaser56",
+    "OptionHustler112",
     "PivotMaverick239",
     "swingsk",
     "swingskid"
    ],
    "cluster": "t.me/nonnyplays",
-   "size": 4
+   "size": 5
   },
   {
    "id": "ch:t.me/novatrade02",
@@ -5155,6 +5223,28 @@
    "size": 1
   },
   {
+   "id": "ch:t.me/ralkyplays",
+   "label": "t.me/ralkyplays",
+   "type": "channel",
+   "orig": "https://t.me/ralkyplays",
+   "accounts": [
+    "Ralky_swings"
+   ],
+   "cluster": "t.me/ralkyplays",
+   "size": 1
+  },
+  {
+   "id": "ch:t.me/ralkytrades",
+   "label": "t.me/ralkytrades",
+   "type": "channel",
+   "orig": "https://t.me/ralkytrades",
+   "accounts": [
+    "Ralky_swings"
+   ],
+   "cluster": "t.me/ralkytrades",
+   "size": 1
+  },
+  {
    "id": "ch:t.me/rudy_signals",
    "label": "t.me/rudy_signals",
    "type": "channel",
@@ -5214,6 +5304,17 @@
    "size": 1
   },
   {
+   "id": "ch:t.me/spd2337",
+   "label": "t.me/spd2337",
+   "type": "channel",
+   "orig": "https://t.me/spd2337",
+   "accounts": [
+    "SPD21"
+   ],
+   "cluster": "t.me/spd2337",
+   "size": 1
+  },
+  {
    "id": "ch:t.me/spymaster8",
    "label": "t.me/spymaster8",
    "type": "channel",
@@ -5253,10 +5354,11 @@
    "type": "channel",
    "orig": "https://t.me/stockversefreetrades",
    "accounts": [
+    "stockverse36",
     "stockverse737"
    ],
    "cluster": "t.me/stockversefreetrades",
-   "size": 1
+   "size": 2
   },
   {
    "id": "ch:t.me/stockwise01",
@@ -6708,6 +6810,34 @@
   {
    "source": "ah:swingsk",
    "target": "ch:t.me/nonnyplays"
+  },
+  {
+   "source": "ah:blazetrades303",
+   "target": "ch:t.me/blaze_signalsfreealert"
+  },
+  {
+   "source": "ah:SPD21",
+   "target": "ch:t.me/spd2337"
+  },
+  {
+   "source": "ah:stockverse36",
+   "target": "ch:t.me/stockversefreetrades"
+  },
+  {
+   "source": "ah:OptionHustler112",
+   "target": "ch:t.me/freecircleplays"
+  },
+  {
+   "source": "ah:OptionHustler112",
+   "target": "ch:t.me/nonnyplays"
+  },
+  {
+   "source": "ah:Ralky_swings",
+   "target": "ch:t.me/ralkyplays"
+  },
+  {
+   "source": "ah:Ralky_swings",
+   "target": "ch:t.me/ralkytrades"
   }
  ]
 }
