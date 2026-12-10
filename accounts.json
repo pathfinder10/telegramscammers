@@ -14791,5 +14791,101 @@
   "activity_checked_at": "2026-12-08",
   "telegram_status": "live",
   "telegram_checked_at": "2026-12-08"
+ },
+ {
+  "username": "Airstrike7",
+  "profile_id": "prf_a9cd99b5abc34e7b916c655896e94335",
+  "telegram_handles": [
+   "xxxxtenten"
+  ],
+  "telegram_links": [
+   "https://t.me/xxxxtenten"
+  ],
+  "bio": null,
+  "link_in_bio": "https://t.me/xxxxtenten",
+  "created_at": "2026-12-09",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-09 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-303",
+  "tier": "reported",
+  "cluster_key": "t.me/xxxxtenten",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "0 followers",
+   "account created same day as first post"
+  ],
+  "first_seen": "2026-12-09",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/xxxxtenten"
+  ],
+  "telegram_display_name": "Airstrike free",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-09",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-10T00:48:13.593Z",
+  "activity_checked_at": "2026-12-09",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-09"
+ },
+ {
+  "username": "MrWalter",
+  "profile_id": "prf_c5cc06c31c814f42a09eec3f57d131ac",
+  "telegram_handles": [
+   "+NjVvELJ1a2xmYzlk"
+  ],
+  "telegram_links": [
+   "https://t.me/+NjVvELJ1a2xmYzlk"
+  ],
+  "bio": "Options trader. Not financial advice.🪙",
+  "link_in_bio": "https://t.me/+NjVvELJ1a2xmYzlk",
+  "created_at": "2026-12-07",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-09 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-304",
+  "tier": "reported",
+  "cluster_key": "t.me/+NjVvELJ1a2xmYzlk",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 2,
+  "risk_score": 40,
+  "risk_factors": [
+   "private invite link",
+   "0 followers"
+  ],
+  "first_seen": "2026-12-09",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+NjVvELJ1a2xmYzlk"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-09",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-10T01:46:48.049Z",
+  "activity_checked_at": "2026-12-09",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-09"
  }
 ]

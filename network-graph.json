@@ -3323,6 +3323,28 @@
    "listing_id": "TS-302"
   },
   {
+   "id": "ah:Airstrike7",
+   "label": "Airstrike7",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/xxxxtenten",
+   "followers": 0,
+   "created": "2026-12-09",
+   "size": 1,
+   "listing_id": "TS-303"
+  },
+  {
+   "id": "ah:MrWalter",
+   "label": "MrWalter",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+NjVvELJ1a2xmYzlk",
+   "followers": 0,
+   "created": "2026-12-07",
+   "size": 1,
+   "listing_id": "TS-304"
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -3688,6 +3710,17 @@
     "ODTETRADE"
    ],
    "cluster": "t.me/+NLjTftkqjXljODI0",
+   "size": 1
+  },
+  {
+   "id": "ch:t.me/+NjVvELJ1a2xmYzlk",
+   "label": "t.me/+NjVvELJ1a2xmYzlk",
+   "type": "channel",
+   "orig": "https://t.me/+NjVvELJ1a2xmYzlk",
+   "accounts": [
+    "MrWalter"
+   ],
+   "cluster": "t.me/+NjVvELJ1a2xmYzlk",
    "size": 1
   },
   {
@@ -5552,6 +5585,17 @@
    "size": 2
   },
   {
+   "id": "ch:t.me/xxxxtenten",
+   "label": "t.me/xxxxtenten",
+   "type": "channel",
+   "orig": "https://t.me/xxxxtenten",
+   "accounts": [
+    "Airstrike7"
+   ],
+   "cluster": "t.me/xxxxtenten",
+   "size": 1
+  },
+  {
    "id": "ch:t.me/xyrofxfreegains19",
    "label": "t.me/xyrofxfreegains19",
    "type": "channel",
@@ -6838,6 +6882,14 @@
   {
    "source": "ah:Ralky_swings",
    "target": "ch:t.me/ralkytrades"
+  },
+  {
+   "source": "ah:Airstrike7",
+   "target": "ch:t.me/xxxxtenten"
+  },
+  {
+   "source": "ah:MrWalter",
+   "target": "ch:t.me/+NjVvELJ1a2xmYzlk"
   }
  ]
 }
