@@ -14887,5 +14887,54 @@
   "activity_checked_at": "2026-12-09",
   "telegram_status": "unobservable",
   "telegram_checked_at": "2026-12-09"
+ },
+ {
+  "username": "MagicMoment",
+  "profile_id": "prf_d650b25b919c4231a0d46726a88c7eba",
+  "telegram_handles": [
+   "+B1yikl7oGIU0NjM0"
+  ],
+  "telegram_links": [
+   "https://t.me/+B1yikl7oGIU0NjM0"
+  ],
+  "bio": "Everything happens in our community(FREE)",
+  "link_in_bio": "https://t.me/+B1yikl7oGIU0NjM0",
+  "created_at": "2026-12-10",
+  "post_count": null,
+  "num_followers": 1,
+  "source": "morning scan 2026-12-10 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-305",
+  "tier": "reported",
+  "cluster_key": "t.me/+B1yikl7oGIU0NjM0",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "private invite link",
+   "1 follower",
+   "account created same day as first post"
+  ],
+  "first_seen": "2026-12-10",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+B1yikl7oGIU0NjM0"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-10",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-10T07:44:29.526Z",
+  "activity_checked_at": "2026-12-10",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-10"
  }
 ]

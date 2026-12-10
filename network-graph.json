@@ -3345,6 +3345,17 @@
    "listing_id": "TS-304"
   },
   {
+   "id": "ah:MagicMoment",
+   "label": "MagicMoment",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+B1yikl7oGIU0NjM0",
+   "followers": 1,
+   "created": "2026-12-10",
+   "size": 1,
+   "listing_id": "TS-305"
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -3512,10 +3523,11 @@
    "type": "channel",
    "orig": "https://t.me/+B1yikl7oGIU0NjM0",
    "accounts": [
+    "MagicMoment",
     "StockMonk"
    ],
    "cluster": "t.me/+B1yikl7oGIU0NjM0",
-   "size": 1
+   "size": 2
   },
   {
    "id": "ch:t.me/+BBZC6PUaIY9iYTU0",
@@ -6890,6 +6902,10 @@
   {
    "source": "ah:MrWalter",
    "target": "ch:t.me/+NjVvELJ1a2xmYzlk"
+  },
+  {
+   "source": "ah:MagicMoment",
+   "target": "ch:t.me/+B1yikl7oGIU0NjM0"
   }
  ]
 }
