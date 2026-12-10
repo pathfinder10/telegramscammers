@@ -3356,6 +3356,17 @@
    "listing_id": "TS-305"
   },
   {
+   "id": "ah:Highlightpro",
+   "label": "Highlightpro",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+Lfn-aRoZ2zxkMWRk",
+   "followers": 1,
+   "created": "2026-12-03",
+   "size": 1,
+   "listing_id": "TS-306"
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -3695,6 +3706,17 @@
     "EntryParagon687"
    ],
    "cluster": "t.me/+Ld2Jkh5snPY1ODFh",
+   "size": 1
+  },
+  {
+   "id": "ch:t.me/+Lfn-aRoZ2zxkMWRk",
+   "label": "t.me/+Lfn-aRoZ2zxkMWRk",
+   "type": "channel",
+   "orig": "https://t.me/+Lfn-aRoZ2zxkMWRk",
+   "accounts": [
+    "Highlightpro"
+   ],
+   "cluster": "t.me/+Lfn-aRoZ2zxkMWRk",
    "size": 1
   },
   {
@@ -6906,6 +6928,10 @@
   {
    "source": "ah:MagicMoment",
    "target": "ch:t.me/+B1yikl7oGIU0NjM0"
+  },
+  {
+   "source": "ah:Highlightpro",
+   "target": "ch:t.me/+Lfn-aRoZ2zxkMWRk"
   }
  ]
 }

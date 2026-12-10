@@ -14936,5 +14936,54 @@
   "activity_checked_at": "2026-12-10",
   "telegram_status": "unobservable",
   "telegram_checked_at": "2026-12-10"
+ },
+ {
+  "username": "Highlightpro",
+  "profile_id": "prf_63121842222a4e8c921c7956d688bee0",
+  "telegram_handles": [
+   "+Lfn-aRoZ2zxkMWRk"
+  ],
+  "telegram_links": [
+   "https://t.me/+Lfn-aRoZ2zxkMWRk"
+  ],
+  "bio": "SPX Trader | Precision, discipline & strategic market insights.",
+  "link_in_bio": null,
+  "created_at": "2026-12-03",
+  "post_count": null,
+  "num_followers": 1,
+  "source": "deep re-scan 2026-12-10 (afterhour public feed, author feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-306",
+  "tier": "reported",
+  "cluster_key": "t.me/+Lfn-aRoZ2zxkMWRk",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 7,
+  "risk_score": 40,
+  "risk_factors": [
+   "private invite link",
+   "1 follower",
+   "account created Dec 3"
+  ],
+  "first_seen": "2026-12-10",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+Lfn-aRoZ2zxkMWRk"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-10",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-10T14:15:32.425Z",
+  "activity_checked_at": "2026-12-10",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-10"
  }
 ]
