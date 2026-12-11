@@ -3367,6 +3367,28 @@
    "listing_id": "TS-306"
   },
   {
+   "id": "ah:RallyTracker865",
+   "label": "RallyTracker865",
+   "type": "account",
+   "tier": "corroborated",
+   "cluster": "t.me/freecircleplays",
+   "followers": 0,
+   "created": "2026-12-10",
+   "size": 1,
+   "listing_id": "TS-307"
+  },
+  {
+   "id": "ah:SupportConqueror669",
+   "label": "SupportConqueror669",
+   "type": "account",
+   "tier": "corroborated",
+   "cluster": "t.me/freecircleplays",
+   "followers": 0,
+   "created": "2026-12-10",
+   "size": 1,
+   "listing_id": "TS-308"
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -4816,11 +4838,13 @@
     "BearChaser56",
     "OptionHustler112",
     "PivotMaverick239",
+    "RallyTracker865",
+    "SupportConqueror669",
     "swingsk",
     "swingskid"
    ],
    "cluster": "t.me/freecircleplays",
-   "size": 5
+   "size": 7
   },
   {
    "id": "ch:t.me/gammasphere47",
@@ -5124,11 +5148,13 @@
     "BearChaser56",
     "OptionHustler112",
     "PivotMaverick239",
+    "RallyTracker865",
+    "SupportConqueror669",
     "swingsk",
     "swingskid"
    ],
    "cluster": "t.me/nonnyplays",
-   "size": 5
+   "size": 7
   },
   {
    "id": "ch:t.me/novatrade02",
@@ -6932,6 +6958,22 @@
   {
    "source": "ah:Highlightpro",
    "target": "ch:t.me/+Lfn-aRoZ2zxkMWRk"
+  },
+  {
+   "source": "ah:RallyTracker865",
+   "target": "ch:t.me/freecircleplays"
+  },
+  {
+   "source": "ah:RallyTracker865",
+   "target": "ch:t.me/nonnyplays"
+  },
+  {
+   "source": "ah:SupportConqueror669",
+   "target": "ch:t.me/freecircleplays"
+  },
+  {
+   "source": "ah:SupportConqueror669",
+   "target": "ch:t.me/nonnyplays"
   }
  ]
 }
