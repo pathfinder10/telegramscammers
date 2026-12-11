@@ -186,7 +186,7 @@ a.tglink{color:#ffd60a;text-decoration:underline;font-weight:800}
 <input id="q" class="search" type="text" placeholder="Paste a Telegram link or username…" oninput="doSearch()">
 <div id="results"></div>
 <div class="latest-banned"><h2 style="color:#ffea00;text-transform:uppercase;letter-spacing:.06em;margin:18px 0 4px">🚫 Latest banned</h2>
-<p class="muted" style="margin:0 0 10px">Most recently gone or silent on AfterHour — no post in 7+ days, checked Dec 6, 2026. <a href="#banned" onclick="showTab('banned');document.getElementById('viewmenu').scrollIntoView({behavior:'smooth',block:'start'});return false;">See all <span id="latest-banned-total">…</span> banned →</a></p>
+<p class="muted" style="margin:0 0 10px">Most recently gone or silent on AfterHour — no post in 7+ days, checked Dec 10, 2026. <a href="#banned" onclick="showTab('banned');document.getElementById('viewmenu').scrollIntoView({behavior:'smooth',block:'start'});return false;">See all <span id="latest-banned-total">…</span> banned →</a></p>
 <div class="banned-grid" id="latest-banned-list"></div></div>
 <div class="viewmenu" id="viewmenu">
 <button class="viewmenu-btn" id="viewmenu-btn" data-view="newest" aria-haspopup="listbox" aria-expanded="false" aria-controls="viewmenu-list" onclick="toggleMenu(event)"><span id="viewmenu-label">🆕 Newest scammers</span><span class="chev" aria-hidden="true">▾</span></button>
@@ -201,7 +201,7 @@ a.tglink{color:#ffd60a;text-decoration:underline;font-weight:800}
 <p><a class="btn" href="database.html">See the full table — all accounts, newest to oldest →</a></p>
 </div>
 <div class="tabpanel banned-panel" id="panel-banned" role="tabpanel" hidden>
-<p class="view-subhead">Gone from AfterHour or no post in 7+ days — checked Dec 6, 2026. Sorted newest listing first.</p>
+<p class="view-subhead">Gone from AfterHour or no post in 7+ days — checked Dec 10, 2026. Sorted newest listing first.</p>
 <div class="banned-grid" id="banned-list"></div>
 <p><a class="btn" href="database.html">See the full table — all accounts, newest to oldest →</a></p>
 </div>
@@ -465,7 +465,7 @@ function copyTgReport(id,btn){
 
 (function(){ var h=location.hash && location.hash.slice(1); if(!h) return; var el=document.getElementById(h); if(el){ el.classList.add('hl'); el.scrollIntoView(); } })();
 </script>
-<p class="muted" style="font-size:12px;margin:28px 0 18px">Last updated Dec 10, 2026, 8:59 PM ET — 803 posts scanned, 2 new (308 accounts total).</p>
+<p class="muted" style="font-size:12px;margin:28px 0 18px">Last updated Dec 10, 2026, 9:25 PM ET — full re-check of all 308 accounts: 219 banned/silent (81 gone + 138 silent 7+ days), 86 active.</p>
 <script>
 (function(){var m=document.getElementById('navmenu');if(!m)return;var b=document.getElementById('navmenu-btn');
 function close(){m.classList.remove('open');b.setAttribute('aria-expanded','false');}
