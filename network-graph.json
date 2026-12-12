@@ -3400,6 +3400,50 @@
    "listing_id": "TS-309"
   },
   {
+   "id": "ah:MarketBounty347",
+   "label": "MarketBounty347",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/freecircleplays",
+   "followers": 5,
+   "created": "2026-12-11",
+   "size": 1,
+   "listing_id": "TS-310"
+  },
+  {
+   "id": "ah:JUSTGREEN",
+   "label": "JUSTGREEN",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+Y7HQosFL69QzMjVk",
+   "followers": 9,
+   "created": "2026-12-10",
+   "size": 1,
+   "listing_id": "TS-311"
+  },
+  {
+   "id": "ah:BluechipTactician509",
+   "label": "BluechipTactician509",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/freecircleplays",
+   "followers": 1,
+   "created": "2026-12-11",
+   "size": 1,
+   "listing_id": "TS-312"
+  },
+  {
+   "id": "ah:HedgeTitan97",
+   "label": "HedgeTitan97",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/novatrade02",
+   "followers": 0,
+   "created": "2026-12-11",
+   "size": 1,
+   "listing_id": "TS-313"
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -3922,6 +3966,17 @@
     "ontop"
    ],
    "cluster": "t.me/+Xk1z8OzdCGxmZDA0",
+   "size": 1
+  },
+  {
+   "id": "ch:t.me/+Y7HQosFL69QzMjVk",
+   "label": "t.me/+Y7HQosFL69QzMjVk",
+   "type": "channel",
+   "orig": "https://t.me/+Y7HQosFL69QzMjVk",
+   "accounts": [
+    "JUSTGREEN"
+   ],
+   "cluster": "t.me/+Y7HQosFL69QzMjVk",
    "size": 1
   },
   {
@@ -4847,6 +4902,8 @@
    "orig": "https://t.me/freecircleplays",
    "accounts": [
     "BearChaser56",
+    "BluechipTactician509",
+    "MarketBounty347",
     "OptionHustler112",
     "PivotMaverick239",
     "RallyTracker865",
@@ -4855,7 +4912,7 @@
     "swingskid"
    ],
    "cluster": "t.me/freecircleplays",
-   "size": 7
+   "size": 9
   },
   {
    "id": "ch:t.me/gammasphere47",
@@ -5157,6 +5214,8 @@
    "orig": "https://t.me/nonnyplays",
    "accounts": [
     "BearChaser56",
+    "BluechipTactician509",
+    "MarketBounty347",
     "OptionHustler112",
     "PivotMaverick239",
     "RallyTracker865",
@@ -5165,7 +5224,7 @@
     "swingskid"
    ],
    "cluster": "t.me/nonnyplays",
-   "size": 7
+   "size": 9
   },
   {
    "id": "ch:t.me/novatrade02",
@@ -5175,13 +5234,14 @@
    "accounts": [
     "AlphaExpert866",
     "CapitalNavigator415",
+    "HedgeTitan97",
     "MomentumRanger519",
     "ResistanceSplicer912",
     "RiskGuru204",
     "WallstreetChaser305"
    ],
    "cluster": "t.me/novatrade02",
-   "size": 6
+   "size": 7
   },
   {
    "id": "ch:t.me/official_ggshot",
@@ -6990,6 +7050,30 @@
   {
    "source": "ah:Airstrike0",
    "target": "ch:t.me/xxxxtenten"
+  },
+  {
+   "source": "ah:MarketBounty347",
+   "target": "ch:t.me/freecircleplays"
+  },
+  {
+   "source": "ah:MarketBounty347",
+   "target": "ch:t.me/nonnyplays"
+  },
+  {
+   "source": "ah:JUSTGREEN",
+   "target": "ch:t.me/+Y7HQosFL69QzMjVk"
+  },
+  {
+   "source": "ah:BluechipTactician509",
+   "target": "ch:t.me/freecircleplays"
+  },
+  {
+   "source": "ah:BluechipTactician509",
+   "target": "ch:t.me/nonnyplays"
+  },
+  {
+   "source": "ah:HedgeTitan97",
+   "target": "ch:t.me/novatrade02"
   }
  ]
 }
