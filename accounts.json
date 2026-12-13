@@ -36,7 +36,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "AJ FREE ALART",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -45,9 +45,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Alexbell",
@@ -85,7 +85,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -94,9 +94,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "alexright",
@@ -135,7 +135,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -144,9 +144,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "alldaygains",
@@ -184,7 +184,7 @@
   "cluster_key": "t.me/+_P3hgPzTcr45NWM0",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -193,9 +193,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-21T18:03:29.119Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "alpha6",
@@ -232,7 +232,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Traderxsphere Group📈",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -241,9 +241,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-06-09T19:14:58.979Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Alpha_Queeni",
@@ -286,12 +286,12 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
-  "activity_status": "active",
+  "deleted_checked_at": "2026-12-13",
+  "activity_status": "inactive_7d",
   "last_posted_at": "2026-12-05T07:22:42.328Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "dead",
-  "telegram_checked_at": "2026-12-10",
+  "telegram_checked_at": "2026-12-13",
   "deleted_telegram": true
  },
  {
@@ -329,18 +329,18 @@
   "cluster_key": "t.me/novatrade02",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "NovaTrade Free CIRCLE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-02",
   "first_seen_source": "scan new_hit",
   "is_new": true,
-  "activity_status": "active",
+  "activity_status": "inactive_7d",
   "last_posted_at": "2026-12-04T16:39:39.629Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "AlphaMaster274",
@@ -377,7 +377,7 @@
   "cluster_key": "t.me/+844HH2q2Ffs4Y2Nk",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -386,9 +386,9 @@
   "is_new": true,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-24T16:51:06.073Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "alphasyndicatetrd",
@@ -426,7 +426,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -435,9 +435,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-06-03T19:27:53.838Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "alphatrades01",
@@ -479,12 +479,12 @@
   "tier": "corroborated",
   "cluster_key": "t.me/+cuHd5_1-K5o4MWVk",
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
   "last_posted_at": "2026-12-10T14:49:47.361Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "apexequity",
@@ -523,7 +523,7 @@
   "cluster_key": "t.me/equityapexvault2",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "ApexEquityVaultChat2 | Free",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -532,9 +532,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-05T16:21:12.034Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "APEXSTOCKHUB",
@@ -571,7 +571,7 @@
   ],
   "deleted_telegram": true,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -580,9 +580,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-08-19T22:27:19.926Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "dead",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Apextrade3",
@@ -621,7 +621,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -629,10 +629,10 @@
   "first_seen_source": "accounts backup",
   "is_new": false,
   "activity_status": "active",
-  "last_posted_at": "2026-12-09T22:50:57.468Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T22:03:35.242Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Apextrader67",
@@ -669,7 +669,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Apex Trader free hits🤑",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -678,9 +678,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "apexvault",
@@ -723,12 +723,12 @@
   "tier": "corroborated",
   "cluster_key": "t.me/equityapexvault2",
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T16:01:26.422Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-12T22:18:08.722Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10",
+  "telegram_checked_at": "2026-12-13",
   "deleted_telegram": false
  },
  {
@@ -771,12 +771,12 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
   "last_posted_at": "2026-12-09T14:45:19.264Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10",
+  "telegram_checked_at": "2026-12-13",
   "deleted_telegram": false
  },
  {
@@ -814,7 +814,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "deleted",
   "telegram_display_name_checked": "2026-11-11",
@@ -823,9 +823,9 @@
   "is_new": true,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-25T15:04:15.760Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "axisalgorithmictrade",
@@ -862,7 +862,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Axisalgorithmictrade|Trading Room",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -871,9 +871,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-09T15:06:48.417Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "BeartrapThrasher36",
@@ -912,7 +912,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -921,9 +921,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "beatdaodds",
@@ -961,7 +961,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -970,9 +970,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-07-03T23:42:04.021Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "BIGKILLS",
@@ -1009,7 +1009,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "BIG KILLS CAPITAL",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -1018,9 +1018,9 @@
   "is_new": true,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-11T01:36:05.615Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Bigmovefx",
@@ -1057,7 +1057,7 @@
   "cluster_key": "t.me/cartersteele45",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Carter Steele Free Access",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -1066,9 +1066,9 @@
   "is_new": true,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-05T15:21:23.944Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "bigsimms",
@@ -1105,7 +1105,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "THE DON ACCESS",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -1114,9 +1114,9 @@
   "is_new": true,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-12-01T15:02:42.294Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "black_card07",
@@ -1155,7 +1155,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "BLACK CARD COMMUNITY",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -1164,9 +1164,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-01T14:27:43.638Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "blockwave01",
@@ -1205,7 +1205,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "BlockWave | Free trading Group",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -1214,9 +1214,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-09-29T14:18:11.909Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "BNICE02",
@@ -1254,7 +1254,7 @@
   "cluster_key": "t.me/bnicefreeplays22",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "BNICE FREE ALERT",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -1263,9 +1263,9 @@
   "is_new": true,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-05T22:00:13.250Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Bnice2",
@@ -1302,7 +1302,7 @@
   "cluster_key": "t.me/bnicefreeplays22",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "BNICE FREE ALERT",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -1310,10 +1310,10 @@
   "first_seen_source": "scan new_hit",
   "is_new": false,
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T21:04:50.311Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T20:31:35.418Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "bobsignals21",
@@ -1351,7 +1351,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "BOB FREE CIRCLE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -1360,9 +1360,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "BondMaster355",
@@ -1402,7 +1402,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -1411,9 +1411,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-28T20:28:32.904Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "BrokerageOrator414",
@@ -1450,7 +1450,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "DYLAN BROOKS FREE ALART",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -1459,9 +1459,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-12T14:38:38.345Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Capitalguru",
@@ -1500,7 +1500,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -1509,9 +1509,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-06-09T17:04:23.237Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "CapitalNavigator415",
@@ -1550,7 +1550,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "NovaTrade Free CIRCLE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -1559,9 +1559,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "ChartX",
@@ -1600,7 +1600,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -1609,9 +1609,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-15T22:06:53.629Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "ClintAwana",
@@ -1650,7 +1650,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -1659,9 +1659,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-11T22:37:42.332Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "clintonstocks2",
@@ -1700,7 +1700,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -1709,9 +1709,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-06-04T16:03:30.781Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "clone1",
@@ -1749,7 +1749,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -1758,9 +1758,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-04T15:49:50.904Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "listing_id": "TS-150",
@@ -1804,9 +1804,9 @@
   "is_new": false,
   "activity_status": "undetermined",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "cooper_",
@@ -1847,7 +1847,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -1856,9 +1856,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-27T16:24:22.921Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "CRESTOPTIONS",
@@ -1899,7 +1899,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "CrestEdgeTrade | Trading Room",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -1908,9 +1908,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-09-30T13:54:34.570Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "crestoverload",
@@ -1949,7 +1949,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "CrestEdgeTrade | Trading Room",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -1958,9 +1958,9 @@
   "is_new": false,
   "activity_status": "active",
   "last_posted_at": "2026-12-09T02:57:42.145Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "CrownCapital",
@@ -1997,7 +1997,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Crown Capital",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -2006,9 +2006,9 @@
   "is_new": true,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-23T15:40:10.775Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "CryptoGodjohn",
@@ -2050,12 +2050,12 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-18T17:05:10.593Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "CStrades",
@@ -2093,7 +2093,7 @@
   "cluster_key": "t.me/cartersteele45",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Carter Steele Free Access",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -2102,9 +2102,9 @@
   "is_new": true,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-21T18:25:07.597Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "DannyCWayne",
@@ -2143,7 +2143,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Danny C. Wayne public room",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -2152,9 +2152,9 @@
   "is_new": false,
   "activity_status": "active",
   "last_posted_at": "2026-12-08T12:33:08.391Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "DE_GAINERS",
@@ -2192,7 +2192,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -2201,9 +2201,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "DE_GAINERS101",
@@ -2241,7 +2241,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -2250,9 +2250,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "dennisbtc",
@@ -2289,7 +2289,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Dennis | Market Mastery🔊",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -2298,9 +2298,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-07-30T03:12:08.973Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "DGainers",
@@ -2339,7 +2339,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -2348,9 +2348,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-01T22:10:41.548Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "DocICU",
@@ -2387,7 +2387,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "unknown",
   "telegram_display_name_checked": "2026-11-11",
@@ -2396,9 +2396,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-06-12T12:39:38.583Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "error",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "EARNERS",
@@ -2437,7 +2437,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -2446,9 +2446,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Einsteinofwallstreet",
@@ -2486,7 +2486,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "THE STOCK MARKET VAULT",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -2495,9 +2495,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-12T23:23:41.642Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "EntryParagon687",
@@ -2534,7 +2534,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -2542,10 +2542,10 @@
   "first_seen_source": "scan new_hit",
   "is_new": false,
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T16:53:02.356Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-12T17:50:57.962Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "EntryScholar477",
@@ -2582,7 +2582,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "LEGACY PUBLIC ROOM",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -2591,9 +2591,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "EntrySpy862",
@@ -2631,7 +2631,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -2640,9 +2640,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "everyoptuo",
@@ -2679,7 +2679,7 @@
   "cluster_key": "t.me/+763LUWfDcWhiOTQ0",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -2688,9 +2688,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-18T23:01:36.038Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "ExitSurfer308",
@@ -2728,7 +2728,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "VERTEX PUBLIC ROOM",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -2737,9 +2737,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-06-30T09:43:56.587Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "ExitTitan000",
@@ -2778,7 +2778,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "QUICKER’S FREE OPTIONS TRADING",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -2787,9 +2787,9 @@
   "is_new": false,
   "activity_status": "active",
   "last_posted_at": "2026-12-11T00:23:59.175Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "falcon01",
@@ -2827,7 +2827,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "BLUE FALCON CAPITAL📊",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -2836,9 +2836,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-07-03T15:25:28.491Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "FinanceParagon611",
@@ -2877,7 +2877,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -2886,9 +2886,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "FiscalPlayer50",
@@ -2927,7 +2927,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -2936,9 +2936,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "G_alert",
@@ -2977,7 +2977,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Gamma Sphere - Trade Alert📈",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -2986,9 +2986,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "GAINERS1",
@@ -3027,7 +3027,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -3036,9 +3036,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "gamma_sphere0",
@@ -3079,7 +3079,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Gamma Sphere - Trade Alert📈",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -3088,9 +3088,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-08T15:10:49.881Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "gammalart",
@@ -3131,7 +3131,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Gamma Sphere - Trade Alert📈",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -3140,9 +3140,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-18T02:40:07.617Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "gammalart0",
@@ -3182,7 +3182,7 @@
   "cluster_key": "t.me/gammasphere47",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Gamma Sphere - Trade Alert📈",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -3191,9 +3191,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-02T19:30:14.367Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "gammash",
@@ -3232,7 +3232,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Gamma Sphere - Trade Alert📈",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -3241,9 +3241,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "gammaspere",
@@ -3283,7 +3283,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Gamma Sphere - Trade Alert📈",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -3292,9 +3292,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-08-05T14:08:28.042Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "gammasphere47",
@@ -3332,7 +3332,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Gamma Sphere - Trade Alert📈",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -3341,9 +3341,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "goodname",
@@ -3380,7 +3380,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -3389,9 +3389,9 @@
   "is_new": true,
   "activity_status": "active",
   "last_posted_at": "2026-12-08T15:50:44.227Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "GreenPump",
@@ -3427,7 +3427,7 @@
   "cluster_key": "t.me/+cuHd5_1-K5o4MWVk",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -3435,10 +3435,10 @@
   "first_seen_source": "scan new_hit",
   "is_new": false,
   "activity_status": "active",
-  "last_posted_at": "2026-12-11T00:11:37.427Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T19:21:23.941Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "hamiltonstock",
@@ -3477,7 +3477,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -3486,9 +3486,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-06-05T00:22:04.655Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "helpinghand",
@@ -3527,7 +3527,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -3536,9 +3536,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-08-31T14:27:52.183Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "hiddenzon",
@@ -3575,7 +3575,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -3584,9 +3584,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-07-31T17:43:06.192Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "InvestorChampion242",
@@ -3629,12 +3629,12 @@
   "telegram_display_name_checked": null,
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "jackieshaw",
@@ -3679,7 +3679,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -3688,9 +3688,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-12-01T12:52:23.135Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Jackson87",
@@ -3730,7 +3730,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "DE GENERAL FREE CIRCLE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -3739,9 +3739,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-21T16:29:00.173Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Jax4",
@@ -3778,7 +3778,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "JAX OPTION FREE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -3786,10 +3786,10 @@
   "first_seen_source": "scan new_hit",
   "is_new": false,
   "activity_status": "active",
-  "last_posted_at": "2026-12-09T15:14:50.892Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T16:57:12.678Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "jerryright",
@@ -3827,7 +3827,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -3836,9 +3836,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "justprime",
@@ -3878,7 +3878,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -3887,9 +3887,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-21T13:21:52.784Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "KapGain",
@@ -3930,7 +3930,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "DE GENERAL FREE CIRCLE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -3939,9 +3939,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-09T18:44:23.886Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "KC_trade",
@@ -3979,7 +3979,7 @@
   "cluster_key": "t.me/kcfreealerts",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "KC TRADES FREE CIRCLE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -3988,9 +3988,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-12-01T15:28:56.983Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Kor_yphe23",
@@ -4029,7 +4029,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Apex Trader free hits🤑",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -4038,9 +4038,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-04T14:41:16.999Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "levbryce",
@@ -4077,7 +4077,7 @@
   "cluster_key": "t.me/bzjzhzhzuzzu",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "DE GENERAL FREE CIRCLE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -4086,9 +4086,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-09T15:02:23.374Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "levpat",
@@ -4125,7 +4125,7 @@
   "cluster_key": "t.me/bzjzhzhzuzzu",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "DE GENERAL FREE CIRCLE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -4134,9 +4134,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-28T14:47:30.361Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Libertytrader",
@@ -4174,7 +4174,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "DE GENERAL FREE CIRCLE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -4183,9 +4183,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Macro_Mechanics",
@@ -4228,12 +4228,12 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-25T14:28:10.202Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "MarginConqueror948",
@@ -4274,7 +4274,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "QUICKER’S FREE OPTIONS TRADING",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -4283,9 +4283,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-09-18T23:44:07.225Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "MarginDreamer243",
@@ -4324,7 +4324,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -4333,9 +4333,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "MARS_LEE",
@@ -4373,7 +4373,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -4382,9 +4382,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "masais",
@@ -4422,7 +4422,7 @@
   ],
   "deleted_telegram": true,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -4431,9 +4431,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "dead",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Maverick_chambl",
@@ -4471,7 +4471,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Maverick Trades room",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -4480,9 +4480,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Maverick_chamble",
@@ -4520,7 +4520,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Maverick Trades room",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -4529,9 +4529,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "MAYA_BLAKE",
@@ -4570,7 +4570,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -4579,9 +4579,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-08-24T22:03:31.178Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Meden",
@@ -4621,12 +4621,12 @@
   "tier": "corroborated",
   "cluster_key": "t.me/+3fVjl5p1hGs5MzFk",
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-12T02:43:06.060Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "micheal0",
@@ -4664,7 +4664,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "EquityForgeEliteChat|FREE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -4673,9 +4673,9 @@
   "is_new": false,
   "activity_status": "active",
   "last_posted_at": "2026-12-10T14:36:11.467Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Michealanderson",
@@ -4712,7 +4712,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Nexacointrade | Stocks Signals &amp; Analysis",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -4720,10 +4720,10 @@
   "first_seen_source": "accounts backup",
   "is_new": false,
   "activity_status": "active",
-  "last_posted_at": "2026-12-08T16:25:20.485Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T19:25:25.992Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Micheall",
@@ -4760,7 +4760,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "deleted",
   "telegram_display_name_checked": "2026-11-11",
@@ -4768,10 +4768,10 @@
   "first_seen_source": "scan new_hit",
   "is_new": false,
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T21:15:35.983Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T15:45:33.771Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "MISTER_GAIN",
@@ -4810,7 +4810,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -4819,9 +4819,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-09-30T20:21:44.502Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Mogan",
@@ -4859,7 +4859,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "TREXVON ANALYSTS",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -4868,9 +4868,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-23T18:04:11.185Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "MOLLY_",
@@ -4907,7 +4907,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -4916,9 +4916,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "MomentumWhisper145",
@@ -4957,7 +4957,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -4966,9 +4966,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-12T19:22:05.554Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "money_maker",
@@ -5007,7 +5007,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -5016,9 +5016,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-23T01:15:54.413Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "MOONWALKER02",
@@ -5055,7 +5055,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Moonwalker Free Alart",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -5064,9 +5064,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "moonwalker17",
@@ -5104,7 +5104,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Moonwalker Free Alart",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -5113,9 +5113,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "moonwalker7",
@@ -5155,7 +5155,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Moonwalker Free Alart",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -5163,10 +5163,10 @@
   "first_seen_source": "accounts backup",
   "is_new": false,
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T15:32:47.651Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T22:49:24.664Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "morisoptions",
@@ -5203,7 +5203,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -5212,9 +5212,9 @@
   "is_new": true,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-09T00:22:12.647Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "mQC",
@@ -5254,7 +5254,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "QUICKER’S FREE OPTIONS TRADING",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -5263,9 +5263,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "mr_ben_signal",
@@ -5303,7 +5303,7 @@
   "cluster_key": null,
   "deleted_telegram": true,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "MR BEN FREE ALERT 📊📈",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -5311,10 +5311,10 @@
   "first_seen_source": "scan new_hit",
   "is_new": false,
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T21:30:11.579Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T15:06:04.165Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "dead",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "MR_BINCO52",
@@ -5352,7 +5352,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -5361,9 +5361,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "mr_bob32",
@@ -5401,7 +5401,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "BOB FREE CIRCLE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -5410,9 +5410,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-05-29T14:29:48.189Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "mr_bobb1",
@@ -5452,7 +5452,7 @@
   "cluster_key": "t.me/bob_signalsfreealert",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "BOB FREE CIRCLE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -5461,9 +5461,9 @@
   "is_new": false,
   "activity_status": "active",
   "last_posted_at": "2026-12-10T22:43:08.163Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "mr_danstock",
@@ -5501,7 +5501,7 @@
   "cluster_key": "t.me/+MhIhc7-a_35jYWE0",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -5510,9 +5510,9 @@
   "is_new": true,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-28T16:37:27.464Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "MR_FORTUNE",
@@ -5549,7 +5549,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -5558,9 +5558,9 @@
   "is_new": false,
   "activity_status": "active",
   "last_posted_at": "2026-12-10T21:04:13.034Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Mr_Gains",
@@ -5598,7 +5598,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -5607,9 +5607,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Mr_pri",
@@ -5648,9 +5648,9 @@
   "is_new": false,
   "activity_status": "undetermined",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "no_link",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Mr_Q1",
@@ -5690,7 +5690,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "QUICKER’S FREE OPTIONS TRADING",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -5699,9 +5699,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-07-23T14:34:49.516Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "mrashmore",
@@ -5743,7 +5743,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Daniel",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -5752,9 +5752,9 @@
   "is_new": true,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-09T15:45:32.288Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Mrbobsignals",
@@ -5792,7 +5792,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "BOB FREE CIRCLE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -5801,9 +5801,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "MrCashFlow1",
@@ -5841,7 +5841,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -5850,9 +5850,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "MrGonzo01",
@@ -5890,7 +5890,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -5899,9 +5899,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "mrkq",
@@ -5943,7 +5943,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "QUICKER’S FREE OPTIONS TRADING",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -5952,9 +5952,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-09-22T13:30:23.004Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "MrRyan",
@@ -5996,12 +5996,12 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
   "last_posted_at": "2026-12-10T05:10:58.515Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10",
+  "telegram_checked_at": "2026-12-13",
   "deleted_telegram": false
  },
  {
@@ -6040,7 +6040,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -6049,9 +6049,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "NexD",
@@ -6090,7 +6090,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -6099,9 +6099,9 @@
   "is_new": false,
   "activity_status": "active",
   "last_posted_at": "2026-12-08T18:31:44.327Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Nexmarket",
@@ -6144,12 +6144,12 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-25T12:17:37.540Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "noguesswork3",
@@ -6188,7 +6188,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -6197,9 +6197,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-09T20:26:56.101Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "nostress_profits",
@@ -6238,7 +6238,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -6247,9 +6247,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-29T04:52:16.611Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "ODTETRADE",
@@ -6286,7 +6286,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -6295,9 +6295,9 @@
   "is_new": true,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-28T13:39:05.558Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Olivia_Fx",
@@ -6335,7 +6335,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -6344,9 +6344,9 @@
   "is_new": true,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-08T21:54:38.510Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "OptionCatalyst396",
@@ -6384,7 +6384,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -6393,9 +6393,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "optiongains",
@@ -6435,7 +6435,7 @@
   "cluster_key": "t.me/+_P3hgPzTcr45NWM0",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -6444,9 +6444,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-16T18:18:09.295Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Owenmoshey",
@@ -6484,7 +6484,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Owen Moshey",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -6493,9 +6493,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-08-27T12:42:00.999Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "PAVELSTOCK",
@@ -6538,12 +6538,12 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T15:35:03.915Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T14:21:39.076Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10",
+  "telegram_checked_at": "2026-12-13",
   "deleted_telegram": false
  },
  {
@@ -6583,7 +6583,7 @@
   "cluster_key": "t.me/+IUZ4gbBWGn5hOGJk",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -6592,9 +6592,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-17T01:30:33.810Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "pecolastocks",
@@ -6633,7 +6633,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -6642,9 +6642,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-17T01:30:33.810Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Pentagon",
@@ -6682,7 +6682,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -6691,9 +6691,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-06-08T16:18:52.052Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "PERFICIENT",
@@ -6730,7 +6730,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "perficient platform",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -6739,9 +6739,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-28T15:35:02.224Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "PhtSamuel",
@@ -6779,7 +6779,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -6788,9 +6788,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "PivotalFX",
@@ -6829,7 +6829,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -6838,9 +6838,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-06-02T20:55:45.848Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "PortfolioAnalyst18",
@@ -6879,7 +6879,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -6888,9 +6888,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-25T09:03:51.390Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Pratt_stock",
@@ -6928,7 +6928,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -6937,9 +6937,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-31T07:17:51.939Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "PrecisionPipsClub01",
@@ -6988,9 +6988,9 @@
   "is_new": false,
   "activity_status": "undetermined",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "primecapital",
@@ -7027,7 +7027,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "PrimeBlockCapital | Stocks Signals &amp; Analysis",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -7036,9 +7036,9 @@
   "is_new": false,
   "activity_status": "active",
   "last_posted_at": "2026-12-08T14:41:12.874Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Primestocks",
@@ -7077,7 +7077,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -7086,9 +7086,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-07-05T16:33:09.226Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "primestockss",
@@ -7124,7 +7124,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -7133,9 +7133,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-12-01T07:48:38.334Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "primex2",
@@ -7172,7 +7172,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "SPY MASTER Charts freecircle",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -7181,9 +7181,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "profitpathfinder03",
@@ -7222,7 +7222,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -7231,9 +7231,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-23T14:16:39.912Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Quantaris",
@@ -7275,12 +7275,12 @@
   "tier": "corroborated",
   "cluster_key": "t.me/+WZRwVNZqee1jYjA0",
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "raven_",
@@ -7320,7 +7320,7 @@
   "cluster_key": "t.me/benzinga_pro_free",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Benzinga Pro|Free",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -7329,9 +7329,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-16T19:49:45.097Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "remy1",
@@ -7370,7 +7370,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "LEGACY PUBLIC ROOM",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -7379,9 +7379,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-06-17T12:54:32.014Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "ResistanceSplicer912",
@@ -7420,7 +7420,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "NovaTrade Free CIRCLE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -7429,9 +7429,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "ReversalHustler458",
@@ -7470,7 +7470,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -7479,9 +7479,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-12-01T15:19:23.907Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "ReversalPlayer615",
@@ -7519,7 +7519,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "AJ FREE ALART",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -7528,9 +7528,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-12-02T17:24:11.557Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "RiskGuru204",
@@ -7569,7 +7569,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "NovaTrade Free CIRCLE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -7578,9 +7578,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Rixk",
@@ -7621,7 +7621,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -7630,9 +7630,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-14T15:33:16.246Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Ronk",
@@ -7673,7 +7673,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -7682,9 +7682,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-09-18T09:23:48.090Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Seneri",
@@ -7721,7 +7721,7 @@
   ],
   "deleted_telegram": true,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -7730,9 +7730,9 @@
   "is_new": false,
   "activity_status": "active",
   "last_posted_at": "2026-12-08T15:34:02.620Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "dead",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "seven33",
@@ -7771,7 +7771,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "MR DRIFT FREE ALERT",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -7779,10 +7779,10 @@
   "first_seen_source": "accounts backup",
   "is_new": false,
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T18:33:23.999Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T22:00:04.909Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "seven778",
@@ -7820,7 +7820,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "MR DRIFT FREE ALERT",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -7829,9 +7829,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "shaw12",
@@ -7870,7 +7870,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -7879,9 +7879,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-09-17T18:07:04.518Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Shaytrades",
@@ -7919,7 +7919,7 @@
   "cluster_key": "t.me/+eptXqalvCEo0ZTg0",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -7927,10 +7927,10 @@
   "first_seen_source": "scan new_hit",
   "is_new": true,
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T21:59:14.838Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-12T19:07:36.430Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "ShortJuggler37",
@@ -7969,7 +7969,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -7978,9 +7978,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "SHUMDY09",
@@ -8018,7 +8018,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "SHUMDY FREE CIRCLE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -8027,9 +8027,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "SHUMDY26",
@@ -8066,7 +8066,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "SHUMDY FREE CIRCLE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -8075,9 +8075,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "SHUMDY40",
@@ -8115,7 +8115,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "SHUMDY FREE CIRCLE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -8124,9 +8124,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "SHUMDY99",
@@ -8163,7 +8163,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "SHUMDY FREE CIRCLE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -8172,9 +8172,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "SignalParagon341",
@@ -8210,7 +8210,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -8219,9 +8219,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "SignalPlanner95",
@@ -8260,7 +8260,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -8269,9 +8269,9 @@
   "is_new": false,
   "activity_status": "active",
   "last_posted_at": "2026-12-10T21:10:43.358Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "skynet11",
@@ -8311,7 +8311,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -8320,9 +8320,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-09-27T15:11:42.420Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "skytec",
@@ -8367,7 +8367,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -8376,9 +8376,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-09-18T09:55:34.929Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "sliqstar",
@@ -8415,18 +8415,18 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Qwacker",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-10-14",
   "first_seen_source": "accounts backup",
   "is_new": false,
-  "activity_status": "inactive_7d",
-  "last_posted_at": "2026-09-05T20:43:01.843Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-11T18:24:10.459Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "smartmoneyorder01",
@@ -8463,7 +8463,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Smart Money Order | FreeFlow Signals",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -8472,9 +8472,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "smartmoneyorder02",
@@ -8512,7 +8512,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Smart Money Order | FreeFlow Signals",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -8521,9 +8521,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-08-14T13:54:00.927Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "smartstocks",
@@ -8561,7 +8561,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -8570,9 +8570,9 @@
   "is_new": true,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "SpreadFalcon354",
@@ -8615,12 +8615,12 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-22T22:21:09.276Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "SpreadFox501",
@@ -8658,7 +8658,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "SPY MASTER Charts freecircle",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -8667,9 +8667,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "SpreadSpy808",
@@ -8707,7 +8707,7 @@
   ],
   "deleted_telegram": true,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -8716,9 +8716,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "dead",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "SpreadStrategist951",
@@ -8757,7 +8757,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -8766,9 +8766,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "spygains",
@@ -8804,7 +8804,7 @@
   "cluster_key": "t.me/+_P3hgPzTcr45NWM0",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -8813,9 +8813,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-28T14:01:35.183Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stock6",
@@ -8854,7 +8854,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -8863,9 +8863,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stock7",
@@ -8903,7 +8903,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Vanguard stock",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -8912,9 +8912,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stockacisst",
@@ -8953,7 +8953,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -8962,9 +8962,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-09-10T04:56:11.360Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Stockacist002",
@@ -9003,7 +9003,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -9012,9 +9012,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Stockacist008",
@@ -9053,7 +9053,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -9062,9 +9062,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-07T07:20:08.959Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Stockacist3",
@@ -9103,7 +9103,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -9112,9 +9112,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stockalgo",
@@ -9152,7 +9152,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -9161,9 +9161,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stockdesk",
@@ -9199,7 +9199,7 @@
   "cluster_key": "t.me/+MhIhc7-a_35jYWE0",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -9208,9 +9208,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-05T15:50:46.307Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stockdragon1",
@@ -9248,7 +9248,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -9257,9 +9257,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-07-30T15:44:08.204Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stockechelon",
@@ -9301,12 +9301,12 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
   "last_posted_at": "2026-12-08T22:12:02.212Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Stockhaus",
@@ -9348,12 +9348,12 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-20T09:01:48.047Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "StockHub288",
@@ -9390,7 +9390,7 @@
   "cluster_key": "t.me/+pmVjo-QQGR1jYTI0",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -9399,9 +9399,9 @@
   "is_new": true,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-23T10:04:16.552Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stockintelligence",
@@ -9439,7 +9439,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -9448,9 +9448,9 @@
   "is_new": false,
   "activity_status": "active",
   "last_posted_at": "2026-12-06T00:10:58.782Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stockkyy",
@@ -9490,7 +9490,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -9499,9 +9499,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stockmap",
@@ -9539,7 +9539,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -9548,9 +9548,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-06-05T08:13:10.076Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Stockmarketuni_1",
@@ -9587,18 +9587,18 @@
   "cluster_key": "t.me/+goNczRc7c9QzNzFk",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-10",
   "first_seen_source": "scan new_hit",
   "is_new": true,
-  "activity_status": "inactive_7d",
-  "last_posted_at": "2026-11-16T07:54:25.424Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-11T14:35:24.047Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stockonly5",
@@ -9635,7 +9635,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Vanguard stock",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -9644,9 +9644,9 @@
   "is_new": true,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-04T21:08:43.708Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "StockOps",
@@ -9683,7 +9683,7 @@
   "cluster_key": "t.me/+pmVjo-QQGR1jYTI0",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -9692,9 +9692,9 @@
   "is_new": true,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-05T17:01:17.162Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "StockpeakHQ_",
@@ -9733,7 +9733,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "StockpeakCapital | Free",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -9742,9 +9742,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-23T13:53:31.606Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stockprof",
@@ -9784,7 +9784,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Vanguard stock",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -9793,9 +9793,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-08-24T12:37:31.995Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stockproft",
@@ -9835,7 +9835,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -9844,9 +9844,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-09-02T11:53:56.862Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stockpros",
@@ -9885,7 +9885,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -9894,9 +9894,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-02T17:21:08.876Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stocksopt",
@@ -9933,7 +9933,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -9942,9 +9942,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-30T04:24:08.174Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "STOCKSTALKERX",
@@ -9981,18 +9981,18 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
   "first_seen": "2026-11-09",
   "first_seen_source": "scan new_hit",
   "is_new": true,
-  "activity_status": "active",
+  "activity_status": "inactive_7d",
   "last_posted_at": "2026-12-03T22:56:15.023Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stockwill",
@@ -10029,7 +10029,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -10038,9 +10038,9 @@
   "is_new": true,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-01T15:02:01.498Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "STOCKWISE",
@@ -10077,7 +10077,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "not_found",
   "telegram_display_name_checked": "2026-11-11",
@@ -10086,9 +10086,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-02T13:59:26.593Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stocnarketconsultant",
@@ -10130,12 +10130,12 @@
   "tier": "corroborated",
   "cluster_key": "t.me/+Ikek5pKbg80zNjc0",
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-17T17:15:02.180Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "StrategyWhisperer205",
@@ -10174,7 +10174,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -10183,9 +10183,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Swing_Trades01",
@@ -10222,7 +10222,7 @@
   "cluster_key": "t.me/+DUfKjdeI7v1kZGQ0",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -10230,10 +10230,10 @@
   "first_seen_source": "scan new_hit",
   "is_new": false,
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T19:56:24.138Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T16:52:00.214Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "t_rex_trade",
@@ -10270,7 +10270,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "T REX FREE CIRCLE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -10278,10 +10278,10 @@
   "first_seen_source": "accounts backup",
   "is_new": false,
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T18:36:37.184Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T16:52:35.152Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "TargetHustler202",
@@ -10320,7 +10320,7 @@
   "cluster_key": "t.me/legacypublicroom",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "LEGACY PUBLIC ROOM",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -10329,9 +10329,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-12T15:27:01.716Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "TargetThrasher796",
@@ -10368,7 +10368,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "BOB FREE CIRCLE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -10377,9 +10377,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "the_mentalist",
@@ -10418,7 +10418,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "TradeVision Stocks",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -10427,9 +10427,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-04T14:52:37.144Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Themarketanalyst",
@@ -10467,7 +10467,7 @@
   "cluster_key": "t.me/+goNczRc7c9QzNzFk",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -10475,10 +10475,10 @@
   "first_seen_source": "accounts backup",
   "is_new": true,
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T17:29:45.325Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T20:22:05.845Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Themarketraven",
@@ -10517,7 +10517,7 @@
   "cluster_key": "t.me/benzinga_pro_free",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Benzinga Pro|Free",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -10526,9 +10526,9 @@
   "is_new": false,
   "activity_status": "active",
   "last_posted_at": "2026-12-09T14:56:12.448Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "THESTOCKAUTHORITY",
@@ -10571,12 +10571,12 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T17:37:49.657Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T20:15:14.307Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Thestockdesk",
@@ -10619,12 +10619,12 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-07T14:01:20.615Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T15:24:57.910Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Thestockprime",
@@ -10667,12 +10667,12 @@
   "tier": "corroborated",
   "cluster_key": "t.me/+Ikek5pKbg80zNjc0",
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T20:18:24.277Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T15:59:43.758Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Tokenaxis",
@@ -10709,7 +10709,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "TokenAxis | Official Free Community",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -10718,9 +10718,9 @@
   "is_new": false,
   "activity_status": "active",
   "last_posted_at": "2026-12-09T17:01:00.669Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "TrendCollector618",
@@ -10757,7 +10757,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "GPT FREE CIRCLE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -10766,9 +10766,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-27T17:55:39.641Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "vanguard8",
@@ -10808,7 +10808,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -10817,9 +10817,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-09-14T09:32:01.936Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "vanguard9",
@@ -10859,7 +10859,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -10868,9 +10868,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-09-14T10:44:17.386Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "vanstock6",
@@ -10908,7 +10908,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "Vanguard stock",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -10917,9 +10917,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "vanstock67",
@@ -10959,7 +10959,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -10968,9 +10968,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-09-14T14:07:51.750Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "verified",
@@ -11009,7 +11009,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -11018,9 +11018,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-10-21T17:13:07.003Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Visionarywealth",
@@ -11057,7 +11057,7 @@
   "cluster_key": null,
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -11066,9 +11066,9 @@
   "is_new": true,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "VOXCAPITALS",
@@ -11110,12 +11110,12 @@
   "tier": "reported",
   "cluster_key": null,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T16:53:40.970Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T17:15:47.021Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10",
+  "telegram_checked_at": "2026-12-13",
   "deleted_telegram": false
  },
  {
@@ -11153,7 +11153,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "NovaTrade Free CIRCLE",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -11162,9 +11162,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "WICKED_GAINER",
@@ -11201,7 +11201,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": "DE GAINERS FREE CIRCLE⭕️",
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-11-11",
@@ -11209,10 +11209,10 @@
   "first_seen_source": "accounts backup",
   "is_new": false,
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T19:48:47.781Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-12T11:45:35.858Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "willeright",
@@ -11251,7 +11251,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -11260,9 +11260,9 @@
   "is_new": false,
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "William_Stocks",
@@ -11303,7 +11303,7 @@
   ],
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -11312,9 +11312,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-09-21T03:04:34.540Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "williams111",
@@ -11352,7 +11352,7 @@
   "cluster_key": "t.me/+l5YmFjIFwZQ4MDE8",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "telegram_display_name": null,
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-11-11",
@@ -11361,9 +11361,9 @@
   "is_new": false,
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-20T22:01:10.842Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "CCBAnalysis",
@@ -11406,12 +11406,12 @@
   "telegram_display_name_checked": "2026-11-21",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-25T11:03:16.488Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "jamie3",
@@ -11454,12 +11454,12 @@
   "telegram_display_name_checked": "2026-11-21",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-12-02T14:08:28.441Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "alpharinker",
@@ -11502,12 +11502,12 @@
   "telegram_display_name_checked": "2026-11-21",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "mr_cohen_trader",
@@ -11549,12 +11549,12 @@
   "telegram_display_name_checked": "2026-11-22",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T17:33:35.083Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T14:46:21.605Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "brent01",
@@ -11597,12 +11597,12 @@
   "telegram_display_name_checked": "2026-11-22",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-12-01T16:49:05.686Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Alpha_Trades",
@@ -11645,12 +11645,12 @@
   "telegram_display_name_checked": "2026-11-23",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-24T14:45:27.505Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "J_COLE",
@@ -11692,12 +11692,12 @@
   "telegram_display_name_checked": "2026-11-23",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T18:55:58.547Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-12T17:32:10.358Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "STP_TRADE",
@@ -11740,12 +11740,12 @@
   "telegram_display_name_checked": "2026-11-23",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T18:46:14.877Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T22:58:22.067Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "TargetSeer73",
@@ -11787,12 +11787,12 @@
   "telegram_display_name_checked": "2026-11-23",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-24T16:05:00.080Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "vick_",
@@ -11835,12 +11835,12 @@
   "telegram_display_name_checked": "2026-11-23",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-24T16:55:30.072Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "GENERALGONZO",
@@ -11883,12 +11883,12 @@
   "telegram_display_name_checked": "2026-11-23",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T19:55:25.912Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T16:34:40.023Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "HONEST_DOLPHIN",
@@ -11932,12 +11932,12 @@
   "telegram_display_name_checked": "2026-11-23",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-12-01T21:30:47.212Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "optionsJessica",
@@ -11983,12 +11983,12 @@
   "telegram_display_name_checked": "2026-11-23",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-24T20:25:59.896Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "PRIMESTOCK",
@@ -12031,12 +12031,12 @@
   "telegram_display_name_checked": "2026-11-23",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "BEASTGUY",
@@ -12078,12 +12078,12 @@
   "telegram_display_name_checked": "2026-11-24",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-25T16:09:59.807Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stockvaultt",
@@ -12125,12 +12125,12 @@
   "telegram_display_name_checked": "2026-11-24",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
   "last_posted_at": "2026-12-08T18:44:39.857Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "krakeniq",
@@ -12177,12 +12177,12 @@
   "telegram_display_name_checked": "2026-11-24",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
   "last_posted_at": "2026-12-08T14:03:09.301Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "trum",
@@ -12224,12 +12224,12 @@
   "telegram_display_name_checked": "2026-11-25",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-25T22:01:08.485Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "MR_DERICK",
@@ -12272,12 +12272,12 @@
   "telegram_display_name_checked": "2026-11-25",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T19:18:10.846Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T17:40:14.709Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "BearChaser56",
@@ -12324,12 +12324,12 @@
   "telegram_display_name_checked": "2026-11-25",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-07T14:42:39.728Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T14:08:58.211Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "PivotMaverick239",
@@ -12377,12 +12377,12 @@
   "telegram_display_name_checked": "2026-11-25",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
   "last_posted_at": "2026-12-07T04:48:24.930Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "swingskid",
@@ -12429,12 +12429,12 @@
   "telegram_display_name_checked": "2026-11-25",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-07T14:42:39.728Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T14:08:58.211Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Alwaysmovingchrisss",
@@ -12477,12 +12477,12 @@
   "telegram_display_name_checked": "2026-11-26",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
   "last_posted_at": "2026-12-07T13:52:58.081Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Billie_hayess",
@@ -12525,12 +12525,12 @@
   "telegram_display_name_checked": "2026-11-26",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-29T23:03:05.718Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Bluepeak10",
@@ -12572,12 +12572,12 @@
   "telegram_display_name_checked": "2026-11-26",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
   "last_posted_at": "2026-12-09T19:49:17.475Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "primestocksonly",
@@ -12620,12 +12620,12 @@
   "telegram_display_name_checked": "2026-11-26",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Stockdrive72",
@@ -12667,12 +12667,12 @@
   "telegram_display_name_checked": "2026-11-26",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-26T19:43:28.942Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Neocalls",
@@ -12715,12 +12715,12 @@
   "telegram_display_name_checked": "2026-11-27",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-12-01T22:49:49.066Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Veronprimal",
@@ -12762,12 +12762,12 @@
   "telegram_display_name_checked": "2026-11-27",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
   "last_posted_at": "2026-12-08T15:21:11.583Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Riskyjack",
@@ -12809,12 +12809,12 @@
   "telegram_display_name_checked": "2026-11-27",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Csfx",
@@ -12856,12 +12856,12 @@
   "telegram_display_name_checked": "2026-11-27",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
-  "activity_status": "active",
+  "deleted_checked_at": "2026-12-13",
+  "activity_status": "inactive_7d",
   "last_posted_at": "2026-12-03T16:05:02.604Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "EliteBlock",
@@ -12903,12 +12903,12 @@
   "telegram_display_name_checked": "2026-11-27",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
-  "activity_status": "active",
+  "deleted_checked_at": "2026-12-13",
+  "activity_status": "inactive_7d",
   "last_posted_at": "2026-12-03T17:56:28.369Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "ivory01",
@@ -12950,12 +12950,12 @@
   "telegram_display_name_checked": "2026-11-27",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T15:31:46.853Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T14:57:43.918Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "tradeboistersss",
@@ -12997,12 +12997,12 @@
   "telegram_display_name_checked": "2026-11-27",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
-  "activity_status": "inactive_7d",
-  "last_posted_at": "2026-11-27T15:43:57.180Z",
-  "activity_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-13T01:15:37.372Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Tradefalcon",
@@ -13044,12 +13044,12 @@
   "telegram_display_name_checked": "2026-11-27",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-11-27T14:51:33.966Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "DanSPY",
@@ -13092,12 +13092,12 @@
   "telegram_display_name_checked": "2026-11-28",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
-  "activity_status": "active",
+  "deleted_checked_at": "2026-12-13",
+  "activity_status": "inactive_7d",
   "last_posted_at": "2026-12-03T23:04:59.244Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "juantrades",
@@ -13139,12 +13139,12 @@
   "telegram_display_name_checked": "2026-11-30",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-09T15:36:28.842Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T15:24:01.740Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "spysignals",
@@ -13187,12 +13187,12 @@
   "telegram_display_name_checked": "2026-11-30",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-12-01T13:19:33.152Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "besttrade",
@@ -13235,12 +13235,12 @@
   "telegram_display_name_checked": "2026-11-30",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "greatmega01",
@@ -13283,12 +13283,12 @@
   "telegram_display_name_checked": "2026-11-30",
   "deleted_telegram": true,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T15:09:56.227Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-12T21:37:34.206Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "dead",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "PrimePips",
@@ -13330,12 +13330,12 @@
   "telegram_display_name_checked": "2026-11-30",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-08T19:15:12.432Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T17:50:31.030Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Squeezet",
@@ -13377,12 +13377,12 @@
   "telegram_display_name_checked": "2026-11-30",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-12-01T23:15:15.435Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "MomentumRanger519",
@@ -13424,13 +13424,13 @@
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-12-01",
   "deleted_telegram": false,
-  "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
-  "activity_status": "active",
-  "last_posted_at": "2026-12-04T19:49:35.171Z",
-  "activity_checked_at": "2026-12-10",
+  "deleted_afterhour": true,
+  "deleted_checked_at": "2026-12-13",
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stocklvr",
@@ -13473,12 +13473,12 @@
   "telegram_display_name_checked": "2026-12-01",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "kelvin1",
@@ -13520,12 +13520,12 @@
   "telegram_display_name_checked": "2026-12-01",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "inactive_7d",
   "last_posted_at": "2026-12-02T17:52:08.155Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "MA_STER",
@@ -13568,12 +13568,12 @@
   "telegram_display_name_checked": "2026-12-01",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T21:12:42.800Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-12T14:52:20.132Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "ontop",
@@ -13617,12 +13617,12 @@
   "telegram_display_name_checked": "2026-12-02",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "ggindicator_signals",
@@ -13665,12 +13665,12 @@
   "telegram_display_name_checked": "2026-12-03",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "yoloSTOCK",
@@ -13713,12 +13713,12 @@
   "telegram_display_name_checked": "2026-12-03",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "SPYmaster",
@@ -13762,12 +13762,12 @@
   "telegram_display_name_checked": "2026-12-04",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
-  "activity_status": "active",
+  "deleted_checked_at": "2026-12-13",
+  "activity_status": "inactive_7d",
   "last_posted_at": "2026-12-05T07:16:11.815Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "BrokerageVirtue156",
@@ -13810,12 +13810,12 @@
   "telegram_display_name_checked": "2026-12-04",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T14:53:29.499Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T15:34:02.089Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "ValueThrasher297",
@@ -13857,12 +13857,12 @@
   "telegram_display_name_checked": "2026-12-04",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T20:35:47.674Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T17:46:06.743Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "blueprint_",
@@ -13904,12 +13904,12 @@
   "telegram_display_name_checked": "2026-12-04",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Quanteris",
@@ -13953,12 +13953,12 @@
   "telegram_display_name_checked": "2026-12-04",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "jackbrown",
@@ -14001,12 +14001,12 @@
   "telegram_display_name_checked": "2026-12-04",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T19:19:44.878Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-07T15:57:50.691Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Andrewstock",
@@ -14049,12 +14049,12 @@
   "telegram_display_name_checked": "2026-12-05",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T15:33:55.900Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T17:34:48.421Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "DanielSPY",
@@ -14098,12 +14098,12 @@
   "telegram_display_name_checked": "2026-12-05",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
   "last_posted_at": "2026-12-06T15:46:39.408Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "11Robert",
@@ -14147,12 +14147,12 @@
   "telegram_display_name_checked": "2026-12-06",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
   "last_posted_at": "2026-12-06T19:24:30.635Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stockonly",
@@ -14196,12 +14196,12 @@
   "telegram_display_name_checked": "2026-12-05",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
   "last_posted_at": "2026-12-10T14:32:53.652Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "StockMonk",
@@ -14245,12 +14245,12 @@
   "telegram_display_name_checked": "2026-12-07",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
   "last_posted_at": "2026-12-10T02:04:02.002Z",
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stockandrealestate",
@@ -14294,12 +14294,12 @@
   "telegram_display_name_checked": "2026-12-07",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T23:47:08.524Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T13:06:19.259Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "putpro",
@@ -14341,12 +14341,12 @@
   "telegram_display_name_checked": "2026-12-07",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-11T01:16:55.746Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T22:21:45.717Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stockverse737",
@@ -14388,12 +14388,12 @@
   "telegram_display_name_checked": "2026-12-07",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "LADYGAINS",
@@ -14435,12 +14435,12 @@
   "telegram_display_name_checked": "2026-12-07",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T20:53:56.565Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T16:44:57.543Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "LADYOPTIONS",
@@ -14482,12 +14482,12 @@
   "telegram_display_name_checked": "2026-12-07",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T21:38:42.289Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T20:10:14.424Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "swingsk",
@@ -14535,12 +14535,12 @@
   "telegram_display_name_checked": "2026-12-07",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "blazetrades303",
@@ -14583,12 +14583,12 @@
   "telegram_display_name_checked": "2026-12-08",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T22:31:27.259Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T17:51:48.957Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "SPD21",
@@ -14631,12 +14631,12 @@
   "telegram_display_name_checked": "2026-12-08",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T19:53:42.254Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T15:33:20.099Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "stockverse36",
@@ -14680,12 +14680,12 @@
   "telegram_display_name_checked": "2026-12-08",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-10T14:51:34.809Z",
-  "activity_checked_at": "2026-12-10",
+  "last_posted_at": "2026-12-11T16:21:28.230Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "OptionHustler112",
@@ -14733,12 +14733,12 @@
   "telegram_display_name_checked": "2026-12-08",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Ralky_swings",
@@ -14785,12 +14785,12 @@
   "telegram_display_name_checked": "2026-12-08",
   "deleted_telegram": false,
   "deleted_afterhour": true,
-  "deleted_checked_at": "2026-12-10",
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "gone",
   "last_posted_at": null,
-  "activity_checked_at": "2026-12-10",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Airstrike7",
@@ -14832,13 +14832,13 @@
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-12-09",
   "deleted_telegram": false,
-  "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
-  "activity_status": "active",
-  "last_posted_at": "2026-12-10T15:29:52.485Z",
-  "activity_checked_at": "2026-12-10",
+  "deleted_afterhour": true,
+  "deleted_checked_at": "2026-12-13",
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "MrWalter",
@@ -14880,13 +14880,13 @@
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-12-09",
   "deleted_telegram": false,
-  "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
-  "activity_status": "active",
-  "last_posted_at": "2026-12-11T01:54:35.280Z",
-  "activity_checked_at": "2026-12-10",
+  "deleted_afterhour": true,
+  "deleted_checked_at": "2026-12-13",
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "MagicMoment",
@@ -14929,13 +14929,13 @@
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-12-10",
   "deleted_telegram": false,
-  "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
-  "activity_status": "active",
-  "last_posted_at": "2026-12-10T18:15:56.818Z",
-  "activity_checked_at": "2026-12-10",
+  "deleted_afterhour": true,
+  "deleted_checked_at": "2026-12-13",
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Highlightpro",
@@ -14978,13 +14978,13 @@
   "telegram_display_name_status": "private",
   "telegram_display_name_checked": "2026-12-10",
   "deleted_telegram": false,
-  "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
-  "activity_status": "active",
-  "last_posted_at": "2026-12-10T14:15:32.425Z",
-  "activity_checked_at": "2026-12-10",
+  "deleted_afterhour": true,
+  "deleted_checked_at": "2026-12-13",
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "RallyTracker865",
@@ -15032,13 +15032,13 @@
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-12-10",
   "deleted_telegram": false,
-  "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
-  "activity_status": "active",
-  "last_posted_at": "2026-12-10T22:05:52.061Z",
-  "activity_checked_at": "2026-12-10",
+  "deleted_afterhour": true,
+  "deleted_checked_at": "2026-12-13",
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "SupportConqueror669",
@@ -15086,13 +15086,13 @@
   "telegram_display_name_status": "found",
   "telegram_display_name_checked": "2026-12-10",
   "deleted_telegram": false,
-  "deleted_afterhour": false,
-  "deleted_checked_at": "2026-12-10",
-  "activity_status": "active",
-  "last_posted_at": "2026-12-10T21:21:02.154Z",
-  "activity_checked_at": "2026-12-10",
+  "deleted_afterhour": true,
+  "deleted_checked_at": "2026-12-13",
+  "activity_status": "gone",
+  "last_posted_at": null,
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-10"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Airstrike0",
@@ -15135,12 +15135,12 @@
   "telegram_display_name_checked": "2026-12-11",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": null,
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-11T09:55:27.438Z",
-  "activity_checked_at": "2026-12-11",
+  "last_posted_at": "2026-12-12T20:17:06.285Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-11"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "MarketBounty347",
@@ -15188,12 +15188,12 @@
   "telegram_display_name_checked": "2026-12-11",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": null,
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
   "last_posted_at": "2026-12-12T00:00:39.960Z",
-  "activity_checked_at": "2026-12-11",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-11"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "JUSTGREEN",
@@ -15233,12 +15233,12 @@
   "telegram_display_name_checked": "2026-12-11",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": null,
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
   "last_posted_at": "2026-12-11T13:30:11.935Z",
-  "activity_checked_at": "2026-12-11",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-11"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "BluechipTactician509",
@@ -15286,12 +15286,12 @@
   "telegram_display_name_checked": "2026-12-11",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": null,
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
   "last_posted_at": "2026-12-11T16:52:44.571Z",
-  "activity_checked_at": "2026-12-11",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-11"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "HedgeTitan97",
@@ -15334,12 +15334,12 @@
   "telegram_display_name_checked": "2026-12-11",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": null,
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-11T18:16:21.513Z",
-  "activity_checked_at": "2026-12-11",
+  "last_posted_at": "2026-12-11T18:17:26.980Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
-  "telegram_checked_at": "2026-12-11"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "Danstocktrades",
@@ -15382,12 +15382,12 @@
   "telegram_display_name_checked": "2026-12-12",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": null,
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-12T21:57:59.711Z",
-  "activity_checked_at": "2026-12-12",
+  "last_posted_at": "2026-12-12T23:36:36.905Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-12"
+  "telegram_checked_at": "2026-12-13"
  },
  {
   "username": "BulltrapThinker979",
@@ -15430,11 +15430,11 @@
   "telegram_display_name_checked": "2026-12-12",
   "deleted_telegram": false,
   "deleted_afterhour": false,
-  "deleted_checked_at": null,
+  "deleted_checked_at": "2026-12-13",
   "activity_status": "active",
-  "last_posted_at": "2026-12-13T01:54:14.613Z",
-  "activity_checked_at": "2026-12-12",
+  "last_posted_at": "2026-12-13T02:29:59.485Z",
+  "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
-  "telegram_checked_at": "2026-12-12"
+  "telegram_checked_at": "2026-12-13"
  }
 ]
