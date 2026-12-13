@@ -3444,6 +3444,28 @@
    "listing_id": "TS-313"
   },
   {
+   "id": "ah:Danstocktrades",
+   "label": "Danstocktrades",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+MhIhc7-a_35jYWE0",
+   "followers": 1,
+   "created": "2026-12-12",
+   "size": 1,
+   "listing_id": "TS-314"
+  },
+  {
+   "id": "ah:BulltrapThinker979",
+   "label": "BulltrapThinker979",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+Be2xnBQP6CM2YjQ8",
+   "followers": 0,
+   "created": "2026-12-11",
+   "size": 1,
+   "listing_id": "TS-315"
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -3634,10 +3656,11 @@
    "type": "channel",
    "orig": "https://t.me/+Be2xnBQP6CM2YjQ8",
    "accounts": [
+    "BulltrapThinker979",
     "InvestorChampion242"
    ],
    "cluster": "t.me/+Be2xnBQP6CM2YjQ8",
-   "size": 1
+   "size": 2
   },
   {
    "id": "ch:t.me/+DUfKjdeI7v1kZGQ0",
@@ -3804,13 +3827,14 @@
    "accounts": [
     "DanielSPY",
     "DanSPY",
+    "Danstocktrades",
     "mr_danstock",
     "stockdesk",
     "Stockdrive72",
     "stockonly"
    ],
    "cluster": "t.me/+MhIhc7-a_35jYWE0",
-   "size": 6
+   "size": 7
   },
   {
    "id": "ch:t.me/+NLjTftkqjXljODI0",
@@ -7074,6 +7098,14 @@
   {
    "source": "ah:HedgeTitan97",
    "target": "ch:t.me/novatrade02"
+  },
+  {
+   "source": "ah:Danstocktrades",
+   "target": "ch:t.me/+MhIhc7-a_35jYWE0"
+  },
+  {
+   "source": "ah:BulltrapThinker979",
+   "target": "ch:t.me/+Be2xnBQP6CM2YjQ8"
   }
  ]
 }

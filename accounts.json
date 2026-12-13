@@ -15340,5 +15340,101 @@
   "activity_checked_at": "2026-12-11",
   "telegram_status": "live",
   "telegram_checked_at": "2026-12-11"
+ },
+ {
+  "username": "Danstocktrades",
+  "profile_id": "prf_0a553fa1d3d74913be56de72455f2640",
+  "telegram_handles": [
+   "+MhIhc7-a_35jYWE0"
+  ],
+  "telegram_links": [
+   "https://t.me/+MhIhc7-a_35jYWE0"
+  ],
+  "bio": "Stock related only ",
+  "link_in_bio": "https://t.me/+MhIhc7-a_35jYWE0",
+  "created_at": "2026-12-12",
+  "post_count": null,
+  "num_followers": 1,
+  "source": "evening scan 2026-12-12 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-314",
+  "tier": "reported",
+  "cluster_key": "t.me/+MhIhc7-a_35jYWE0",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram private invite in bio",
+   "account created same day as first post"
+  ],
+  "first_seen": "2026-12-12",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+MhIhc7-a_35jYWE0"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-12",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-12T21:57:59.711Z",
+  "activity_checked_at": "2026-12-12",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-12"
+ },
+ {
+  "username": "BulltrapThinker979",
+  "profile_id": "prf_0031128b271841c8bc8b3886f7376197",
+  "telegram_handles": [
+   "+Be2xnBQP6CM2YjQ8"
+  ],
+  "telegram_links": [
+   "https://t.me/+Be2xnBQP6CM2YjQ8"
+  ],
+  "bio": "📈Stock Trader | Market Enthusiast | Focused on smart investments, financial growth and building wealth💰🚀",
+  "link_in_bio": "http://t.me/+Be2xnBQP6CM2YjQ8",
+  "created_at": "2026-12-11",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-12 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-315",
+  "tier": "reported",
+  "cluster_key": "t.me/+Be2xnBQP6CM2YjQ8",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram private invite in bio",
+   "0 followers"
+  ],
+  "first_seen": "2026-12-12",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+Be2xnBQP6CM2YjQ8"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-12",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": null,
+  "activity_status": "active",
+  "last_posted_at": "2026-12-13T01:54:14.613Z",
+  "activity_checked_at": "2026-12-12",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-12"
  }
 ]
