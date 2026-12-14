@@ -4096,6 +4096,19 @@
    "banner": false
   },
   {
+   "id": "ah:LeverageTitan873",
+   "label": "LeverageTitan873",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/sir_reed",
+   "followers": 0,
+   "created": "2026-07-30",
+   "size": 1,
+   "listing_id": "TS-316",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -6088,6 +6101,17 @@
    "size": 4
   },
   {
+   "id": "ch:t.me/sir_reed",
+   "label": "t.me/sir_reed",
+   "type": "channel",
+   "orig": "https://t.me/SIR_REED",
+   "accounts": [
+    "LeverageTitan873"
+   ],
+   "cluster": "t.me/sir_reed",
+   "size": 1
+  },
+  {
    "id": "ch:t.me/smartfreealertss",
    "label": "t.me/smartfreealertss",
    "type": "channel",
@@ -7736,6 +7760,10 @@
   {
    "source": "ah:BulltrapThinker979",
    "target": "ch:t.me/+Be2xnBQP6CM2YjQ8"
+  },
+  {
+   "source": "ah:LeverageTitan873",
+   "target": "ch:t.me/sir_reed"
   }
  ]
 }

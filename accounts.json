@@ -15436,5 +15436,53 @@
   "activity_checked_at": "2026-12-13",
   "telegram_status": "unobservable",
   "telegram_checked_at": "2026-12-13"
+ },
+ {
+  "username": "LeverageTitan873",
+  "profile_id": "prf_aba7e9d269974dcb8bcbe4fe32e183e9",
+  "telegram_handles": [
+   "SIR_REED"
+  ],
+  "telegram_links": [
+   "https://t.me/SIR_REED"
+  ],
+  "bio": "Experienced trader & market analyst 📉",
+  "link_in_bio": "https://linktr.ee/WICKTHEORY",
+  "created_at": "2026-07-30",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-13 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-316",
+  "tier": "reported",
+  "cluster_key": "t.me/sir_reed",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram hidden behind link-in-bio (linktr.ee)",
+   "0 followers"
+  ],
+  "first_seen": "2026-12-13",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/sir_reed"
+  ],
+  "telegram_display_name": "MR REED",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-13",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-13",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-13T22:21:02.943Z",
+  "activity_checked_at": "2026-12-13",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-13"
  }
 ]
