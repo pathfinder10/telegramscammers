@@ -15484,5 +15484,102 @@
   "activity_checked_at": "2026-12-13",
   "telegram_status": "live",
   "telegram_checked_at": "2026-12-13"
+ },
+ {
+  "username": "Leon_fx",
+  "profile_id": "prf_a03e19844d2d4ab69ecacd5adcc321fd",
+  "telegram_handles": [
+   "ZbnpO0HsAKtmZTNk"
+  ],
+  "telegram_links": [
+   "https://t.me/ZbnpO0HsAKtmZTNk"
+  ],
+  "bio": "Stock related only ",
+  "link_in_bio": "https://t.me/ZbnpO0HsAKtmZTNk",
+  "created_at": "2026-12-12",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "morning scan 2026-12-14 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-317",
+  "tier": "reported",
+  "cluster_key": "t.me/zbnpo0hsaktmztnk",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram link in bio",
+   "0 followers"
+  ],
+  "first_seen": "2026-12-14",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/zbnpo0hsaktmztnk"
+  ],
+  "telegram_display_name": "Leon_FX 📢📈💹",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-14",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-14",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-14T10:57:25.881Z",
+  "activity_checked_at": "2026-12-14",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-14"
+ },
+ {
+  "username": "Quantarris",
+  "profile_id": "prf_fdec94c7e3154f5491187215d321772e",
+  "telegram_handles": [
+   "+WZRwVNZqee1jYjA0"
+  ],
+  "telegram_links": [
+   "https://t.me/+WZRwVNZqee1jYjA0"
+  ],
+  "bio": "Daily Market Insights\nStocks, options, market-moving news and trade opportunities. Technical analysis, fundamental research and clear market perspectives.\n",
+  "link_in_bio": "https://t.me/+WZRwVNZqee1jYjA0",
+  "created_at": "2026-12-11",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "morning scan 2026-12-14 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-318",
+  "tier": "reported",
+  "cluster_key": "t.me/+WZRwVNZqee1jYjA0",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram private invite in bio",
+   "0 followers",
+   "Shared Telegram link with TS-228, TS-285"
+  ],
+  "first_seen": "2026-12-14",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+WZRwVNZqee1jYjA0"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-14",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-14",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-14T12:40:03.676Z",
+  "activity_checked_at": "2026-12-14",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-14"
  }
 ]

@@ -4109,6 +4109,32 @@
    "banner": false
   },
   {
+   "id": "ah:Leon_fx",
+   "label": "Leon_fx",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/zbnpo0hsaktmztnk",
+   "followers": 0,
+   "created": "2026-12-12",
+   "size": 1,
+   "listing_id": "TS-317",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:Quantarris",
+   "label": "Quantarris",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+WZRwVNZqee1jYjA0",
+   "followers": 0,
+   "created": "2026-12-11",
+   "size": 1,
+   "listing_id": "TS-318",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -4597,10 +4623,11 @@
    "orig": "https://t.me/+WZRwVNZqee1jYjA0",
    "accounts": [
     "Quantaris",
+    "Quantarris",
     "Quanteris"
    ],
    "cluster": "t.me/+WZRwVNZqee1jYjA0",
-   "size": 2
+   "size": 3
   },
   {
    "id": "ch:t.me/+WzqwGSEydclhNDA0",
@@ -6438,6 +6465,17 @@
    ],
    "cluster": "t.me/young_wolf21",
    "size": 1
+  },
+  {
+   "id": "ch:t.me/zbnpo0hsaktmztnk",
+   "label": "t.me/zbnpo0hsaktmztnk",
+   "type": "channel",
+   "orig": "https://t.me/ZbnpO0HsAKtmZTNk",
+   "accounts": [
+    "Leon_fx"
+   ],
+   "cluster": "t.me/zbnpo0hsaktmztnk",
+   "size": 1
   }
  ],
  "links": [
@@ -7764,6 +7802,14 @@
   {
    "source": "ah:LeverageTitan873",
    "target": "ch:t.me/sir_reed"
+  },
+  {
+   "source": "ah:Leon_fx",
+   "target": "ch:t.me/zbnpo0hsaktmztnk"
+  },
+  {
+   "source": "ah:Quantarris",
+   "target": "ch:t.me/+WZRwVNZqee1jYjA0"
   }
  ]
 }
