@@ -15774,5 +15774,55 @@
   "activity_checked_at": "2026-12-14",
   "telegram_status": "unobservable",
   "telegram_checked_at": "2026-12-14"
+ },
+ {
+  "username": "blueprint_1",
+  "profile_id": "prf_db96decb14984bc9ac6dc1d6d6eb0437",
+  "telegram_handles": [
+   "rudy_signals"
+  ],
+  "telegram_links": [
+   "https://t.me/rudy_signals"
+  ],
+  "bio": "$1000 — $10k challenge coming soon\nSharing market insight snd trade setup ",
+  "link_in_bio": "https://t.me/rudy_signals",
+  "created_at": "2026-12-15",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "morning scan 2026-12-15 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-323",
+  "tier": "reported",
+  "cluster_key": "t.me/rudy_signals",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram link in bio",
+   "0 followers",
+   "New account",
+   "Shared Telegram link with TS-284"
+  ],
+  "first_seen": "2026-12-15",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/rudy_signals"
+  ],
+  "telegram_display_name": "Rudy’s Signals",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-15",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-15",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-15T09:53:24.048Z",
+  "activity_checked_at": "2026-12-15",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-15"
  }
 ]
