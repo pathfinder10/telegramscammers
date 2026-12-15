@@ -15581,5 +15581,198 @@
   "activity_checked_at": "2026-12-14",
   "telegram_status": "unobservable",
   "telegram_checked_at": "2026-12-14"
+ },
+ {
+  "username": "EMPIRE01",
+  "profile_id": "prf_b1728bf8d6cc48b394054295757daf8d",
+  "telegram_handles": [
+   "EMPIREFREEALERT1"
+  ],
+  "telegram_links": [
+   "https://t.me/EMPIREFREEALERT1"
+  ],
+  "bio": "Smart strategies. Consistent growth. Trading community.",
+  "link_in_bio": "https://t.me/EMPIREFREEALERT1",
+  "created_at": "2026-12-08",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-14 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-319",
+  "tier": "reported",
+  "cluster_key": "t.me/empirefreealert1",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 6,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram link in bio",
+   "0 followers"
+  ],
+  "first_seen": "2026-12-14",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/empirefreealert1"
+  ],
+  "telegram_display_name": "EMPIRE FREE PLAYS",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-14",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-14",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-14T17:51:29.286Z",
+  "activity_checked_at": "2026-12-14",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-14"
+ },
+ {
+  "username": "mrjt",
+  "profile_id": "prf_5f6fbda05ebe4e93a56ddd8d59f2de7a",
+  "telegram_handles": [
+   "jtfreealerts"
+  ],
+  "telegram_links": [
+   "https://t.me/jtfreealerts"
+  ],
+  "bio": "Built for losses, wining with discipline \n\nhttps://t.me/jtfreealerts",
+  "link_in_bio": null,
+  "created_at": "2026-10-05",
+  "post_count": null,
+  "num_followers": 8,
+  "source": "evening scan 2026-12-14 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-320",
+  "tier": "reported",
+  "cluster_key": "t.me/jtfreealerts",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 70,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram link in bio"
+  ],
+  "first_seen": "2026-12-14",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/jtfreealerts"
+  ],
+  "telegram_display_name": "THE DRAGON 🐉 FREE CIRCLE",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-14",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-14",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-14T20:39:47.101Z",
+  "activity_checked_at": "2026-12-14",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-14"
+ },
+ {
+  "username": "paulperez",
+  "profile_id": "prf_28db0bc1297d41bca52954bffab09206",
+  "telegram_handles": [
+   "blackstonecapital2"
+  ],
+  "telegram_links": [
+   "https://t.me/blackstonecapital2"
+  ],
+  "bio": null,
+  "link_in_bio": "https://t.me/blackstonecapital2",
+  "created_at": "2026-12-14",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-14 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-321",
+  "tier": "reported",
+  "cluster_key": "t.me/blackstonecapital2",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram link in bio",
+   "0 followers",
+   "New account"
+  ],
+  "first_seen": "2026-12-14",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/blackstonecapital2"
+  ],
+  "telegram_display_name": "BlackStone📊Capital | Free",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-14",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-14",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-15T00:26:18.806Z",
+  "activity_checked_at": "2026-12-14",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-14"
+ },
+ {
+  "username": "Walterb",
+  "profile_id": "prf_76ca0b0cb2ef404294fc9271cddf7f40",
+  "telegram_handles": [
+   "+NjVvELJ1a2xmYzlk"
+  ],
+  "telegram_links": [
+   "https://t.me/+NjVvELJ1a2xmYzlk"
+  ],
+  "bio": "Options trader. Not financial advice.",
+  "link_in_bio": "https://t.me/+NjVvELJ1a2xmYzlk",
+  "created_at": "2026-12-12",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-14 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-322",
+  "tier": "reported",
+  "cluster_key": "t.me/+NjVvELJ1a2xmYzlk",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 2,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram private invite in bio",
+   "0 followers",
+   "Shared Telegram link with TS-304"
+  ],
+  "first_seen": "2026-12-14",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+NjVvELJ1a2xmYzlk"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-14",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-14",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-14T15:30:26.799Z",
+  "activity_checked_at": "2026-12-14",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-14"
  }
 ]

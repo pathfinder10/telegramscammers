@@ -4135,6 +4135,58 @@
    "banner": false
   },
   {
+   "id": "ah:EMPIRE01",
+   "label": "EMPIRE01",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/empirefreealert1",
+   "followers": 0,
+   "created": "2026-12-08",
+   "size": 1,
+   "listing_id": "TS-319",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:mrjt",
+   "label": "mrjt",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/jtfreealerts",
+   "followers": 8,
+   "created": "2026-10-05",
+   "size": 1,
+   "listing_id": "TS-320",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:paulperez",
+   "label": "paulperez",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/blackstonecapital2",
+   "followers": 0,
+   "created": "2026-12-14",
+   "size": 1,
+   "listing_id": "TS-321",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:Walterb",
+   "label": "Walterb",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+NjVvELJ1a2xmYzlk",
+   "followers": 0,
+   "created": "2026-12-12",
+   "size": 1,
+   "listing_id": "TS-322",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -4522,10 +4574,11 @@
    "type": "channel",
    "orig": "https://t.me/+NjVvELJ1a2xmYzlk",
    "accounts": [
-    "MrWalter"
+    "MrWalter",
+    "Walterb"
    ],
    "cluster": "t.me/+NjVvELJ1a2xmYzlk",
-   "size": 1
+   "size": 2
   },
   {
    "id": "ch:t.me/+P7rXbMLjRyU2OTk0",
@@ -5325,6 +5378,17 @@
    "size": 1
   },
   {
+   "id": "ch:t.me/blackstonecapital2",
+   "label": "t.me/blackstonecapital2",
+   "type": "channel",
+   "orig": "https://t.me/blackstonecapital2",
+   "accounts": [
+    "paulperez"
+   ],
+   "cluster": "t.me/blackstonecapital2",
+   "size": 1
+  },
+  {
    "id": "ch:t.me/blaze_signalsfreealert",
    "label": "t.me/blaze_signalsfreealert",
    "type": "channel",
@@ -5539,6 +5603,17 @@
    "size": 1
   },
   {
+   "id": "ch:t.me/empirefreealert1",
+   "label": "t.me/empirefreealert1",
+   "type": "channel",
+   "orig": "https://t.me/EMPIREFREEALERT1",
+   "accounts": [
+    "EMPIRE01"
+   ],
+   "cluster": "t.me/empirefreealert1",
+   "size": 1
+  },
+  {
    "id": "ch:t.me/equityapexvault2",
    "label": "t.me/equityapexvault2",
    "type": "channel",
@@ -5700,6 +5775,17 @@
     "juantrades"
    ],
    "cluster": "t.me/jralerts",
+   "size": 1
+  },
+  {
+   "id": "ch:t.me/jtfreealerts",
+   "label": "t.me/jtfreealerts",
+   "type": "channel",
+   "orig": "https://t.me/jtfreealerts",
+   "accounts": [
+    "mrjt"
+   ],
+   "cluster": "t.me/jtfreealerts",
    "size": 1
   },
   {
@@ -7810,6 +7896,22 @@
   {
    "source": "ah:Quantarris",
    "target": "ch:t.me/+WZRwVNZqee1jYjA0"
+  },
+  {
+   "source": "ah:EMPIRE01",
+   "target": "ch:t.me/empirefreealert1"
+  },
+  {
+   "source": "ah:mrjt",
+   "target": "ch:t.me/jtfreealerts"
+  },
+  {
+   "source": "ah:paulperez",
+   "target": "ch:t.me/blackstonecapital2"
+  },
+  {
+   "source": "ah:Walterb",
+   "target": "ch:t.me/+NjVvELJ1a2xmYzlk"
   }
  ]
 }
