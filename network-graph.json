@@ -4252,6 +4252,19 @@
    "banner": false
   },
   {
+   "id": "ah:VolumeMerchant398",
+   "label": "VolumeMerchant398",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/mrcashflowfreealerts01",
+   "followers": 0,
+   "created": "2026-10-12",
+   "size": 1,
+   "listing_id": "TS-328",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -6000,10 +6013,11 @@
    "orig": "https://t.me/MRCASHFLOWFREEALERTS01",
    "accounts": [
     "GENERALGONZO",
-    "HONEST_DOLPHIN"
+    "HONEST_DOLPHIN",
+    "VolumeMerchant398"
    ],
    "cluster": "t.me/mrcashflowfreealerts01",
-   "size": 2
+   "size": 3
   },
   {
    "id": "ch:t.me/mrfortunefreeflow",
@@ -8047,6 +8061,10 @@
   {
    "source": "ah:SNIPER_ALERT_1",
    "target": "ch:t.me/sniper_alert_1_1_1"
+  },
+  {
+   "source": "ah:VolumeMerchant398",
+   "target": "ch:t.me/mrcashflowfreealerts01"
   }
  ]
 }
