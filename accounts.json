@@ -15824,5 +15824,202 @@
   "activity_checked_at": "2026-12-15",
   "telegram_status": "live",
   "telegram_checked_at": "2026-12-15"
+ },
+ {
+  "username": "driftking43",
+  "profile_id": "prf_52409e77ee74414f8a89c0b96ce97452",
+  "telegram_handles": [
+   "driftkingalerts"
+  ],
+  "telegram_links": [
+   "https://t.me/driftkingalerts"
+  ],
+  "bio": "All about gains",
+  "link_in_bio": "https://t.me/driftkingalerts",
+  "created_at": "2026-12-15",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-15 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-324",
+  "tier": "reported",
+  "cluster_key": "t.me/driftkingalerts",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram link in bio",
+   "0 followers",
+   "New account",
+   "Shared Telegram link with TS-064, TS-140"
+  ],
+  "first_seen": "2026-12-15",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/driftkingalerts"
+  ],
+  "telegram_display_name": "MR DRIFT FREE ALERT",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-15",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-15",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-15T15:18:21.033Z",
+  "activity_checked_at": "2026-12-15",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-15"
+ },
+ {
+  "username": "JackDaniel",
+  "profile_id": "prf_8679e4c8dfa74456ab9c27809dd68170",
+  "telegram_handles": [
+   "+w3CRfXbzdu82MWZk",
+   "+jssjudgzvb"
+  ],
+  "telegram_links": [
+   "https://t.me/+w3CRfXbzdu82MWZk",
+   "https://t.me/+jssjudgzvb"
+  ],
+  "bio": null,
+  "link_in_bio": "https://t.me/+w3CRfXbzdu82MWZk",
+  "created_at": "2026-12-13",
+  "post_count": null,
+  "num_followers": 1,
+  "source": "evening scan 2026-12-15 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-325",
+  "tier": "reported",
+  "cluster_key": "t.me/+w3CRfXbzdu82MWZk",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok",
+   "ok"
+  ],
+  "age_days": 2,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram private invite in bio"
+  ],
+  "first_seen": "2026-12-15",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+w3CRfXbzdu82MWZk",
+   "t.me/+jssjudgzvb"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-15",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-15",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-15T21:58:32.233Z",
+  "activity_checked_at": "2026-12-15",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-15"
+ },
+ {
+  "username": "more3184",
+  "profile_id": "prf_d1525a9ce34a411d9ccfe5fe9125575a",
+  "telegram_handles": [
+   "Worldwide3184"
+  ],
+  "telegram_links": [
+   "https://t.me/Worldwide3184"
+  ],
+  "bio": "Cash combined with courage in a time of crisis ",
+  "link_in_bio": "https://t.me/Worldwide3184",
+  "created_at": "2026-12-14",
+  "post_count": null,
+  "num_followers": 1,
+  "source": "evening scan 2026-12-15 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-326",
+  "tier": "reported",
+  "cluster_key": "t.me/worldwide3184",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 1,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram link in bio"
+  ],
+  "first_seen": "2026-12-15",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/worldwide3184"
+  ],
+  "telegram_display_name": "Sovereign markets",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-15",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-15",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-16T01:16:08.313Z",
+  "activity_checked_at": "2026-12-15",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-15"
+ },
+ {
+  "username": "SNIPER_ALERT_1",
+  "profile_id": "prf_49a603c325e645e2a16930b6d19d8524",
+  "telegram_handles": [
+   "sniper_alert_1_1_1"
+  ],
+  "telegram_links": [
+   "https://t.me/sniper_alert_1_1_1"
+  ],
+  "bio": "SPY Trader | Setups & Alerts\n. Any trade-related questions please DM. 👇 Join our trading community for more insights.",
+  "link_in_bio": "https://t.me/sniper_alert_1_1_1",
+  "created_at": "2026-12-15",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-15 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-327",
+  "tier": "reported",
+  "cluster_key": "t.me/sniper_alert_1_1_1",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram link in bio",
+   "0 followers",
+   "New account"
+  ],
+  "first_seen": "2026-12-15",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/sniper_alert_1_1_1"
+  ],
+  "telegram_display_name": "SNIPER FREE ALERT📊🔥",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-15",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-15",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-15T22:58:58.720Z",
+  "activity_checked_at": "2026-12-15",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-15"
  }
 ]

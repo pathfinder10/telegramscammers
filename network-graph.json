@@ -4200,6 +4200,58 @@
    "banner": false
   },
   {
+   "id": "ah:driftking43",
+   "label": "driftking43",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/driftkingalerts",
+   "followers": 0,
+   "created": "2026-12-15",
+   "size": 1,
+   "listing_id": "TS-324",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:JackDaniel",
+   "label": "JackDaniel",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+w3CRfXbzdu82MWZk",
+   "followers": 1,
+   "created": "2026-12-13",
+   "size": 1,
+   "listing_id": "TS-325",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:more3184",
+   "label": "more3184",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/worldwide3184",
+   "followers": 1,
+   "created": "2026-12-14",
+   "size": 1,
+   "listing_id": "TS-326",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:SNIPER_ALERT_1",
+   "label": "SNIPER_ALERT_1",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/sniper_alert_1_1_1",
+   "followers": 0,
+   "created": "2026-12-15",
+   "size": 1,
+   "listing_id": "TS-327",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -4986,6 +5038,17 @@
    "size": 2
   },
   {
+   "id": "ch:t.me/+jssjudgzvb",
+   "label": "t.me/+jssjudgzvb",
+   "type": "channel",
+   "orig": "https://t.me/+jssjudgzvb",
+   "accounts": [
+    "JackDaniel"
+   ],
+   "cluster": "t.me/+jssjudgzvb",
+   "size": 1
+  },
+  {
    "id": "ch:t.me/+kHxJ76ebbx1hMTY0",
    "label": "t.me/+kHxJ76ebbx1hMTY0",
    "type": "channel",
@@ -5149,6 +5212,17 @@
     "Macro_Mechanics"
    ],
    "cluster": "t.me/+tyJ5LKnu86wxMmU0",
+   "size": 1
+  },
+  {
+   "id": "ch:t.me/+w3CRfXbzdu82MWZk",
+   "label": "t.me/+w3CRfXbzdu82MWZk",
+   "type": "channel",
+   "orig": "https://t.me/+w3CRfXbzdu82MWZk",
+   "accounts": [
+    "JackDaniel"
+   ],
+   "cluster": "t.me/+w3CRfXbzdu82MWZk",
    "size": 1
   },
   {
@@ -5587,11 +5661,12 @@
    "type": "channel",
    "orig": "https://t.me/driftkingalerts",
    "accounts": [
+    "driftking43",
     "seven33",
     "seven778"
    ],
    "cluster": "t.me/driftkingalerts",
-   "size": 2
+   "size": 3
   },
   {
    "id": "ch:t.me/dylan_brook_alart",
@@ -6262,6 +6337,17 @@
    "size": 2
   },
   {
+   "id": "ch:t.me/sniper_alert_1_1_1",
+   "label": "t.me/sniper_alert_1_1_1",
+   "type": "channel",
+   "orig": "https://t.me/sniper_alert_1_1_1",
+   "accounts": [
+    "SNIPER_ALERT_1"
+   ],
+   "cluster": "t.me/sniper_alert_1_1_1",
+   "size": 1
+  },
+  {
    "id": "ch:t.me/soros00",
    "label": "t.me/soros00",
    "type": "channel",
@@ -6519,6 +6605,17 @@
    ],
    "cluster": "t.me/whalecryptotradingsignals",
    "size": 2
+  },
+  {
+   "id": "ch:t.me/worldwide3184",
+   "label": "t.me/worldwide3184",
+   "type": "channel",
+   "orig": "https://t.me/Worldwide3184",
+   "accounts": [
+    "more3184"
+   ],
+   "cluster": "t.me/worldwide3184",
+   "size": 1
   },
   {
    "id": "ch:t.me/xxxxtenten",
@@ -7930,6 +8027,26 @@
   {
    "source": "ah:blueprint_1",
    "target": "ch:t.me/rudy_signals"
+  },
+  {
+   "source": "ah:driftking43",
+   "target": "ch:t.me/driftkingalerts"
+  },
+  {
+   "source": "ah:JackDaniel",
+   "target": "ch:t.me/+w3CRfXbzdu82MWZk"
+  },
+  {
+   "source": "ah:JackDaniel",
+   "target": "ch:t.me/+jssjudgzvb"
+  },
+  {
+   "source": "ah:more3184",
+   "target": "ch:t.me/worldwide3184"
+  },
+  {
+   "source": "ah:SNIPER_ALERT_1",
+   "target": "ch:t.me/sniper_alert_1_1_1"
   }
  ]
 }
