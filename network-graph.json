@@ -4265,6 +4265,32 @@
    "banner": false
   },
   {
+   "id": "ah:oracletrades",
+   "label": "oracletrades",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/oracletradexz",
+   "followers": 10,
+   "created": "2026-09-25",
+   "size": 1,
+   "listing_id": "TS-329",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:sniperalert1",
+   "label": "sniperalert1",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/lonesanti_01",
+   "followers": 0,
+   "created": "2026-12-17",
+   "size": 1,
+   "listing_id": "TS-330",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -5937,6 +5963,17 @@
    "size": 3
   },
   {
+   "id": "ch:t.me/lonesanti_01",
+   "label": "t.me/lonesanti_01",
+   "type": "channel",
+   "orig": "https://t.me/lonesanti_01",
+   "accounts": [
+    "sniperalert1"
+   ],
+   "cluster": "t.me/lonesanti_01",
+   "size": 1
+  },
+  {
    "id": "ch:t.me/mavericksroom",
    "label": "t.me/mavericksroom",
    "type": "channel",
@@ -6167,6 +6204,17 @@
     "optionsJessica"
    ],
    "cluster": "t.me/optionsjessielitecapitals",
+   "size": 1
+  },
+  {
+   "id": "ch:t.me/oracletradexz",
+   "label": "t.me/oracletradexz",
+   "type": "channel",
+   "orig": "https://t.me/oracletradexz",
+   "accounts": [
+    "oracletrades"
+   ],
+   "cluster": "t.me/oracletradexz",
    "size": 1
   },
   {
@@ -8065,6 +8113,14 @@
   {
    "source": "ah:VolumeMerchant398",
    "target": "ch:t.me/mrcashflowfreealerts01"
+  },
+  {
+   "source": "ah:oracletrades",
+   "target": "ch:t.me/oracletradexz"
+  },
+  {
+   "source": "ah:sniperalert1",
+   "target": "ch:t.me/lonesanti_01"
   }
  ]
 }

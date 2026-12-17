@@ -16070,5 +16070,101 @@
   "activity_checked_at": "2026-12-16",
   "telegram_status": "live",
   "telegram_checked_at": "2026-12-16"
+ },
+ {
+  "username": "oracletrades",
+  "profile_id": "prf_a41eff1375f44b7ca7a28bce932c6759",
+  "telegram_handles": [
+   "oracletradexz"
+  ],
+  "telegram_links": [
+   "https://t.me/oracletradexz"
+  ],
+  "bio": "Trader ",
+  "link_in_bio": "https://tr.ee/AbMVz7EXWr",
+  "created_at": "2026-09-25",
+  "post_count": null,
+  "num_followers": 10,
+  "source": "morning scan 2026-12-17 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-329",
+  "tier": "reported",
+  "cluster_key": "t.me/oracletradexz",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 83,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram link via bio aggregator"
+  ],
+  "first_seen": "2026-12-17",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/oracletradexz"
+  ],
+  "telegram_display_name": "D-ORACLE TRADES",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-17",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-17",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-15T15:08:07.108Z",
+  "activity_checked_at": "2026-12-17",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-17"
+ },
+ {
+  "username": "sniperalert1",
+  "profile_id": "prf_e60f6314f07045cd953d2c1a22d62cd3",
+  "telegram_handles": [
+   "lonesanti_01"
+  ],
+  "telegram_links": [
+   "https://t.me/lonesanti_01"
+  ],
+  "bio": "Strictly for progressive portfolio growth ",
+  "link_in_bio": "https://t.me/lonesanti_01",
+  "created_at": "2026-12-17",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "morning scan 2026-12-17 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-330",
+  "tier": "reported",
+  "cluster_key": "t.me/lonesanti_01",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram link in bio",
+   "0 followers",
+   "New account"
+  ],
+  "first_seen": "2026-12-17",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/lonesanti_01"
+  ],
+  "telegram_display_name": "Lone.santi~",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-17",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-17",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-17T08:27:50.877Z",
+  "activity_checked_at": "2026-12-17",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-17"
  }
 ]
