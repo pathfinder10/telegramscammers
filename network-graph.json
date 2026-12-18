@@ -4291,6 +4291,32 @@
    "banner": false
   },
   {
+   "id": "ah:Bluepeak50",
+   "label": "Bluepeak50",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+m4oqkFPFTGpjOTI0",
+   "followers": 0,
+   "created": "2026-12-17",
+   "size": 1,
+   "listing_id": "TS-331",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:PatternCrusader228",
+   "label": "PatternCrusader228",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+Ld2Jkh5snPY1ODFh",
+   "followers": 0,
+   "created": "2026-12-17",
+   "size": 1,
+   "listing_id": "TS-332",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -4628,10 +4654,11 @@
    "type": "channel",
    "orig": "https://t.me/+Ld2Jkh5snPY1ODFh",
    "accounts": [
-    "EntryParagon687"
+    "EntryParagon687",
+    "PatternCrusader228"
    ],
    "cluster": "t.me/+Ld2Jkh5snPY1ODFh",
-   "size": 1
+   "size": 2
   },
   {
    "id": "ch:t.me/+Lfn-aRoZ2zxkMWRk",
@@ -5146,10 +5173,11 @@
    "orig": "https://t.me/+m4oqkFPFTGpjOTI0",
    "accounts": [
     "Apextrade3",
+    "Bluepeak50",
     "Neocalls"
    ],
    "cluster": "t.me/+m4oqkFPFTGpjOTI0",
-   "size": 2
+   "size": 3
   },
   {
    "id": "ch:t.me/+mShhMN6KsB8yNWU0",
@@ -8121,6 +8149,14 @@
   {
    "source": "ah:sniperalert1",
    "target": "ch:t.me/lonesanti_01"
+  },
+  {
+   "source": "ah:Bluepeak50",
+   "target": "ch:t.me/+m4oqkFPFTGpjOTI0"
+  },
+  {
+   "source": "ah:PatternCrusader228",
+   "target": "ch:t.me/+Ld2Jkh5snPY1ODFh"
   }
  ]
 }

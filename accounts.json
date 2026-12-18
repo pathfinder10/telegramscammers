@@ -16166,5 +16166,105 @@
   "activity_checked_at": "2026-12-17",
   "telegram_status": "live",
   "telegram_checked_at": "2026-12-17"
+ },
+ {
+  "username": "Bluepeak50",
+  "profile_id": "prf_f2ef81f075284a68b69653891a744c0c",
+  "telegram_handles": [
+   "+m4oqkFPFTGpjOTI0"
+  ],
+  "telegram_links": [
+   "https://t.me/+m4oqkFPFTGpjOTI0"
+  ],
+  "bio": "$1000—$100,000 challenge coming soon\n\nSharing market insight and trade setup",
+  "link_in_bio": "https://t.me/+m4oqkFPFTGpjOTI0",
+  "created_at": "2026-12-17",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-17 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-331",
+  "tier": "reported",
+  "cluster_key": "t.me/+m4oqkFPFTGpjOTI0",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram private invite in bio",
+   "0 followers",
+   "New account",
+   "Shared Telegram link with TS-004, TS-259"
+  ],
+  "first_seen": "2026-12-17",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+m4oqkFPFTGpjOTI0"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-17",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-17",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-17T21:51:40.960Z",
+  "activity_checked_at": "2026-12-17",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-17"
+ },
+ {
+  "username": "PatternCrusader228",
+  "profile_id": "prf_d5994354ab614411b0e322845a80a209",
+  "telegram_handles": [
+   "+Ld2Jkh5snPY1ODFh"
+  ],
+  "telegram_links": [
+   "https://t.me/+Ld2Jkh5snPY1ODFh"
+  ],
+  "bio": "Wealth Builders Club Learn • Invest • Grow Insights • Ideas • Wealth",
+  "link_in_bio": "https://t.me/+Ld2Jkh5snPY1ODFh",
+  "created_at": "2026-12-17",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-17 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-332",
+  "tier": "reported",
+  "cluster_key": "t.me/+Ld2Jkh5snPY1ODFh",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram private invite in bio",
+   "0 followers",
+   "New account",
+   "Shared Telegram link with TS-184"
+  ],
+  "first_seen": "2026-12-17",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+Ld2Jkh5snPY1ODFh"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-17",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-17",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-17T21:31:23.132Z",
+  "activity_checked_at": "2026-12-17",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-17"
  }
 ]
