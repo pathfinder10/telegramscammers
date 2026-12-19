@@ -16266,5 +16266,309 @@
   "activity_checked_at": "2026-12-17",
   "telegram_status": "unobservable",
   "telegram_checked_at": "2026-12-17"
+ },
+ {
+  "username": "bigbull_",
+  "profile_id": "prf_06cc1cd57d9f4dd6adaa5ecdf7e85dd0",
+  "telegram_handles": [
+   "+EIFaeDd7IQNkZTg8"
+  ],
+  "telegram_links": [
+   "https://t.me/+EIFaeDd7IQNkZTg8"
+  ],
+  "bio": "$1000-$10,000 challenge 💯 \nSPX trader ",
+  "link_in_bio": "https://t.me/+EIFaeDd7IQNkZTg8",
+  "created_at": "2026-12-18",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-18 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-333",
+  "tier": "reported",
+  "cluster_key": "t.me/+EIFaeDd7IQNkZTg8",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram private invite in bio",
+   "0 followers",
+   "New account"
+  ],
+  "first_seen": "2026-12-18",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+EIFaeDd7IQNkZTg8"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-18",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-18",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-18T21:20:54.371Z",
+  "activity_checked_at": "2026-12-18",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-18"
+ },
+ {
+  "username": "ExposurePro137",
+  "profile_id": "prf_7b414297dd18454c86405f3e5a8e37e3",
+  "telegram_handles": [
+   "freecircleplays",
+   "nonnyplays"
+  ],
+  "telegram_links": [
+   "https://t.me/freecircleplays",
+   "https://t.me/nonnyplays"
+  ],
+  "bio": "SPY Trader | Setups & Alerts 🚀 Join my Telegram👇",
+  "link_in_bio": "https://linktr.ee/Nonnyplays8",
+  "created_at": "2026-12-18",
+  "post_count": null,
+  "num_followers": 1,
+  "source": "evening scan 2026-12-18 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-334",
+  "tier": "reported",
+  "cluster_key": "t.me/freecircleplays",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok",
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram hidden behind link-in-bio (linktr.ee)",
+   "1 follower",
+   "New account",
+   "Shared Telegram link with TS-251, TS-252, TS-253, TS-297, TS-301, TS-307, TS-308, TS-310, TS-312"
+  ],
+  "first_seen": "2026-12-18",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/freecircleplays",
+   "t.me/nonnyplays"
+  ],
+  "telegram_display_name": "NONNY FREE CIRCLE",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-18",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-18",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-18T15:29:44.921Z",
+  "activity_checked_at": "2026-12-18",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-18"
+ },
+ {
+  "username": "ivoryplays",
+  "profile_id": "prf_2f35784a7a634ce0bbfcff5598fd1fab",
+  "telegram_handles": [
+   "ivoryacess",
+   "ivoryedge"
+  ],
+  "telegram_links": [
+   "https://t.me/ivoryacess",
+   "https://t.me/ivoryedge"
+  ],
+  "bio": "Silent moves loud results ",
+  "link_in_bio": "https://linktr.ee/ivorytrading",
+  "created_at": "2026-12-11",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-18 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-335",
+  "tier": "reported",
+  "cluster_key": "t.me/ivoryacess",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok",
+   "ok"
+  ],
+  "age_days": 7,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram hidden behind link-in-bio (linktr.ee)",
+   "0 followers",
+   "Shared Telegram link with TS-264"
+  ],
+  "first_seen": "2026-12-18",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/ivoryacess",
+   "t.me/ivoryedge"
+  ],
+  "telegram_display_name": "IVORY ACCESS",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-18",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-18",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-18T15:35:47.301Z",
+  "activity_checked_at": "2026-12-18",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-18"
+ },
+ {
+  "username": "Marketdon",
+  "profile_id": "prf_33633260c4a848d3b1456fe434e60dcc",
+  "telegram_handles": [
+   "marketdonalert"
+  ],
+  "telegram_links": [
+   "https://t.me/marketdonalert"
+  ],
+  "bio": "Options Trader 📈 | SPY & QQQ\nSharing setups, market insights & trade results.\nNot a Financial Advisor",
+  "link_in_bio": "https://t.me/marketdonalert",
+  "created_at": "2026-12-11",
+  "post_count": null,
+  "num_followers": 7,
+  "source": "evening scan 2026-12-18 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-336",
+  "tier": "reported",
+  "cluster_key": "t.me/marketdonalert",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 7,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram link in bio",
+   "7 followers"
+  ],
+  "first_seen": "2026-12-18",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/marketdonalert"
+  ],
+  "telegram_display_name": "Market Don Alert 🔔",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-18",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-18",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-18T18:27:29.185Z",
+  "activity_checked_at": "2026-12-18",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-18"
+ },
+ {
+  "username": "preston1",
+  "profile_id": "prf_7a410e7cef884f278a3f6a041088a9fb",
+  "telegram_handles": [
+   "+m4oqkFPFTGpjOTI0"
+  ],
+  "telegram_links": [
+   "https://t.me/+m4oqkFPFTGpjOTI0"
+  ],
+  "bio": "🚀 Turning Market Insights Into Opportunities.",
+  "link_in_bio": "https://t.me/+m4oqkFPFTGpjOTI0",
+  "created_at": "2026-12-18",
+  "post_count": null,
+  "num_followers": 1,
+  "source": "evening scan 2026-12-18 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-337",
+  "tier": "reported",
+  "cluster_key": "t.me/+m4oqkFPFTGpjOTI0",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram private invite in bio",
+   "1 follower",
+   "New account",
+   "Shared Telegram link with TS-004, TS-259, TS-331"
+  ],
+  "first_seen": "2026-12-18",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+m4oqkFPFTGpjOTI0"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-18",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-18",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-18T19:09:01.647Z",
+  "activity_checked_at": "2026-12-18",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-18"
+ },
+ {
+  "username": "SqueezeWhisperer807",
+  "profile_id": "prf_9b0db9914d404eae836d05a805a2d7de",
+  "telegram_handles": [
+   "+Ld2Jkh5snPY1ODFh"
+  ],
+  "telegram_links": [
+   "https://t.me/+Ld2Jkh5snPY1ODFh"
+  ],
+  "bio": "Wealth Builders Club Learn • Invest • Grow Insights • Ideas • Wealth",
+  "link_in_bio": "https://t.me/+Ld2Jkh5snPY1ODFh",
+  "created_at": "2026-12-18",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-18 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-338",
+  "tier": "reported",
+  "cluster_key": "t.me/+Ld2Jkh5snPY1ODFh",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram private invite in bio",
+   "0 followers",
+   "New account",
+   "Shared Telegram link with TS-184, TS-332"
+  ],
+  "first_seen": "2026-12-18",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+Ld2Jkh5snPY1ODFh"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-18",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-18",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-18T22:00:30.114Z",
+  "activity_checked_at": "2026-12-18",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-18"
  }
 ]

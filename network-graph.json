@@ -4317,6 +4317,84 @@
    "banner": false
   },
   {
+   "id": "ah:bigbull_",
+   "label": "bigbull_",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+EIFaeDd7IQNkZTg8",
+   "followers": 0,
+   "created": "2026-12-18",
+   "size": 1,
+   "listing_id": "TS-333",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:ExposurePro137",
+   "label": "ExposurePro137",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/freecircleplays",
+   "followers": 1,
+   "created": "2026-12-18",
+   "size": 1,
+   "listing_id": "TS-334",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:ivoryplays",
+   "label": "ivoryplays",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/ivoryacess",
+   "followers": 0,
+   "created": "2026-12-11",
+   "size": 1,
+   "listing_id": "TS-335",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:Marketdon",
+   "label": "Marketdon",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/marketdonalert",
+   "followers": 7,
+   "created": "2026-12-11",
+   "size": 1,
+   "listing_id": "TS-336",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:preston1",
+   "label": "preston1",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+m4oqkFPFTGpjOTI0",
+   "followers": 1,
+   "created": "2026-12-18",
+   "size": 1,
+   "listing_id": "TS-337",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:SqueezeWhisperer807",
+   "label": "SqueezeWhisperer807",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+Ld2Jkh5snPY1ODFh",
+   "followers": 0,
+   "created": "2026-12-18",
+   "size": 1,
+   "listing_id": "TS-338",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -4537,6 +4615,17 @@
    "size": 1
   },
   {
+   "id": "ch:t.me/+EIFaeDd7IQNkZTg8",
+   "label": "t.me/+EIFaeDd7IQNkZTg8",
+   "type": "channel",
+   "orig": "https://t.me/+EIFaeDd7IQNkZTg8",
+   "accounts": [
+    "bigbull_"
+   ],
+   "cluster": "t.me/+EIFaeDd7IQNkZTg8",
+   "size": 1
+  },
+  {
    "id": "ch:t.me/+EhgBCiBnaeo0MjY0",
    "label": "t.me/+EhgBCiBnaeo0MjY0",
    "type": "channel",
@@ -4655,10 +4744,11 @@
    "orig": "https://t.me/+Ld2Jkh5snPY1ODFh",
    "accounts": [
     "EntryParagon687",
-    "PatternCrusader228"
+    "PatternCrusader228",
+    "SqueezeWhisperer807"
    ],
    "cluster": "t.me/+Ld2Jkh5snPY1ODFh",
-   "size": 2
+   "size": 3
   },
   {
    "id": "ch:t.me/+Lfn-aRoZ2zxkMWRk",
@@ -5174,10 +5264,11 @@
    "accounts": [
     "Apextrade3",
     "Bluepeak50",
-    "Neocalls"
+    "Neocalls",
+    "preston1"
    ],
    "cluster": "t.me/+m4oqkFPFTGpjOTI0",
-   "size": 3
+   "size": 4
   },
   {
    "id": "ch:t.me/+mShhMN6KsB8yNWU0",
@@ -5827,6 +5918,7 @@
    "accounts": [
     "BearChaser56",
     "BluechipTactician509",
+    "ExposurePro137",
     "MarketBounty347",
     "OptionHustler112",
     "PivotMaverick239",
@@ -5836,7 +5928,7 @@
     "swingskid"
    ],
    "cluster": "t.me/freecircleplays",
-   "size": 9
+   "size": 10
   },
   {
    "id": "ch:t.me/gammasphere47",
@@ -5872,9 +5964,21 @@
    "type": "channel",
    "orig": "https://t.me/ivoryacess",
    "accounts": [
-    "ivory01"
+    "ivory01",
+    "ivoryplays"
    ],
    "cluster": "t.me/ivoryacess",
+   "size": 2
+  },
+  {
+   "id": "ch:t.me/ivoryedge",
+   "label": "t.me/ivoryedge",
+   "type": "channel",
+   "orig": "https://t.me/ivoryedge",
+   "accounts": [
+    "ivoryplays"
+   ],
+   "cluster": "t.me/ivoryedge",
    "size": 1
   },
   {
@@ -5999,6 +6103,17 @@
     "sniperalert1"
    ],
    "cluster": "t.me/lonesanti_01",
+   "size": 1
+  },
+  {
+   "id": "ch:t.me/marketdonalert",
+   "label": "t.me/marketdonalert",
+   "type": "channel",
+   "orig": "https://t.me/marketdonalert",
+   "accounts": [
+    "Marketdon"
+   ],
+   "cluster": "t.me/marketdonalert",
    "size": 1
   },
   {
@@ -6162,6 +6277,7 @@
    "accounts": [
     "BearChaser56",
     "BluechipTactician509",
+    "ExposurePro137",
     "MarketBounty347",
     "OptionHustler112",
     "PivotMaverick239",
@@ -6171,7 +6287,7 @@
     "swingskid"
    ],
    "cluster": "t.me/nonnyplays",
-   "size": 9
+   "size": 10
   },
   {
    "id": "ch:t.me/novatrade02",
@@ -8156,6 +8272,38 @@
   },
   {
    "source": "ah:PatternCrusader228",
+   "target": "ch:t.me/+Ld2Jkh5snPY1ODFh"
+  },
+  {
+   "source": "ah:bigbull_",
+   "target": "ch:t.me/+EIFaeDd7IQNkZTg8"
+  },
+  {
+   "source": "ah:ExposurePro137",
+   "target": "ch:t.me/freecircleplays"
+  },
+  {
+   "source": "ah:ExposurePro137",
+   "target": "ch:t.me/nonnyplays"
+  },
+  {
+   "source": "ah:ivoryplays",
+   "target": "ch:t.me/ivoryacess"
+  },
+  {
+   "source": "ah:ivoryplays",
+   "target": "ch:t.me/ivoryedge"
+  },
+  {
+   "source": "ah:Marketdon",
+   "target": "ch:t.me/marketdonalert"
+  },
+  {
+   "source": "ah:preston1",
+   "target": "ch:t.me/+m4oqkFPFTGpjOTI0"
+  },
+  {
+   "source": "ah:SqueezeWhisperer807",
    "target": "ch:t.me/+Ld2Jkh5snPY1ODFh"
   }
  ]
