@@ -4421,6 +4421,19 @@
    "banner": false
   },
   {
+   "id": "ah:StockSquid",
+   "label": "StockSquid",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+dy6dc0ipk3A5MmI0",
+   "followers": 0,
+   "created": "2026-12-19",
+   "size": 1,
+   "listing_id": "TS-341",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -5085,6 +5098,17 @@
     "nostress_profits"
    ],
    "cluster": "t.me/+dwMR6vl6uVJiNzBk",
+   "size": 1
+  },
+  {
+   "id": "ch:t.me/+dy6dc0ipk3A5MmI0",
+   "label": "t.me/+dy6dc0ipk3A5MmI0",
+   "type": "channel",
+   "orig": "https://t.me/+dy6dc0ipk3A5MmI0",
+   "accounts": [
+    "StockSquid"
+   ],
+   "cluster": "t.me/+dy6dc0ipk3A5MmI0",
    "size": 1
   },
   {
@@ -8341,6 +8365,10 @@
   {
    "source": "ah:DanielSP",
    "target": "ch:t.me/+MhIhc7-a_35jYWE0"
+  },
+  {
+   "source": "ah:StockSquid",
+   "target": "ch:t.me/+dy6dc0ipk3A5MmI0"
   }
  ]
 }
