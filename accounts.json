@@ -16570,5 +16570,105 @@
   "activity_checked_at": "2026-12-18",
   "telegram_status": "unobservable",
   "telegram_checked_at": "2026-12-18"
+ },
+ {
+  "username": "Billoptions",
+  "profile_id": "prf_bc9c3348ada94ef496ee815c215f04c1",
+  "telegram_handles": [
+   "+jlNOr0RCXv9iMDE8"
+  ],
+  "telegram_links": [
+   "https://t.me/+jlNOr0RCXv9iMDE8"
+  ],
+  "bio": "Where market moves get exposed before they make headlines. 📈\n\nStocks • Options • Market Intelligence\n\n⚡ Setups. Momentum. Execution.",
+  "link_in_bio": "https://t.me/+jlNOr0RCXv9iMDE8",
+  "created_at": "2026-12-19",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-19 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-339",
+  "tier": "reported",
+  "cluster_key": "t.me/+jlNOr0RCXv9iMDE8",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram private invite in bio",
+   "0 followers",
+   "New account",
+   "Shared Telegram link with TS-055, TS-255"
+  ],
+  "first_seen": "2026-12-19",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+jlNOr0RCXv9iMDE8"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-19",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-19",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-19T19:18:16.190Z",
+  "activity_checked_at": "2026-12-19",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-19"
+ },
+ {
+  "username": "DanielSP",
+  "profile_id": "prf_bb87885ace1b452fa1db69e6bd01940d",
+  "telegram_handles": [
+   "+MhIhc7-a_35jYWE0"
+  ],
+  "telegram_links": [
+   "https://t.me/+MhIhc7-a_35jYWE0"
+  ],
+  "bio": "Stock related only ",
+  "link_in_bio": "https://t.me/+MhIhc7-a_35jYWE0",
+  "created_at": "2026-12-19",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-19 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-340",
+  "tier": "reported",
+  "cluster_key": "t.me/+MhIhc7-a_35jYWE0",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram private invite in bio",
+   "0 followers",
+   "New account",
+   "Shared Telegram link with TS-186, TS-201, TS-258, TS-267, TS-288, TS-290, TS-314"
+  ],
+  "first_seen": "2026-12-19",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+MhIhc7-a_35jYWE0"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-19",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-19",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-19T21:12:42.414Z",
+  "activity_checked_at": "2026-12-19",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-19"
  }
 ]

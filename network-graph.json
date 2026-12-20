@@ -4395,6 +4395,32 @@
    "banner": false
   },
   {
+   "id": "ah:Billoptions",
+   "label": "Billoptions",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+jlNOr0RCXv9iMDE8",
+   "followers": 0,
+   "created": "2026-12-19",
+   "size": 1,
+   "listing_id": "TS-339",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:DanielSP",
+   "label": "DanielSP",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+MhIhc7-a_35jYWE0",
+   "followers": 0,
+   "created": "2026-12-19",
+   "size": 1,
+   "listing_id": "TS-340",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -4767,6 +4793,7 @@
    "type": "channel",
    "orig": "https://t.me/+MhIhc7-a_35jYWE0",
    "accounts": [
+    "DanielSP",
     "DanielSPY",
     "DanSPY",
     "Danstocktrades",
@@ -4776,7 +4803,7 @@
     "stockonly"
    ],
    "cluster": "t.me/+MhIhc7-a_35jYWE0",
-   "size": 7
+   "size": 8
   },
   {
    "id": "ch:t.me/+NLjTftkqjXljODI0",
@@ -5188,10 +5215,11 @@
    "orig": "https://t.me/+jlNOr0RCXv9iMDE8",
    "accounts": [
     "Billie_hayess",
+    "Billoptions",
     "PortfolioAnalyst18"
    ],
    "cluster": "t.me/+jlNOr0RCXv9iMDE8",
-   "size": 2
+   "size": 3
   },
   {
    "id": "ch:t.me/+jssjudgzvb",
@@ -8305,6 +8333,14 @@
   {
    "source": "ah:SqueezeWhisperer807",
    "target": "ch:t.me/+Ld2Jkh5snPY1ODFh"
+  },
+  {
+   "source": "ah:Billoptions",
+   "target": "ch:t.me/+jlNOr0RCXv9iMDE8"
+  },
+  {
+   "source": "ah:DanielSP",
+   "target": "ch:t.me/+MhIhc7-a_35jYWE0"
   }
  ]
 }
