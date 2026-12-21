@@ -4434,6 +4434,32 @@
    "banner": false
   },
   {
+   "id": "ah:QuantarisLab",
+   "label": "QuantarisLab",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+WZRwVNZqee1jYjA0",
+   "followers": 1,
+   "created": "2026-12-20",
+   "size": 1,
+   "listing_id": "TS-342",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:tyron",
+   "label": "tyron",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+kHxJ76ebbx1hMTY0",
+   "followers": 0,
+   "created": "2026-12-20",
+   "size": 1,
+   "listing_id": "TS-343",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -4937,11 +4963,12 @@
    "orig": "https://t.me/+WZRwVNZqee1jYjA0",
    "accounts": [
     "Quantaris",
+    "QuantarisLab",
     "Quantarris",
     "Quanteris"
    ],
    "cluster": "t.me/+WZRwVNZqee1jYjA0",
-   "size": 3
+   "size": 4
   },
   {
    "id": "ch:t.me/+WzqwGSEydclhNDA0",
@@ -5265,10 +5292,11 @@
     "BeartrapThrasher36",
     "cooper_",
     "OptionCatalyst396",
+    "tyron",
     "William_Stocks"
    ],
    "cluster": "t.me/+kHxJ76ebbx1hMTY0",
-   "size": 4
+   "size": 5
   },
   {
    "id": "ch:t.me/+l5YmFjIFwZQ4MDE8",
@@ -8369,6 +8397,14 @@
   {
    "source": "ah:StockSquid",
    "target": "ch:t.me/+dy6dc0ipk3A5MmI0"
+  },
+  {
+   "source": "ah:QuantarisLab",
+   "target": "ch:t.me/+WZRwVNZqee1jYjA0"
+  },
+  {
+   "source": "ah:tyron",
+   "target": "ch:t.me/+kHxJ76ebbx1hMTY0"
   }
  ]
 }
