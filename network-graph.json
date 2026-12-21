@@ -4460,6 +4460,19 @@
    "banner": false
   },
   {
+   "id": "ah:PKStocks",
+   "label": "PKStocks",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+yoW0N1hlVaJmNDQ0",
+   "followers": 0,
+   "created": "2026-12-19",
+   "size": 1,
+   "listing_id": "TS-344",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -5533,6 +5546,17 @@
    "size": 1
   },
   {
+   "id": "ch:t.me/+yoW0N1hlVaJmNDQ0",
+   "label": "t.me/+yoW0N1hlVaJmNDQ0",
+   "type": "channel",
+   "orig": "https://t.me/+yoW0N1hlVaJmNDQ0",
+   "accounts": [
+    "PKStocks"
+   ],
+   "cluster": "t.me/+yoW0N1hlVaJmNDQ0",
+   "size": 1
+  },
+  {
    "id": "ch:t.me/+zsJqjDgS8aU4M2Vk",
    "label": "t.me/+zsJqjDgS8aU4M2Vk",
    "type": "channel",
@@ -6505,6 +6529,17 @@
     "PrimePips"
    ],
    "cluster": "t.me/primepips7",
+   "size": 1
+  },
+  {
+   "id": "ch:t.me/privateaccurjosh990",
+   "label": "t.me/privateaccurjosh990",
+   "type": "channel",
+   "orig": "https://t.me/Privateaccurjosh990",
+   "accounts": [
+    "PKStocks"
+   ],
+   "cluster": "t.me/privateaccurjosh990",
    "size": 1
   },
   {
@@ -8405,6 +8440,14 @@
   {
    "source": "ah:tyron",
    "target": "ch:t.me/+kHxJ76ebbx1hMTY0"
+  },
+  {
+   "source": "ah:PKStocks",
+   "target": "ch:t.me/+yoW0N1hlVaJmNDQ0"
+  },
+  {
+   "source": "ah:PKStocks",
+   "target": "ch:t.me/privateaccurjosh990"
   }
  ]
 }

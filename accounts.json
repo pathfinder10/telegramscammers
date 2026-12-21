@@ -16819,5 +16819,58 @@
   "activity_checked_at": "2026-12-20",
   "telegram_status": "unobservable",
   "telegram_checked_at": "2026-12-20"
+ },
+ {
+  "username": "PKStocks",
+  "profile_id": "prf_5ab0019eedb14c68a9186bf62d39fe6c",
+  "telegram_handles": [
+   "+yoW0N1hlVaJmNDQ0",
+   "Privateaccurjosh990"
+  ],
+  "telegram_links": [
+   "https://t.me/+yoW0N1hlVaJmNDQ0",
+   "https://t.me/Privateaccurjosh990"
+  ],
+  "bio": "Everything happens in our community ",
+  "link_in_bio": "https://t.me/+yoW0N1hlVaJmNDQ0",
+  "created_at": "2026-12-19",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "morning scan 2026-12-21 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-344",
+  "tier": "reported",
+  "cluster_key": "t.me/+yoW0N1hlVaJmNDQ0",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok",
+   "ok"
+  ],
+  "age_days": 2,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram private invite in bio",
+   "0 followers",
+   "New account"
+  ],
+  "first_seen": "2026-12-21",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+yoW0N1hlVaJmNDQ0",
+   "t.me/privateaccurjosh990"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-21",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-21",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-21T11:15:23.786Z",
+  "activity_checked_at": "2026-12-21",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-21"
  }
 ]
