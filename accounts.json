@@ -16872,5 +16872,154 @@
   "activity_checked_at": "2026-12-21",
   "telegram_status": "unobservable",
   "telegram_checked_at": "2026-12-21"
+ },
+ {
+  "username": "dannyD",
+  "profile_id": "prf_45e4bb60982a4d0987b21ab4923fe87b",
+  "telegram_handles": [
+   "blackstonecapital2"
+  ],
+  "telegram_links": [
+   "https://t.me/blackstonecapital2"
+  ],
+  "bio": "Trade Smart | Earn Smart\n|| Live Market Updates",
+  "link_in_bio": "https://t.me/blackstonecapital2",
+  "created_at": "2026-12-21",
+  "post_count": null,
+  "num_followers": 1,
+  "source": "evening scan 2026-12-21 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-345",
+  "tier": "reported",
+  "cluster_key": "t.me/blackstonecapital2",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram link in bio",
+   "1 follower",
+   "New account",
+   "Shared Telegram link with TS-321"
+  ],
+  "first_seen": "2026-12-21",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/blackstonecapital2"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "not_found",
+  "telegram_display_name_checked": "2026-12-21",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-21",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-21T22:16:16.770Z",
+  "activity_checked_at": "2026-12-21",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-21"
+ },
+ {
+  "username": "ROBLOX_OPTION",
+  "profile_id": "prf_317f5c1e83104639968fe2b74201d697",
+  "telegram_handles": [
+   "robloxfreealerts"
+  ],
+  "telegram_links": [
+   "https://t.me/robloxfreealerts"
+  ],
+  "bio": "No guesswork, Private setups execution with elite strategies. OPTION AND STOCK TRADING ... DO NOT BUY WHAT I POST....",
+  "link_in_bio": "https://t.me/robloxfreealerts",
+  "created_at": "2026-12-20",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-21 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-346",
+  "tier": "reported",
+  "cluster_key": "t.me/robloxfreealerts",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 1,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram link in bio",
+   "0 followers",
+   "New account"
+  ],
+  "first_seen": "2026-12-21",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/robloxfreealerts"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "not_found",
+  "telegram_display_name_checked": "2026-12-21",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-21",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-21T19:14:59.672Z",
+  "activity_checked_at": "2026-12-21",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-21"
+ },
+ {
+  "username": "YieldVision116",
+  "profile_id": "prf_d8131834b8144e6e88ab0ff1c616f934",
+  "telegram_handles": [
+   "+844HH2q2Ffs4Y2Nk"
+  ],
+  "telegram_links": [
+   "https://t.me/+844HH2q2Ffs4Y2Nk"
+  ],
+  "bio": "Stock related only ",
+  "link_in_bio": "https://discord.gg/Dc5ubXUtQ",
+  "created_at": "2026-12-21",
+  "post_count": null,
+  "num_followers": 2,
+  "source": "evening scan 2026-12-21 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-347",
+  "tier": "reported",
+  "cluster_key": "t.me/+844HH2q2Ffs4Y2Nk",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram private invite in bio",
+   "2 followers",
+   "New account",
+   "Shared Telegram link with TS-009, TS-127, TS-187, TS-249, TS-256, TS-273"
+  ],
+  "first_seen": "2026-12-21",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+844HH2q2Ffs4Y2Nk"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-21",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-21",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-21T22:03:21.016Z",
+  "activity_checked_at": "2026-12-21",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-21"
  }
 ]
