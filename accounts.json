@@ -17021,5 +17021,55 @@
   "activity_checked_at": "2026-12-21",
   "telegram_status": "unobservable",
   "telegram_checked_at": "2026-12-21"
+ },
+ {
+  "username": "FinanceThrasher621",
+  "profile_id": "prf_68c9df7eacf94e849121851727c9654a",
+  "telegram_handles": [
+   "+844HH2q2Ffs4Y2Nk"
+  ],
+  "telegram_links": [
+   "https://t.me/+844HH2q2Ffs4Y2Nk"
+  ],
+  "bio": "Stock related only ",
+  "link_in_bio": "https://t.me/+844HH2q2Ffs4Y2Nk",
+  "created_at": "2026-12-15",
+  "post_count": null,
+  "num_followers": 3,
+  "source": "new-accounts pull 2026-12-22, live bio verified (afterhour public profile)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-348",
+  "tier": "reported",
+  "cluster_key": "t.me/+844HH2q2Ffs4Y2Nk",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 7,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram private invite in bio",
+   "3 followers",
+   "New account",
+   "Shared Telegram link with TS-187, TS-009, TS-127, TS-249, TS-256, TS-273, TS-347"
+  ],
+  "first_seen": "2026-12-22",
+  "first_seen_source": "new-accounts pull, live bio verified",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+844HH2q2Ffs4Y2Nk"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-22",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-22",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-19T20:02:00Z",
+  "activity_checked_at": "2026-12-22",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-22"
  }
 ]
