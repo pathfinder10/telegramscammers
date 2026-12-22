@@ -4525,6 +4525,58 @@
    "banner": false
   },
   {
+   "id": "ah:jasonroblox",
+   "label": "jasonroblox",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/tradewithorbis07",
+   "followers": 0,
+   "created": "2026-12-21",
+   "size": 1,
+   "listing_id": "TS-349",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:VossTradeHQ",
+   "label": "VossTradeHQ",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/vosstradehq",
+   "followers": 2,
+   "created": "2026-12-22",
+   "size": 1,
+   "listing_id": "TS-350",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:Alexstocks",
+   "label": "Alexstocks",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+6UjC__7JQjM4MzA8",
+   "followers": 0,
+   "created": "2026-12-22",
+   "size": 1,
+   "listing_id": "TS-351",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:mr_top",
+   "label": "mr_top",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/mr_top_012",
+   "followers": 0,
+   "created": "2026-12-17",
+   "size": 1,
+   "listing_id": "TS-352",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -4608,10 +4660,11 @@
    "type": "channel",
    "orig": "https://t.me/+6UjC__7JQjM4MzA8",
    "accounts": [
+    "Alexstocks",
     "SpreadFalcon354"
    ],
    "cluster": "t.me/+6UjC__7JQjM4MzA8",
-   "size": 1
+   "size": 2
   },
   {
    "id": "ch:t.me/+763LUWfDcWhiOTQ0",
@@ -6323,6 +6376,17 @@
    "size": 3
   },
   {
+   "id": "ch:t.me/mr_top_012",
+   "label": "t.me/mr_top_012",
+   "type": "channel",
+   "orig": "https://t.me/mr_top_012",
+   "accounts": [
+    "mr_top"
+   ],
+   "cluster": "t.me/mr_top_012",
+   "size": 1
+  },
+  {
    "id": "ch:t.me/mrbensignals",
    "label": "t.me/mrbensignals",
    "type": "channel",
@@ -6914,6 +6978,17 @@
    "size": 1
   },
   {
+   "id": "ch:t.me/tradewithorbis07",
+   "label": "t.me/tradewithorbis07",
+   "type": "channel",
+   "orig": "https://t.me/tradewithorbis07",
+   "accounts": [
+    "jasonroblox"
+   ],
+   "cluster": "t.me/tradewithorbis07",
+   "size": 1
+  },
+  {
    "id": "ch:t.me/trexfreecircle",
    "label": "t.me/trexfreecircle",
    "type": "channel",
@@ -6968,6 +7043,17 @@
     "ExitSurfer308"
    ],
    "cluster": "t.me/vertexpublic",
+   "size": 1
+  },
+  {
+   "id": "ch:t.me/vosstradehq",
+   "label": "t.me/vosstradehq",
+   "type": "channel",
+   "orig": "https://t.me/VossTradeHQ",
+   "accounts": [
+    "VossTradeHQ"
+   ],
+   "cluster": "t.me/vosstradehq",
    "size": 1
   },
   {
@@ -8530,6 +8616,22 @@
   {
    "source": "ah:FinanceThrasher621",
    "target": "ch:t.me/+844HH2q2Ffs4Y2Nk"
+  },
+  {
+   "source": "ah:jasonroblox",
+   "target": "ch:t.me/tradewithorbis07"
+  },
+  {
+   "source": "ah:VossTradeHQ",
+   "target": "ch:t.me/vosstradehq"
+  },
+  {
+   "source": "ah:Alexstocks",
+   "target": "ch:t.me/+6UjC__7JQjM4MzA8"
+  },
+  {
+   "source": "ah:mr_top",
+   "target": "ch:t.me/mr_top_012"
   }
  ]
 }

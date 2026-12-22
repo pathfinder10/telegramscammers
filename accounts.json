@@ -17071,5 +17071,202 @@
   "activity_checked_at": "2026-12-22",
   "telegram_status": "unobservable",
   "telegram_checked_at": "2026-12-22"
+ },
+ {
+  "username": "jasonroblox",
+  "profile_id": "prf_57acd9bad0db4d6ca514fbcf79a48e2a",
+  "telegram_handles": [
+   "tradewithorbis07"
+  ],
+  "telegram_links": [
+   "https://t.me/tradewithorbis07"
+  ],
+  "bio": "No guesswork. Structured setups executed with discipline.\nForex & Market Structure | Not financial advice.",
+  "link_in_bio": "https://t.me/tradewithorbis07",
+  "created_at": "2026-12-21",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "post-v5 feed pull 2026-12-22, live bio verified (afterhour public profile)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-349",
+  "tier": "reported",
+  "cluster_key": "t.me/tradewithorbis07",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 1,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram link in bio",
+   "0 followers",
+   "New account"
+  ],
+  "first_seen": "2026-12-22",
+  "first_seen_source": "feed pull, live bio verified",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/tradewithorbis07"
+  ],
+  "telegram_display_name": "ORBIS ORDERFLOW free alart",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-22",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-22",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-22T20:29:14.521Z",
+  "activity_checked_at": "2026-12-22",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-22"
+ },
+ {
+  "username": "VossTradeHQ",
+  "profile_id": "prf_440e49586cfe40c0b8d71f651ace8217",
+  "telegram_handles": [
+   "VossTradeHQ"
+  ],
+  "telegram_links": [
+   "https://t.me/VossTradeHQ"
+  ],
+  "bio": "Equity & Options Trader Technical Analysis | Market Insights Sharing trade ideas & personal trading performance. Private Channel Access⬇️",
+  "link_in_bio": "https://t.me/VossTradeHQ",
+  "created_at": "2026-12-22",
+  "post_count": null,
+  "num_followers": 2,
+  "source": "post-v5 feed pull 2026-12-22, live bio verified (afterhour public profile)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-350",
+  "tier": "reported",
+  "cluster_key": "t.me/vosstradehq",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram link in bio",
+   "2 followers",
+   "New account"
+  ],
+  "first_seen": "2026-12-22",
+  "first_seen_source": "feed pull, live bio verified",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/vosstradehq"
+  ],
+  "telegram_display_name": "Voss Trade | Free Trades",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-22",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-22",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-22T20:03:22.274Z",
+  "activity_checked_at": "2026-12-22",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-22"
+ },
+ {
+  "username": "Alexstocks",
+  "profile_id": "prf_6d41f3c233934f3da9707287d8f9e180",
+  "telegram_handles": [
+   "+6UjC__7JQjM4MzA8"
+  ],
+  "telegram_links": [
+   "https://t.me/+6UjC__7JQjM4MzA8"
+  ],
+  "bio": "📉💗 yrs trading exp. Founded TIKR OS so nobody buys blindly again. Mini Bloomberg Terminal + social hub for real traders 🧠💰 stock related",
+  "link_in_bio": "https://t.me/+6UjC__7JQjM4MzA8",
+  "created_at": "2026-12-22",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "post-v5 feed pull 2026-12-22, live bio verified (afterhour public profile)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-351",
+  "tier": "reported",
+  "cluster_key": "t.me/+6UjC__7JQjM4MzA8",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram private invite in bio",
+   "0 followers",
+   "New account",
+   "Shared Telegram link with TS-227"
+  ],
+  "first_seen": "2026-12-22",
+  "first_seen_source": "feed pull, live bio verified",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+6UjC__7JQjM4MzA8"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-22",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-22",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-22T16:30:50.571Z",
+  "activity_checked_at": "2026-12-22",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-22"
+ },
+ {
+  "username": "mr_top",
+  "profile_id": "prf_4831a8beb6e14771899e1d2b9e05b241",
+  "telegram_handles": [
+   "mr_top_012"
+  ],
+  "telegram_links": [
+   "https://t.me/mr_top_012"
+  ],
+  "bio": "🎯 Market Insights & Updates\n📊 Quality Trade Setups\n💰 Trading Signals & Strategies\n🛡️ Risk Management & Discipline\n🔥 Growth, Knowledge & Consistency",
+  "link_in_bio": "https://t.me/mr_top_012",
+  "created_at": "2026-12-17",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "post-v5 feed pull 2026-12-22, live bio verified (afterhour public profile)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-352",
+  "tier": "reported",
+  "cluster_key": "t.me/mr_top_012",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 5,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram link in bio",
+   "0 followers",
+   "New account"
+  ],
+  "first_seen": "2026-12-22",
+  "first_seen_source": "feed pull, live bio verified",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/mr_top_012"
+  ],
+  "telegram_display_name": "MR-TOP FREE ALERT📈🔥",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-22",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-22",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-22T16:04:29.171Z",
+  "activity_checked_at": "2026-12-22",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-22"
  }
 ]
