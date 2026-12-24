@@ -4577,6 +4577,110 @@
    "banner": false
   },
   {
+   "id": "ah:BreakawayChaser922",
+   "label": "BreakawayChaser922",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+Ld2Jkh5snPY1ODFh",
+   "followers": 0,
+   "created": "2026-12-20",
+   "size": 1,
+   "listing_id": "TS-353",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:Empire07",
+   "label": "Empire07",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/empirefreealert1",
+   "followers": 0,
+   "created": "2026-12-09",
+   "size": 1,
+   "listing_id": "TS-354",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:ladyoption",
+   "label": "ladyoption",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/ladyoptions",
+   "followers": 0,
+   "created": "2026-12-23",
+   "size": 1,
+   "listing_id": "TS-355",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:MR_CHRIS_",
+   "label": "MR_CHRIS_",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/mrchrisfreecircle",
+   "followers": 0,
+   "created": "2026-12-23",
+   "size": 1,
+   "listing_id": "TS-356",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:Robloxoption",
+   "label": "Robloxoption",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/robloxfreealerts",
+   "followers": 1,
+   "created": "2026-12-23",
+   "size": 1,
+   "listing_id": "TS-357",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:CapitalHustler629",
+   "label": "CapitalHustler629",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/freecircleplays",
+   "followers": 2,
+   "created": "2026-12-20",
+   "size": 1,
+   "listing_id": "TS-358",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:VolatilityBeast116",
+   "label": "VolatilityBeast116",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/+ckfechR1YqJkODRk",
+   "followers": 0,
+   "created": "2026-12-20",
+   "size": 1,
+   "listing_id": "TS-359",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
+   "id": "ah:kurkii",
+   "label": "kurkii",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/blackstonecapital2",
+   "followers": 0,
+   "created": "2026-12-23",
+   "size": 1,
+   "listing_id": "TS-360",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -4928,10 +5032,10 @@
    "type": "channel",
    "orig": "https://t.me/+Ld2Jkh5snPY1ODFh",
    "accounts": [
+    "BreakawayChaser922",
     "EntryParagon687",
     "PatternCrusader228",
-    "SqueezeWhisperer807",
-    "BreakawayChaser922"
+    "SqueezeWhisperer807"
    ],
    "cluster": "t.me/+Ld2Jkh5snPY1ODFh",
    "size": 4
@@ -5223,6 +5327,17 @@
     "alphasyndicatetrd"
    ],
    "cluster": "t.me/+aiOqbbfNDi8zMGU0",
+   "size": 1
+  },
+  {
+   "id": "ch:t.me/+ckfechR1YqJkODRk",
+   "label": "t.me/+ckfechR1YqJkODRk",
+   "type": "channel",
+   "orig": "https://t.me/+ckfechR1YqJkODRk",
+   "accounts": [
+    "VolatilityBeast116"
+   ],
+   "cluster": "t.me/+ckfechR1YqJkODRk",
    "size": 1
   },
   {
@@ -5841,10 +5956,11 @@
    "orig": "https://t.me/blackstonecapital2",
    "accounts": [
     "dannyD",
+    "kurkii",
     "paulperez"
    ],
    "cluster": "t.me/blackstonecapital2",
-   "size": 2
+   "size": 3
   },
   {
    "id": "ch:t.me/blaze_signalsfreealert",
@@ -6132,6 +6248,7 @@
    "accounts": [
     "BearChaser56",
     "BluechipTactician509",
+    "CapitalHustler629",
     "ExposurePro137",
     "MarketBounty347",
     "OptionHustler112",
@@ -6142,7 +6259,7 @@
     "swingskid"
    ],
    "cluster": "t.me/freecircleplays",
-   "size": 10
+   "size": 11
   },
   {
    "id": "ch:t.me/gammasphere47",
@@ -6296,6 +6413,17 @@
    "size": 1
   },
   {
+   "id": "ch:t.me/ladyoptions",
+   "label": "t.me/ladyoptions",
+   "type": "channel",
+   "orig": "https://t.me/ladyoptions",
+   "accounts": [
+    "ladyoption"
+   ],
+   "cluster": "t.me/ladyoptions",
+   "size": 1
+  },
+  {
    "id": "ch:t.me/legacypublicroom",
    "label": "t.me/legacypublicroom",
    "type": "channel",
@@ -6425,6 +6553,17 @@
    "size": 3
   },
   {
+   "id": "ch:t.me/mrchrisfreecircle",
+   "label": "t.me/mrchrisfreecircle",
+   "type": "channel",
+   "orig": "https://t.me/mrchrisfreecircle",
+   "accounts": [
+    "MR_CHRIS_"
+   ],
+   "cluster": "t.me/mrchrisfreecircle",
+   "size": 1
+  },
+  {
    "id": "ch:t.me/mrfortunefreeflow",
    "label": "t.me/mrfortunefreeflow",
    "type": "channel",
@@ -6502,6 +6641,7 @@
    "accounts": [
     "BearChaser56",
     "BluechipTactician509",
+    "CapitalHustler629",
     "ExposurePro137",
     "MarketBounty347",
     "OptionHustler112",
@@ -6512,7 +6652,7 @@
     "swingskid"
    ],
    "cluster": "t.me/nonnyplays",
-   "size": 10
+   "size": 11
   },
   {
    "id": "ch:t.me/novatrade02",
@@ -7149,93 +7289,6 @@
    ],
    "cluster": "t.me/zbnpo0hsaktmztnk",
    "size": 1
-  },
-  {
-   "id": "ah:BreakawayChaser922",
-   "label": "BreakawayChaser922",
-   "type": "account",
-   "tier": "reported",
-   "cluster": "t.me/+Ld2Jkh5snPY1ODFh",
-   "followers": 0,
-   "created": "2026-12-20",
-   "size": 1,
-   "listing_id": "TS-353",
-   "activity_status": "active",
-   "banner": false
-  },
-  {
-   "id": "ah:Empire07",
-   "label": "Empire07",
-   "type": "account",
-   "tier": "reported",
-   "cluster": "t.me/empirefreealert1",
-   "followers": 0,
-   "created": "2026-12-09",
-   "size": 1,
-   "listing_id": "TS-354",
-   "activity_status": "active",
-   "banner": false
-  },
-  {
-   "id": "ah:ladyoption",
-   "label": "ladyoption",
-   "type": "account",
-   "tier": "reported",
-   "cluster": "t.me/ladyoptions",
-   "followers": 0,
-   "created": "2026-12-23",
-   "size": 1,
-   "listing_id": "TS-355",
-   "activity_status": "active",
-   "banner": false
-  },
-  {
-   "id": "ch:t.me/ladyoptions",
-   "label": "t.me/ladyoptions",
-   "type": "channel",
-   "orig": "https://t.me/ladyoptions",
-   "accounts": [
-    "ladyoption"
-   ],
-   "cluster": "t.me/ladyoptions",
-   "size": 1
-  },
-  {
-   "id": "ah:MR_CHRIS_",
-   "label": "MR_CHRIS_",
-   "type": "account",
-   "tier": "reported",
-   "cluster": "t.me/mrchrisfreecircle",
-   "followers": 0,
-   "created": "2026-12-23",
-   "size": 1,
-   "listing_id": "TS-356",
-   "activity_status": "active",
-   "banner": false
-  },
-  {
-   "id": "ch:t.me/mrchrisfreecircle",
-   "label": "t.me/mrchrisfreecircle",
-   "type": "channel",
-   "orig": "https://t.me/mrchrisfreecircle",
-   "accounts": [
-    "MR_CHRIS_"
-   ],
-   "cluster": "t.me/mrchrisfreecircle",
-   "size": 1
-  },
-  {
-   "id": "ah:Robloxoption",
-   "label": "Robloxoption",
-   "type": "account",
-   "tier": "reported",
-   "cluster": "t.me/robloxfreealerts",
-   "followers": 1,
-   "created": "2026-12-23",
-   "size": 1,
-   "listing_id": "TS-357",
-   "activity_status": "active",
-   "banner": false
   }
  ],
  "links": [
@@ -8742,6 +8795,22 @@
   {
    "source": "ah:Robloxoption",
    "target": "ch:t.me/robloxfreealerts"
+  },
+  {
+   "source": "ah:CapitalHustler629",
+   "target": "ch:t.me/freecircleplays"
+  },
+  {
+   "source": "ah:CapitalHustler629",
+   "target": "ch:t.me/nonnyplays"
+  },
+  {
+   "source": "ah:VolatilityBeast116",
+   "target": "ch:t.me/+ckfechR1YqJkODRk"
+  },
+  {
+   "source": "ah:kurkii",
+   "target": "ch:t.me/blackstonecapital2"
   }
  ]
 }

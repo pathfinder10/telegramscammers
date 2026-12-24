@@ -17515,5 +17515,159 @@
   "activity_checked_at": "2026-12-23",
   "telegram_status": "live",
   "telegram_checked_at": "2026-12-23"
+ },
+ {
+  "username": "CapitalHustler629",
+  "profile_id": "prf_efdd301c8ca14204bd9cc9a59deacce8",
+  "telegram_handles": [
+   "freecircleplays",
+   "nonnyplays"
+  ],
+  "telegram_links": [
+   "https://t.me/freecircleplays",
+   "https://t.me/nonnyplays"
+  ],
+  "bio": "📈 SPY Options Trader\n💰 Trade smart, stay profitable.\n📩 Serious inquiries only 👇\n🔗 DM me on Telegram",
+  "link_in_bio": "https://linktr.ee/Nonnyplays8",
+  "created_at": "2026-12-20",
+  "post_count": null,
+  "num_followers": 2,
+  "source": "evening scan 2026-12-23 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-358",
+  "tier": "reported",
+  "cluster_key": "t.me/freecircleplays",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok",
+   "ok"
+  ],
+  "age_days": 3,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram hidden behind link-in-bio (linktr.ee)",
+   "2 followers",
+   "New account",
+   "Shared Telegram link with TS-251, TS-252, TS-253, TS-297, TS-301, TS-307, TS-308, TS-310, TS-312, TS-334"
+  ],
+  "first_seen": "2026-12-23",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/freecircleplays",
+   "t.me/nonnyplays"
+  ],
+  "telegram_display_name": "NONNY FREE CIRCLE",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-23",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-23",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-23T17:59:12.014Z",
+  "activity_checked_at": "2026-12-23",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-23"
+ },
+ {
+  "username": "VolatilityBeast116",
+  "profile_id": "prf_e9a56fda55344b6a9f75dde531f851da",
+  "telegram_handles": [
+   "+ckfechR1YqJkODRk"
+  ],
+  "telegram_links": [
+   "https://t.me/+ckfechR1YqJkODRk"
+  ],
+  "bio": null,
+  "link_in_bio": "https://tr.ee/9cLIpwVYE9",
+  "created_at": "2026-12-20",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-23 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-359",
+  "tier": "reported",
+  "cluster_key": "t.me/+ckfechR1YqJkODRk",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 3,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram private invite hidden behind link-in-bio (tr.ee)",
+   "0 followers",
+   "New account",
+   "Shared link-in-bio aggregator with TS-289"
+  ],
+  "first_seen": "2026-12-23",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/+ckfechR1YqJkODRk"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "private",
+  "telegram_display_name_checked": "2026-12-23",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-23",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-23T16:31:18.416Z",
+  "activity_checked_at": "2026-12-23",
+  "telegram_status": "unobservable",
+  "telegram_checked_at": "2026-12-23"
+ },
+ {
+  "username": "kurkii",
+  "profile_id": "prf_f6a9d341e4ba4198b4eb9fde39c99557",
+  "telegram_handles": [
+   "blackstonecapital2"
+  ],
+  "telegram_links": [
+   "https://t.me/blackstonecapital2"
+  ],
+  "bio": null,
+  "link_in_bio": "https://t.me/blackstonecapital2",
+  "created_at": "2026-12-23",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-23 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-360",
+  "tier": "reported",
+  "cluster_key": "t.me/blackstonecapital2",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram link in bio",
+   "0 followers",
+   "New account",
+   "Shared Telegram link with TS-321, TS-345"
+  ],
+  "first_seen": "2026-12-23",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/blackstonecapital2"
+  ],
+  "telegram_display_name": null,
+  "telegram_display_name_status": "not_found",
+  "telegram_display_name_checked": "2026-12-23",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-23",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-23T21:22:19.596Z",
+  "activity_checked_at": "2026-12-23",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-23"
  }
 ]
