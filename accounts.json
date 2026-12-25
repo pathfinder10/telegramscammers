@@ -17669,5 +17669,55 @@
   "activity_checked_at": "2026-12-23",
   "telegram_status": "live",
   "telegram_checked_at": "2026-12-23"
+ },
+ {
+  "username": "RallyRanger347",
+  "profile_id": "prf_9ba803373a4e4870997efc7fc20c7ef1",
+  "telegram_handles": [
+   "mavickfreealerts"
+  ],
+  "telegram_links": [
+   "https://t.me/mavickfreealerts"
+  ],
+  "bio": null,
+  "link_in_bio": "https://t.me/mavickfreealerts",
+  "created_at": "2026-12-24",
+  "post_count": null,
+  "num_followers": 0,
+  "source": "evening scan 2026-12-24 (afterhour public feed)",
+  "platform": "afterhour",
+  "destination_platform": "telegram",
+  "listing_id": "TS-361",
+  "tier": "reported",
+  "cluster_key": "t.me/mavickfreealerts",
+  "link_status": "ok",
+  "link_statuses": [
+   "ok"
+  ],
+  "age_days": 0,
+  "risk_score": 40,
+  "risk_factors": [
+   "Telegram link in bio",
+   "0 followers",
+   "New account",
+   "Shared Telegram link with TS-282"
+  ],
+  "first_seen": "2026-12-24",
+  "first_seen_source": "scan new_hit",
+  "is_new": true,
+  "telegram_links_norm": [
+   "t.me/mavickfreealerts"
+  ],
+  "telegram_display_name": "MAVICK FREE ALERTS",
+  "telegram_display_name_status": "found",
+  "telegram_display_name_checked": "2026-12-24",
+  "deleted_telegram": false,
+  "deleted_afterhour": false,
+  "deleted_checked_at": "2026-12-24",
+  "activity_status": "active",
+  "last_posted_at": "2026-12-24T16:21:51.352Z",
+  "activity_checked_at": "2026-12-24",
+  "telegram_status": "live",
+  "telegram_checked_at": "2026-12-24"
  }
 ]

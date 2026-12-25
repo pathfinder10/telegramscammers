@@ -4681,6 +4681,19 @@
    "banner": false
   },
   {
+   "id": "ah:RallyRanger347",
+   "label": "RallyRanger347",
+   "type": "account",
+   "tier": "reported",
+   "cluster": "t.me/mavickfreealerts",
+   "followers": 0,
+   "created": "2026-12-24",
+   "size": 1,
+   "listing_id": "TS-361",
+   "activity_status": "active",
+   "banner": false
+  },
+  {
    "id": "ch:t.me/+-PKPrtUU2zs1NWY0",
    "label": "t.me/+-PKPrtUU2zs1NWY0",
    "type": "channel",
@@ -6476,10 +6489,11 @@
    "type": "channel",
    "orig": "https://t.me/mavickfreealerts",
    "accounts": [
-    "BrokerageVirtue156"
+    "BrokerageVirtue156",
+    "RallyRanger347"
    ],
    "cluster": "t.me/mavickfreealerts",
-   "size": 1
+   "size": 2
   },
   {
    "id": "ch:t.me/mayablakefreealert",
@@ -8811,6 +8825,10 @@
   {
    "source": "ah:kurkii",
    "target": "ch:t.me/blackstonecapital2"
+  },
+  {
+   "source": "ah:RallyRanger347",
+   "target": "ch:t.me/mavickfreealerts"
   }
  ]
 }
